@@ -1,4 +1,4 @@
-![A world turtle carries three elephants, and the elephants carry the Earth, under a Q on the shell](assets/fundamento-world-turtle.jpg)
+![FUNDAMENTO — the manifesto, policies and onboarding of Qimono](assets/fundamento-logo.jpg)
 
 # FUNDAMENTO
 
