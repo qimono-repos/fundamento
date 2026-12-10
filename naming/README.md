@@ -42,3 +42,6 @@ Use that skill when proposing or validating a new name.
 3. Check each for ASCII cleanliness (apply the X-system rule above).
 4. Note any wink or secondary meaning.
 5. Recommend one and explain why it fits the family.
+6. The team win the game when consensus is reached.
+7. Consensus is vertical (propose names until you convince your leader; your leader should convince her/his leader)
+8. The product of the game is a new GIT repository, only then the game finish.
