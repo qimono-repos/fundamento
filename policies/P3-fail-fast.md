@@ -12,6 +12,15 @@ classical fallback "just in case":
 - no skipped verification, no "warn and continue";
 - no Guix substitutes for anything that decides trust.
 
+Concrete settings that follow from this:
+
+- nginx: `ssl_protocols TLSv1.3;` and `ssl_ecdh_curve X25519MLKEM768;` with
+  nothing after it. `X25519MLKEM768:X25519` is a dealbreaker: the second
+  group is exactly the classical fallback a harvester waits for.
+- Git: SSH only, pinned to `mlkem768x25519-sha256`; HTTPS, HTTP and git://
+  transports disabled, because Git cannot pin TLS groups. Script:
+  `qimono-repos/dotfiles`, `scripts/git-pq/`.
+
 A client, server or build that cannot do post-quantum cannot talk to Qimono
 (TM). That is the feature, not a bug.
 
