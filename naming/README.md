@@ -13,7 +13,7 @@ kept in the Qimono (TM) project files).
 4. **ASCII / X-system:** names must be clean ASCII. When an Esperanto letter needs the X-system, either choose a different root that is already clean ASCII, or explicitly use the X-system form and document it (cx, gx, hx, jx, sx, ux for ĉ, ĝ, ĥ, ĵ, ŝ, ŭ). Example: we considered `vizaĝo` but would have written `vizajxo`; `stilo` needed no conversion.
 5. **Mutate:** bend or combine the root without losing its ancestor.
 6. **Test:** say it aloud, write it in uppercase, put it after "I'm working on...".
-7. **Ecosystem:** it should feel like a sibling of TORCXO, THE-SPHERO, FORGXU.
+7. **Ecosystem:** it should feel like a sibling of TORCXO, THE-SPHERO, FORGXU, FUNDAMENTO, STILo, THE-PORKETO.
 
 Product form: `PRODUCT by Qimono (TM)`, not `Qimono-Product-Name`.
 
