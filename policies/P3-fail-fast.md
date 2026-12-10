@@ -1,0 +1,19 @@
+# P3. Fail fast, never fall back
+
+Adopted 2026-12-09 (Paramaribo, UTC-3).
+
+If the post-quantum path is not available, stop with an error. Never add a
+classical fallback "just in case":
+
+- no classical key exchange group or algorithm offered next to the
+  post-quantum one (TLS: only `X25519MLKEM768`; SSH: only
+  `mlkem768x25519-sha256`);
+- no classical-only signature accepted where an ML-DSA one is expected;
+- no skipped verification, no "warn and continue";
+- no Guix substitutes for anything that decides trust.
+
+A client, server or build that cannot do post-quantum cannot talk to Qimono
+(TM). That is the feature, not a bug.
+
+Fleet settings, templates and checks: `qimono-repos/dotfiles`,
+`fleet/FAIL-FAST-PQ.md`.
