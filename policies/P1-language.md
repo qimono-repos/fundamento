@@ -34,6 +34,7 @@ only exists somewhere else".
 |---|---|---|
 | ARANGXU engine (in FIDI) | Python | NumPy and SciPy numerics (FIDI `docs/plan.md`, D4) |
 | ARANGXU fixture generator | Python | PySCF and OpenFermion exist only in Python |
+| FIDI `rust/pq-probe` | Rust | memory-safe TLS client for untrusted servers; post-quantum-only rustls provider (FIDI `docs/proposals/rust-sim-core.md`) |
 
 ## Open questions
 

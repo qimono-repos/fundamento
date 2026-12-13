@@ -36,6 +36,11 @@ up. In our security work the same question is the most important one: what
 does the whole chain of trust finally rest on? (Our answer is in the Q-day
 game: an ML-DSA key on an offline SD card and a fingerprint on paper.)
 
+## Mission and vision
+
+The official Qimono (TM) [Mission](Mission.md) and [Vision](Vision.md) live in
+this repository (placeholders for now).
+
 ## The policies
 
 | # | Policy | One line |
@@ -47,6 +52,7 @@ game: an ML-DSA key on an offline SD card and a fingerprint on paper.)
 | P5 | [Naming](naming/README.md) | meaning first, Esperanto second, mutation third, coolness last |
 | P6 | [Writing and teamwork](policies/P6-writing-teamwork.md) | plain prose, "Qimono (TM)", handoffs |
 | P7 | [Domains](policies/P7-domains.md) | qimono.vip for users, qimono.online for services |
+| P8 | [Non-web first](policies/P8-non-web-first.md) | the first release of a full-stack app ships on a non-web screen |
 
 ## Onboarding
 
