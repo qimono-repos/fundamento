@@ -35,6 +35,9 @@ only exists somewhere else".
 | ARANGXU engine (in FIDI) | Python | NumPy and SciPy numerics (FIDI `docs/plan.md`, D4) |
 | ARANGXU fixture generator | Python | PySCF and OpenFermion exist only in Python |
 | FIDI `rust/pq-probe` | Rust | memory-safe TLS client for untrusted servers; post-quantum-only rustls provider (FIDI `docs/proposals/rust-sim-core.md`) |
+| ZUMI (in FIDI) `android/` | Kotlin | platform mandates it: Wear OS Tiles, haptic primitives, foreground services (FIDI `specs/zumi/`, D-ZUMI-2) |
+| ZUMI (in FIDI) `apple/` | Swift | platform mandates it: watchOS apps ship inside an iPhone app (FIDI `specs/zumi/ZUMI-008-apple.md`) |
+| ZUMI (in FIDI) `rust/zumi-core` | Rust | the same post-quantum-only rustls provider as the probe, shared by Android and Apple through UniFFI (FIDI `specs/zumi/ZUMI-003-pq-transport.md`) |
 
 ## Open questions
 
