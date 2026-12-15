@@ -54,6 +54,12 @@ this repository (placeholders for now).
 | P7 | [Domains](policies/P7-domains.md) | qimono.vip for users, qimono.online for services |
 | P8 | [Non-web first](policies/P8-non-web-first.md) | the first release of a full-stack app ships on a non-web screen |
 
+## Strategy notes
+
+Brainstorm notes that are not policies (yet):
+
+- [David vs Goliath](strategy/david-vs-goliath.md): our strengths against the giants, security framework (not layer), the IoT open call, Nextcloud governance, three candidate local clients
+
 ## Onboarding
 
 - [Day 1 and week 1](onboarding/README.md)
