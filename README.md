@@ -53,6 +53,7 @@ this repository (placeholders for now).
 | P6 | [Writing and teamwork](policies/P6-writing-teamwork.md) | plain prose, "Qimono (TM)", handoffs |
 | P7 | [Domains](policies/P7-domains.md) | qimono.vip for users, qimono.online for services |
 | P8 | [Non-web first](policies/P8-non-web-first.md) | the first release of a full-stack app ships on a non-web screen |
+| P9 | [Machine roles](policies/P9-machine-roles.md) | every machine is a development machine unless a role is recorded; the neo is the first dedicated server |
 
 ## Strategy notes
 
