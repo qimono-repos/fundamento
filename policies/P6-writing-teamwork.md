@@ -9,6 +9,15 @@ Adopted 2026-12-09 (Paramaribo, UTC-3).
 - Dates and times in Paramaribo time (UTC-3).
 - Do not name people other than Albert Gruning in repositories, issues or
   drafts; use a role or `[NAME]`.
+- Say **utility**, not "h?lper", for small reusable code: file and module
+  names, function names, docs and commit messages. A utility is a tool with a
+  job of its own; "h?lper" suggests code that only exists to prop up other
+  code that does not work well enough alone. The one exception: a
+  technology whose own convention is so strong that every developer expects
+  the word, because its official documentation uses it throughout for that
+  kind of file (for example Ruby on Rails view helpers). There, follow the
+  convention so the code reads as that ecosystem expects. The "?" is the house joke: at Qimono (TM) the word is treated like a
+  swear word and is written censored.
 
 ## AI teammates
 
