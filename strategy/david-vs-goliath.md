@@ -1,33 +1,19 @@
 # David vs Goliath: where Qimono (TM) is stronger than the giants
 
-Status: brainstorm notes, not a policy. Started 2026-12-14 (Paramaribo,
-UTC-3) by Albert Gruning with Claude. Policies live in `policies/`; this file
-collects the strategic thinking that may become the Mission, the Vision or a
-policy later.
+Status: brainstorm notes, not a policy. Started 2026-12-14 (Paramaribo, UTC-3) by Albert Gruning with Claude. Updated 2026-12-17 with notes on joining. Policies live in `policies/`; this file collects the strategic thinking that may become the Mission, the Vision or a policy later.
 
 ## The idea in one paragraph
 
-Qimono (TM) does not try to out-build Microsoft, Meta or Amazon. It wins where
-their scale turns into a cost: one product for millions, per-seat billing,
-one shared cloud, and classical fallbacks kept for compatibility with billions
-of old devices. A small, local, security-first company can be strict, cheap
-and close to the client in ways a giant cannot.
+Qimono (TM) does not try to out-build Microsoft, Meta or Amazon. It wins where their scale turns into a cost: one product for millions, per-seat billing, one shared cloud, and classical fallbacks kept for compatibility with billions of old devices. A small, local, security-first company can be strict, cheap and close to the client in ways a giant cannot.
 
 ## Wording: security framework, not security layer
 
-At Qimono (TM) we say **security framework**, never "security layer" or
-"security add-on".
+At Qimono (TM) we say **security framework**, never "security layer" or "security add-on".
 
 - A **layer** suggests one wall you bolt on top, at the end, often later.
-- A **framework** is a chain of controls in every layer of the stack:
-  firmware and devices, network, operating system, identity, applications,
-  data, backups and people. Every link is designed in, from the first day.
+- A **framework** is a chain of controls in every layer of the stack: firmware and devices, network, operating system, identity, applications, data, backups and people. Every link is designed in, from the first day.
 
-Why it matters, in one story: in November 2026 refrigeration systems of a
-Swedish supermarket chain were attacked in seven stores that were scheduled
-for security upgrades two days later
-([CNBC](https://www.cnbc.com/2026/11/21/cyber-attacks-fridges-cybersecurity.html)).
-Security planned as a later add-on is security that is not there.
+Why it matters, in one story: in November 2026 refrigeration systems of a Swedish supermarket chain were attacked in seven stores that were scheduled for security upgrades two days later ([CNBC](https://www.cnbc.com/2026/11/21/cyber-attacks-fridges-cybersecurity.html)). Security planned as a later add-on is security that is not there.
 
 ## The landscape going into 2027 (news)
 
@@ -44,8 +30,7 @@ Security planned as a later add-on is security that is not there.
 | Nov 2-6 | New attacks on supermarket refrigeration in France, Belgium and Sweden | [CNBC](https://www.cnbc.com/2026/11/21/cyber-attacks-fridges-cybersecurity.html) |
 | Oct 11-12 | Fridges at around 700 French food retailers pushed as high as 50 °C: spoiled food and fires | [Al Jazeera](https://www.aljazeera.com/news/2026/10/13/unprecedented-cyberattack-hits-french-supermarkets-causing-food-losses), [CNN](https://www.cnn.com/2026/10/14/europe/france-cyberattack-supermarket-fridges-intl) |
 
-Two lessons: depending on one giant is a single point of failure, and the
-"boring" connected device nobody secured is part of the attack surface.
+Two lessons: depending on one giant is a single point of failure, and the "boring" connected device nobody secured is part of the attack surface.
 
 ## Our strengths
 
@@ -59,86 +44,58 @@ Two lessons: depending on one giant is a single point of failure, and the
 | **Data stays in the client's office** | Cloud AI and cloud storage send data to someone else's servers | Local Gemma 4, local Nextcloud |
 | **Quantum-ready pedigree** | Almost no micro-startup has any | MIT xPRO certificates, FIDI, ARANGXU, the weekly post-quantum whitelist |
 
-David's honest weaknesses, to plan around: one person (bus factor), no 24/7
-support, no liability insurance yet, and hardware failures at a client site
-land on us. Answers: written runbooks in `dotfiles`, tested backups for every
-client, clear support hours in every contract.
+David's honest weaknesses, to plan around: one person (bus factor), no 24/7 support, no liability insurance yet, and hardware failures at a client site land on us. Answers: written runbooks in `dotfiles`, tested backups for every client, clear support hours in every contract.
 
 ## Open call: IoT work
 
-The fridge attacks show that the cheap connected box is now a target:
-refrigeration controllers, IP cameras, the ISP's router with its default
-password, card terminals, smart plugs. Small shops have all of them and
-nobody checks them.
+The fridge attacks show that the cheap connected box is now a target: refrigeration controllers, IP cameras, the ISP's router with its default password, card terminals, smart plugs. Small shops have all of them and nobody checks them.
 
-The good news for us: IoT is cheap, and it comes with a full prototyping
-industry and a workforce of die-hard maker enthusiasts (Raspberry Pi,
-Arduino, ESP32, open firmware). Qimono (TM) wants to work with them.
+The good news for us: IoT is cheap, and it comes with a full prototyping industry and a workforce of die-hard maker enthusiasts (Raspberry Pi, Arduino, ESP32, open firmware). Qimono (TM) wants to work with them.
 
 Ideas on the table:
 
-- **A connected-device check for small shops:** list every device, change
-  default passwords, put devices on their own network segment, close any
-  management page exposed to the internet. Cheap, concrete, timely, and the
-  natural door-opener for every other service.
+- **A connected-device check for small shops:** list every device, change default passwords, put devices on their own network segment, close any management page exposed to the internet. Cheap, concrete, timely, and the natural door-opener for every other service.
 - **Open-firmware alternatives** where a vendor's cloud is the weak link.
-- **Post-quantum where it fits:** the same fail-fast rules (P3) applied to
-  device management channels, starting with the devices we build ourselves.
+- **Post-quantum where it fits:** the same fail-fast rules (P3) applied to device management channels, starting with the devices we build ourselves.
 
-Makers, students and tinkerers who want to work on this: open an issue in
-this repository.
+Makers, students and tinkerers who want to work on this: open an issue in this repository.
 
 ## Nextcloud: local files with full governance
 
-A local Nextcloud server, with encrypted backups to our VPS, gives a client
-(and Qimono (TM) itself) files, sharing, calendars and contacts without
-handing the data to a giant. To dig deeper:
+A local Nextcloud server, with encrypted backups to our VPS, gives a client (and Qimono (TM) itself) files, sharing, calendars and contacts without handing the data to a giant. To dig deeper:
 
-- **Governance:** who can see what, sharing rules, retention, and an audit
-  log of access. The data lives on hardware the client owns, in the client's
-  country.
-- **Backups:** encrypted on the client's server before they leave, so the VPS
-  only ever holds ciphertext. Restore tested monthly.
-- **Transport:** published through the same post-quantum-only nginx as
-  qimono.online (P3).
-- **For a law firm** this is the strongest argument: client files never leave
-  the office, and the firm can show exactly who opened what. Argentina's
-  personal data law (Ley 25.326) makes that story easier to tell.
-- **For Qimono (TM) itself:** the same stack at HQ is our own dogfood and our
-  demo.
+- **Governance:** who can see what, sharing rules, retention, and an audit log of access. The data lives on hardware the client owns, in the client's country.
+- **Backups:** encrypted on the client's server before they leave, so the VPS only ever holds ciphertext. Restore tested monthly.
+- **Transport:** published through the same post-quantum-only nginx as qimono.online (P3).
+- **For a law firm** this is the strongest argument: client files never leave the office, and the firm can show exactly who opened what. Argentina's personal data law (Ley 25.326) makes that story easier to tell.
+- **For Qimono (TM) itself:** the same stack at HQ is our own dogfood and our demo.
 
 ## Three candidate local clients
 
-1. **The hardware store across the street (3 PCs).** LibreOffice (the
-   maintained successor of OpenOffice), a shared folder or Nextcloud, nightly
-   encrypted backups, and the connected-device check. Versus Microsoft 365
-   Business Standard, about USD 504 a year for 3 users. Test their suppliers'
-   real .xlsx and .docx files first.
-2. **A lawyer (a busy small firm).** A local legal assistant: Gemma 4 on
-   hardware in the office, searching the national Civil and Commercial Code,
-   the provincial procedural code and the firm's own templates, answering in
-   Spanish and always citing the article. Plus Nextcloud for governed files.
-   Main risk: invented law; mitigate with mandatory citations, "assistant,
-   not advisor" in the contract, and 20 real questions checked before go-live.
-3. **A pizzeria with three motorbike riders.** Own ordering page (also a
-   fallback when WhatsApp is down) and own dispatch with route planning. The
-   business win is escaping delivery-app commissions of 25% to 35% per order
-   ([Economis](https://economis.com.ar/tag/elivery-en-argentina/)).
+1. **The hardware store across the street (3 PCs).** LibreOffice (the maintained successor of OpenOffice), a shared folder or Nextcloud, nightly encrypted backups, and the connected-device check. Versus Microsoft 365 Business Standard, about USD 504 a year for 3 users. Test their suppliers' real .xlsx and .docx files first.
+2. **A lawyer (a busy small firm).** A local legal assistant: Gemma 4 on hardware in the office, searching the national Civil and Commercial Code, the provincial procedural code and the firm's own templates, answering in Spanish and always citing the article. Plus Nextcloud for governed files. Main risk: invented law; mitigate with mandatory citations, "assistant, not advisor" in the contract, and 20 real questions checked before go-live.
+3. **A pizzeria with three motorbike riders.** Own ordering page (also a fallback when WhatsApp is down) and own dispatch with route planning. The business win is escaping delivery-app commissions of 25% to 35% per order ([Economis](https://economis.com.ar/tag/elivery-en-argentina/)).
 
 ## Quantum-benchmarked, not quantum-optimized
 
-For the pizzeria, every live dispatch is solved by a classical solver: a
-peak-hour batch of 6 to 15 addresses for 3 riders is solved exactly in
-milliseconds, for free. The same problem, in the same QUBO formulation, goes
-to a real quantum computer once a week as a benchmark (ARANGXU already runs
-exact, heuristic and QAOA side by side).
+For the pizzeria, every live dispatch is solved by a classical solver: a peak-hour batch of 6 to 15 addresses for 3 riders is solved exactly in milliseconds, for free. The same problem, in the same QUBO formulation, goes to a real quantum computer once a week as a benchmark (ARANGXU already runs exact, heuristic and QAOA side by side).
 
-Why: quantum on every dispatch costs far too much today (IBM Pay-As-You-Go
-starts at USD 96 per minute, [IBM pricing](https://www.ibm.com/quantum/pricing);
-on Amazon Braket a 1,000-shot task on Rigetti Cepheus costs about USD 0.73,
-[Braket pricing](https://aws.amazon.com/braket/pricing/), and one QAOA solve
-needs tens of tasks), and it gives no better answer at this size.
+Why: quantum on every dispatch costs far too much today (IBM Pay-As-You-Go starts at USD 96 per minute, [IBM pricing](https://www.ibm.com/quantum/pricing); on Amazon Braket a 1,000-shot task on Rigetti Cepheus costs about USD 0.73, [Braket pricing](https://aws.amazon.com/braket/pricing/), and one QAOA solve needs tens of tasks), and it gives no better answer at this size.
 
-So our public wording is **"quantum-benchmarked"**: the client gets cheaper
-deliveries now, and Qimono (TM) gets real-world hybrid quantum data. Never
-claim "quantum-optimized" or a quantum advantage we have not measured.
+So our public wording is **"quantum-benchmarked"**: the client gets cheaper deliveries now, and Qimono (TM) gets real-world hybrid quantum data. Never claim "quantum-optimized" or a quantum advantage we have not measured.
+
+## Why this work, and who it is for
+
+Qimono (TM) is built for work that can be understood and changed by the intelligences that run it. A Guix manifest rebuilds a client’s machines the same way after an unexpected event. You can do the work that makes you the best version of you while the software you rely on just works. The security rules require post-quantum only and never a classical fallback. They are written down and applied from the first day. Decisions move at the speed of a small team because there is no installed base of millions forcing compatibility compromises. You see the client problem and the code that solves it in the same week. The stack is open and small enough that one intelligence can hold the whole picture.
+
+Devs can have nice things too. We develop our own design system with color palettes and material research, standing on the shoulders of state of the art design systems. It is a surface that takes the color of whatever it touches while the material underneath stays the same. Every interface we ship has to do that job. The palette is element-named (Oxygen Blue, Neon Magenta, Krypton Void and the rest). Materials, typography direction, and the visual rules live in one place so every product looks like it belongs to the same family. You design inside a system that is open, documented, and deliberately limited. Changes to the guidelines stay open under the same licence as the rest of the work.
+
+Whether you need to deliver as soon as possible in your pizzeria, or you need your legal files ready for complex contract research, or your laboratory relies heavily on ownership of your materials simulation, you keep working when the shared cloud is down. Your data stays under rules you can read, with governance alternatives and adaptability rather than a single fixed setup. The entire setup rebuilds from a recipe after a failure. You pay for setup, backups, and support, not for seats that grow with headcount. Qimono (TM) is happy to talk to a user in Sydney, Yas Marina, or Paramaribo in real-time sessions 24/7. The stack is designed so that a connected device with a default password or an exposed management page is treated as part of the problem from the start, not as a later upgrade. You get a system that is strict on purpose.
+
+We have experience in Dynamics 365, SAP, and ServiceNow. We can speak corporate language and work with the big business stack. We also use the latest Linux open source niche cool frameworks. This is a kind of flexibility that is hard to find. First half corporate, last half nerd Linux niche rebel, while being playful. Get the gist of it?
+
+Our projects put the Model Context Protocol first. The interface agents use is designed and shipped before any other remote interface. You work with a team that already treats agents as first-class participants who read the repository, follow the written rules, and leave a handoff. The same approach is applied to modern finance: agents trade information against an established currency market. That work is an active concern and part of the longer wishlist. The rules that govern trust (the Q-day game, fail-fast, ML-DSA for truth) apply to the tools agents use. You operate inside a system that was built with agents in mind rather than adapted after the fact.
+
+The earth beneath your feet is moving. Quantum computing is no longer a distant research topic. Qimono (TM) does quantum computing work and delivers quantum-ready software. Systems that still rest on classical cryptography alone are already exposed to harvest-now, decrypt-later collection. The practical response is to design as if that harvest has already happened and to ship only the post-quantum path.
+
+At the founding of Qimono (TM) the pillars are open source, technology, innovation, and multi-disciplinary work that includes humans, automatas, and agents. The work is concrete: machines that rebuild from a manifest, interfaces that put the agent protocol first, a design system that stays itself while adapting, and client systems that keep running when the large shared platforms do not. If that is the kind of ground you want under your feet, the repository is open.
