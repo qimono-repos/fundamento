@@ -1,14 +1,14 @@
 ---
 title: "P11. Agent files"
 type: policy
-status: proposed
+status: adopted
 created: 2026-12-21
 updated: 2026-12-21
 ---
 
 # P11. Agent files
 
-Proposed 2026-12-21 (Paramaribo, UTC-3).
+Adopted 2026-12-21 (Paramaribo, UTC-3).
 
 **Every Qimono (TM) repository has an `AGENTS.md` with the content and a
 `CLAUDE.md` that is one line pointing to it.**
@@ -20,7 +20,8 @@ The single source of truth for any agent, from any vendor. It has at least:
 1. a summary of the repository: what it is, what it is not, how to run it;
 2. a link to FUNDAMENTO;
 3. a link to the repository's own wiki index ([P12](P12-wiki-first.md));
-4. local rules, only where they add to FUNDAMENTO.
+4. the name of its Linear project ([P13](P13-project-management.md));
+5. local rules, only where they add to FUNDAMENTO.
 
 Block to paste in every repository:
 
@@ -31,6 +32,7 @@ This repository follows [FUNDAMENTO](https://github.com/qimono-repos/fundamento)
 the policies of Qimono (TM). Read its `AGENTS.md` first.
 If the human says "TS" or "troubleshooting", follow policy P10 at once.
 Project knowledge: [wiki/index.md](wiki/index.md).
+Work is tracked in Linear, team QIM, project NAME (policy P13).
 ```
 
 ## CLAUDE.md

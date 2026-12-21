@@ -16,6 +16,7 @@ updated: 2026-12-21
 - [ ] Get an SSH client that is OpenSSH 10 or newer and check
       `ssh -G example.invalid | grep kexalgorithms` starts with `mlkem768x25519-sha256`
       (`qimono-repos/dotfiles`, `fleet/SSH-POST-QUANTUM.md`).
+- [ ] Get access to [Linear](https://linear.app/qimono-workspace) and read how we use it ([P13](../policies/P13-project-management.md)).
 - [ ] Learn the one word that changes how agents behave: [TS](../policies/P10-troubleshooting.md).
 - [ ] Clone with Git 2.29 or newer (this repository uses SHA-256 object IDs).
 

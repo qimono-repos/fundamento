@@ -22,7 +22,7 @@ It is an [LLM wiki](wiki/concepts/llm-wiki.md) of
 1. Follow the policies: P1 (language), P2 (Q-day game), P3 (fail fast),
    P4 (always commit, always push), P5 (naming), P6 (writing), P7 (domains),
    P8 (anti-web), P9 (machine roles), P10 (troubleshooting),
-   P11 (agent files), P12 (wiki first). All are in [wiki/index.md](wiki/index.md).
+   P11 (agent files), P12 (wiki first), P13 (project management). All are in [wiki/index.md](wiki/index.md).
 2. Never commit secrets. Never add a classical fallback.
 3. Commit author for Claude: `Claude_at_Qimono <claude@qimono.vip>`.
 4. Teach by default: explain what you did and why. The only pause is TS.
@@ -68,11 +68,13 @@ with links to them. If the answer is worth keeping, file it as a page.
 new notes, then update `wiki/index.md` and append to `wiki/log.md`.
 
 **Lint.** Look for broken links, orphans, contradictions, stale statuses and
-pages missing from the index. Fix what is mechanical. Write the rest in
-[wiki/backlog.md](wiki/backlog.md).
+pages missing from the index. Fix what is mechanical. Create
+a Linear issue for the rest.
 
-**Remind.** Read the backlog at the start of a session here. If the conversation
-touches an open item, say so and offer to close it.
+**Remind.** At the start of a session here, read the open issues of the
+[FUNDAMENTO project in Linear](https://linear.app/qimono-workspace/project/fundamento-2c2455df452a).
+If the conversation touches one, say so and offer to close it. Never keep a backlog
+or a to-do list in a file ([P13](wiki/policies/P13-project-management.md)).
 
 Log entries start with `## [YYYY-MM-DD] op | title`, so
 `grep "^## \[" wiki/log.md` lists them.

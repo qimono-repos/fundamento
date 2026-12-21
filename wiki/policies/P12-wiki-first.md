@@ -1,14 +1,14 @@
 ---
 title: "P12. Wiki first"
 type: policy
-status: proposed
+status: adopted
 created: 2026-12-21
 updated: 2026-12-21
 ---
 
 # P12. Wiki first
 
-Proposed 2026-12-21 (Paramaribo, UTC-3).
+Adopted 2026-12-21 (Paramaribo, UTC-3).
 
 **Every Qimono (TM) repository keeps its knowledge in a `wiki/` folder that
 agents read first and maintain. There is no `docs/` folder.**

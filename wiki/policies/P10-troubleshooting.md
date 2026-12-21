@@ -1,14 +1,14 @@
 ---
 title: "P10. Troubleshooting (TS)"
 type: policy
-status: proposed
+status: adopted
 created: 2026-12-21
 updated: 2026-12-21
 ---
 
 # P10. Troubleshooting (TS)
 
-Proposed 2026-12-21 (Paramaribo, UTC-3).
+Adopted 2026-12-21 (Paramaribo, UTC-3).
 
 **When something is broken, agents stop teaching, get maximum autonomy, clear
 every blocker first, and hunt the bug until the system works.**
