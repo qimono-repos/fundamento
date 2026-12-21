@@ -1,0 +1,68 @@
+---
+title: "P1. Language"
+type: policy
+status: adopted
+created: 2026-12-09
+updated: 2026-12-21
+---
+
+# P1. Language
+
+Adopted 2026-12-09 (Paramaribo, UTC-3).
+
+- **Rule A:** everything that can be written in a language other than Python
+  should be written in a language other than Python.
+- **Rule B:** everything that can be written in Lisp should be written in Lisp.
+
+Rule B implies rule A wherever a Lisp can do the job, so together they mean:
+**Lisp by default, Python only where Lisp cannot reasonably go, other languages
+only where a platform demands them.**
+
+These rules are directions and goals, not barriers. They say which way
+Qimono (TM) leans when choosing a language; the use cases below record which
+direction each project took and why.
+
+## How to apply it
+
+"Can be written" means "can be written without rebuilding an ecosystem that
+only exists somewhere else".
+
+1. **Default: Clojure.** The most complete Lisp for building applications
+   today. Its dialects follow the platform: Clojure (JVM), ClojureDart
+   (Flutter: mobile and watches), ClojureScript (web).
+2. **Other Lisps where they are the platform's own:** Guile where Guix is the
+   platform (channels, packages, Guix-native tools: it builds from source in
+   the Qimono (TM) Guix channel with no extra toolchain), Emacs Lisp (the
+   editor), Hy (a Lisp, it calls Python libraries directly).
+3. **A non-Lisp language, with a written reason**, one of:
+   - the ecosystem exists only there (Qiskit, PyTorch, PySCF and OpenFermion,
+     mature NumPy and SciPy numerics);
+   - the platform mandates it (Swift on iOS, Kotlin on Android);
+   - a speed-critical core (C or Rust).
+4. Write the reason as one line in the project README, for example
+   "Python because NumPy and SciPy numerics".
+
+## Use cases on record
+
+| Project | Language | Reason |
+|---|---|---|
+| ARANGXU engine (in FIDI) | Python | NumPy and SciPy numerics (FIDI `docs/plan.md`, D4) |
+| ARANGXU fixture generator | Python | PySCF and OpenFermion exist only in Python |
+| FIDI `rust/pq-probe`, `rust/zumi-core` | Rust | memory-safe TLS client for untrusted servers; post-quantum-only rustls provider, shared by ZUMI through UniFFI (FIDI `docs/proposals/rust-sim-core.md`, `specs/zumi/ZUMI-003-pq-transport.md`) |
+| ZUMI (in FIDI) `android/` | ClojureDart (Lisp, clause 1); Kotlin only inside Flutter plugins | Lisp route for Android and Wear OS through Flutter: Tiles and complications (`wear_os_tiles`), haptic primitives (`haptic_kit`) and the watch UI (`wear_plus`) are reachable from Dart, so from ClojureDart; their Kotlin is plugin code, not ours. To be confirmed by a spike on the Galaxy Watch 5 (FIDI `specs/zumi/`) |
+
+## Decided questions
+
+- Hy counts as a Lisp under rule B (decided 2026-12-15).
+- The default is Clojure, not Guile; Guile stays the language of Guix itself
+  (decided 2026-12-15).
+
+## Open questions
+
+- Do existing projects (PROXORA, TORCXO, RAKONTU) migrate, or does the rule
+  apply to new work only?
+
+## Related
+
+- [P8. Non-web first](P8-non-web-first.md): the platform often decides which Lisp.
+- [Where things live](../knowledge-transfer/where-things-live.md): the projects named above.

@@ -1,0 +1,36 @@
+---
+title: "Zettelkasten"
+type: concept
+status: living
+created: 2026-12-21
+updated: 2026-12-21
+---
+
+# Zettelkasten
+
+A Zettelkasten ("slip box" in German) is a collection of small notes, one idea
+each, where the links matter as much as the notes. The best known one belonged
+to the sociologist Niklas Luhmann, who worked with his for decades.
+
+## The rules we take from it
+
+1. **One idea per page.** If the title needs "and", it is probably two pages.
+2. **Own words.** A pasted paragraph is a source, not a note. It goes in `raw/`.
+3. **Say why you link.** "[P3](../policies/P3-fail-fast.md): rule Q2 as a policy" beats a bare link.
+4. **No orphans.** Every page is reachable from the [index](../index.md) and from at least one other page.
+5. **Structure grows.** Folders are only a coarse shelf. The links are the real structure.
+
+## What we change
+
+Luhmann numbered his slips and did all the linking by hand. We use readable file
+names, and agents do the linking and the upkeep, which is the
+[LLM wiki](llm-wiki.md) half of the system.
+
+Policies are the exception to "one idea per page": a policy stays whole, because
+people must be able to read a rule in one place.
+
+## Related
+
+- [LLM wiki](llm-wiki.md)
+- [Memex](memex.md)
+- [Note template](../templates/note.md)

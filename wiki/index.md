@@ -1,0 +1,70 @@
+# Index
+
+Every page of FUNDAMENTO, one line each. Read this first, then open only what you
+need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
+[log](log.md); what is missing is in the [backlog](backlog.md).
+
+## Policies
+
+| # | Policy | One line |
+|---|---|---|
+| P1 | [Language](policies/P1-language.md) | a direction, not a barrier: Lisp by default, Clojure first; other languages with a written reason |
+| P2 | [The Q-day game](policies/P2-q-day-game.md) | design as if a quantum computer exists today and everything was harvested |
+| P3 | [Fail fast](policies/P3-fail-fast.md) | never a classical fallback |
+| P4 | [Always commit, always push](policies/P4-always-commit-push.md) | unpushed work is work not done; never ask, just push |
+| P5 | [Naming](policies/P5-naming.md) | meaning first, Esperanto second, mutation third, coolness last |
+| P6 | [Writing and teamwork](policies/P6-writing-teamwork.md) | plain prose, "Qimono (TM)", utilities, handoffs |
+| P7 | [Domains](policies/P7-domains.md) | qimono.vip for users, qimono.online for services |
+| P8 | [Non-web first](policies/P8-non-web-first.md) | the first release of a full-stack app ships on a non-web screen |
+| P9 | [Machine roles](policies/P9-machine-roles.md) | every machine is for development unless a role is recorded |
+| P10 | [Troubleshooting (TS)](policies/P10-troubleshooting.md) | "TS": maximum autonomy first, blockers second, caveman talk, no teaching until fixed |
+| P11 | [Agent files](policies/P11-agent-files.md) | `AGENTS.md` has the content, `CLAUDE.md` is one line pointing to it |
+| P12 | [Wiki first](policies/P12-wiki-first.md) | every repository has a `wiki/`; `docs/` is renamed |
+
+## Onboarding
+
+- [Day 1 and week 1](onboarding/day-1-and-week-1.md): the checklist for a new teammate.
+- [Role: key holder](onboarding/role-key-holder.md): who holds the release key, and what they never do.
+
+## Knowledge transfer
+
+- [Knowledge transfer (KT)](knowledge-transfer/knowledge-transfer.md): how something one person knows becomes something we all know.
+- [Where things live](knowledge-transfer/where-things-live.md): which repository knows what.
+- [Open the vault in Obsidian](knowledge-transfer/open-the-vault.md): clone, open, write.
+- [Repository rollout](knowledge-transfer/repository-rollout.md): which repositories follow P11 and P12 today.
+
+## Culture
+
+- [Mission](culture/mission.md): placeholder, to be written by Albert Gruning.
+- [Vision](culture/vision.md): placeholder, to be written by Albert Gruning.
+- [Lore](culture/lore.md): the name, the turtle, the h-word, caveman mode.
+
+## Concepts
+
+How we work:
+
+- [Agents first](concepts/agents-first.md): projects an agent with no memory can understand and improve.
+- [LLM wiki](concepts/llm-wiki.md): our alternative to RAG, and where it stops working.
+- [Zettelkasten](concepts/zettelkasten.md): one idea per page, linked.
+- [Memex](concepts/memex.md): the 1945 idea behind both.
+- [Teaching mode](concepts/teaching-mode.md): the default of every agent.
+- [Single source of truth](concepts/single-source-of-truth.md): each fact in one place, links everywhere else.
+
+What we say and mean:
+
+- [Harvest now, decrypt later](concepts/harvest-now-decrypt-later.md): why post-quantum matters before Q-day.
+- [Security framework, not layer](concepts/security-framework-not-layer.md): designed in, not bolted on.
+- [Quantum-benchmarked](concepts/quantum-benchmarked.md): the claim we can defend.
+- [The X-system](concepts/x-system.md): Esperanto letters in ASCII.
+
+## Strategy
+
+- [David with vs Goliath?](strategy/david-vs-goliath.md): our strengths against the giants, the IoT open call, three candidate clients. Brainstorm, not policy.
+
+## Templates
+
+- [Note](templates/note.md), [Handoff](templates/handoff.md), [TS report](templates/ts-report.md)
+
+## Skills
+
+- [qimono-naming-game](../skills/qimono-naming-game/SKILL.md): propose or check a name.

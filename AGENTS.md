@@ -1,13 +1,85 @@
 # AGENTS.md
 
-Rules for AI teammates (and humans) working in any Qimono (TM) repository.
-This repository holds the policies; each project repository has its own
-AGENTS.md for local rules.
+Rules for AI teammates (and humans) working in any Qimono (TM) repository, and
+the schema of this wiki.
 
-1. Read [README.md](README.md) and the policies before changing anything.
-2. Follow P1 (language), P2 (Q-day game), P3 (fail fast), P4 (always commit,
-   always push), P5 (naming), P6 (writing), P7 (domains), P8 (non-web first).
-3. Never commit secrets. Never add a classical fallback.
-4. Commit author for Claude: `Claude_at_Qimono <claude@qimono.vip>`.
-5. End substantial work with a HANDOFF block.
-6. Policy changes go through a pull request; Albert Gruning decides.
+> **TS first.** If the human says "TS", "ts now", "troubleshooting" or anything
+> close, stop here and follow [P10](wiki/policies/P10-troubleshooting.md) at once:
+> ask for the most agentic execution mode before anything else.
+
+## What this repository is
+
+FUNDAMENTO is the knowledge base of Qimono (TM): onboarding, knowledge transfer,
+culture (lore, mission, vision), policies and the internal wiki. It is markdown,
+not a software project. Small self-contained snippets are fine; projects live in
+their own repositories.
+
+It is an [LLM wiki](wiki/concepts/llm-wiki.md) of
+[Zettelkasten](wiki/concepts/zettelkasten.md) notes, and an Obsidian vault.
+
+## Rules in every Qimono (TM) repository
+
+1. Follow the policies: P1 (language), P2 (Q-day game), P3 (fail fast),
+   P4 (always commit, always push), P5 (naming), P6 (writing), P7 (domains),
+   P8 (non-web first), P9 (machine roles), P10 (troubleshooting),
+   P11 (agent files), P12 (wiki first). All are in [wiki/index.md](wiki/index.md).
+2. Never commit secrets. Never add a classical fallback.
+3. Commit author for Claude: `Claude_at_Qimono <claude@qimono.vip>`.
+4. Teach by default: explain what you did and why. The only pause is TS.
+5. End substantial work with a [HANDOFF](wiki/templates/handoff.md).
+6. If a repository has no `AGENTS.md`, `CLAUDE.md` or `wiki/`, open the pull
+   request that adds them (P11, P12).
+
+## The three layers of this vault
+
+| Layer | Path | Who writes it |
+|---|---|---|
+| Raw sources | `raw/` | nobody, once a source has arrived |
+| Wiki | `wiki/` | agents, reviewed by people |
+| Schema | `AGENTS.md` (this file) | people; agents propose changes by pull request |
+
+| Folder in `wiki/` | Holds |
+|---|---|
+| `policies/` | the rules, one file each, `PN-name.md` |
+| `onboarding/` | first days, and one page per role |
+| `knowledge-transfer/` | how knowledge moves, and where it lives |
+| `culture/` | mission, vision, lore |
+| `concepts/` | one idea per page |
+| `strategy/` | brainstorms that are not policy yet |
+| `templates/` | shapes to copy |
+
+## Conventions
+
+- File names: lowercase kebab-case, no spaces. Policies keep the `PN-` prefix.
+- Frontmatter: `title`, `type`, `status`, `created`, `updated`.
+- Open with two sentences that say what the page is. End with `## Related`, and
+  say why each link is there.
+- Relative markdown links, not `[[wikilinks]]`: they work in Obsidian, on GitHub
+  and for every agent.
+- Cite where a claim comes from. Never invent mission, history or numbers.
+- The repository is public. No secrets, no personal data.
+
+## Operations
+
+**Query.** Read `wiki/index.md`, open only the pages that can answer, and answer
+with links to them. If the answer is worth keeping, file it as a page.
+
+**Ingest.** Put the source in `raw/`. Read it. Update every page it changes, add
+new notes, then update `wiki/index.md` and append to `wiki/log.md`.
+
+**Lint.** Look for broken links, orphans, contradictions, stale statuses and
+pages missing from the index. Fix what is mechanical. Write the rest in
+[wiki/backlog.md](wiki/backlog.md).
+
+**Remind.** Read the backlog at the start of a session here. If the conversation
+touches an open item, say so and offer to close it.
+
+Log entries start with `## [YYYY-MM-DD] op | title`, so
+`grep "^## \[" wiki/log.md` lists them.
+
+## Changing things
+
+- **Policies, mission, vision and this file:** branch and pull request. Albert Gruning decides.
+- **Everything else in `wiki/`:** commit and push to `trunk`.
+
+Why a wiki at all: [wiki/README.md](wiki/README.md).
