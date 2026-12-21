@@ -21,9 +21,9 @@ updated: 2026-12-21
 
 ## Week 1
 
-- [ ] Read FIDI's README and `docs/plan.md` (`qimono-repos/fidi`).
+- [ ] Read FIDI's README and `wiki/plan.md` (`qimono-repos/fidi`).
 - [ ] Run FIDI's tests and `bin/fidi check`; understand why it says "Not yet".
-- [ ] Pick one open item from FIDI's `docs/plan.md` with Albert Gruning.
+- [ ] Pick one open item from FIDI's `wiki/plan.md` with Albert Gruning.
 
 ## Roles
 

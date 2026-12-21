@@ -49,7 +49,7 @@ A web frontend can come later, as a second target. It is never the first one.
 
 | Project | First screen | Next |
 |---|---|---|
-| FIDI app (proposal `fidi/docs/proposals/rust-sim-core.md`) | Android tablet (React Native) | Fire TV on Vega OS, then iPad |
+| FIDI app (proposal `fidi/wiki/proposals/rust-sim-core.md`) | Android tablet (React Native) | Fire TV on Vega OS, then iPad |
 | ELSTARU | foldable phone | |
 
 ## Related

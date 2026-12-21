@@ -14,7 +14,7 @@ Guix lobby. Today: Albert Gruning.
 
 Full description, duties and hardware checklist: `qimono-repos/dotfiles`,
 `SD-KEY-HOLDER-README.md`. Ceremony commands: `qimono-repos/fidi`,
-`docs/key-policy.md`.
+`wiki/key-policy.md`.
 
 The key holder never copies the secret key to another device, never types the
 card passphrase on a networked machine, and never sends anything about the key

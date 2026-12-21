@@ -9,7 +9,7 @@ updated: 2026-12-21
 # P2. The Q-day game
 
 Adopted 2026-12-09 (Paramaribo, UTC-3). Full text with every consequence:
-`qimono-repos/fidi`, `docs/threat-model-qday.md`.
+`qimono-repos/fidi`, `wiki/threat-model-qday.md`.
 
 ## The game
 
