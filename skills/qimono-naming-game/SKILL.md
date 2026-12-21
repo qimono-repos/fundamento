@@ -29,9 +29,9 @@ Esperanto uses the X-system (or h-system) for letters that do not exist in basic
 
 **Rule**: if a preferred Esperanto word requires an X-system letter, either:
 - Choose a different Esperanto root that is already clean ASCII, or
-- Explicitly use the X-system form and document it (e.g. `vizajxo` instead of `vizaĝo`).
+- Explicitly use the X-system form and document it (e.g. `vizagxo` instead of `vizaĝo`).
 
-Example: we rejected `vizaĝo` in favor of checking `vizajxo` for ASCII safety. `stilo` needed no conversion.
+Example: we rejected `vizaĝo` in favor of checking `vizagxo` for ASCII safety. `stilo` needed no conversion.
 
 ## Current Family Examples
 

@@ -1,0 +1,64 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:wiki/policies",
+      "color": {
+        "a": 1,
+        "rgb": 16723592
+      }
+    },
+    {
+      "query": "path:wiki/onboarding",
+      "color": {
+        "a": 1,
+        "rgb": 3065087
+      }
+    },
+    {
+      "query": "path:wiki/knowledge-transfer",
+      "color": {
+        "a": 1,
+        "rgb": 3659386
+      }
+    },
+    {
+      "query": "path:wiki/culture",
+      "color": {
+        "a": 1,
+        "rgb": 16756768
+      }
+    },
+    {
+      "query": "path:wiki/concepts",
+      "color": {
+        "a": 1,
+        "rgb": 10185727
+      }
+    },
+    {
+      "query": "path:wiki/strategy",
+      "color": {
+        "a": 1,
+        "rgb": 16739133
+      }
+    },
+    {
+      "query": "path:wiki/templates",
+      "color": {
+        "a": 1,
+        "rgb": 8423568
+      }
+    }
+  ],
+  "showArrow": true,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 1,
+  "linkDistance": 180
+}

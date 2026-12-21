@@ -1,0 +1,55 @@
+---
+title: "P11. Agent files"
+type: policy
+status: proposed
+created: 2026-12-21
+updated: 2026-12-21
+---
+
+# P11. Agent files
+
+Proposed 2026-12-21 (Paramaribo, UTC-3).
+
+**Every Qimono (TM) repository has an `AGENTS.md` with the content and a
+`CLAUDE.md` that is one line pointing to it.**
+
+## AGENTS.md
+
+The single source of truth for any agent, from any vendor. It has at least:
+
+1. a summary of the repository: what it is, what it is not, how to run it;
+2. a link to FUNDAMENTO;
+3. a link to the repository's own wiki index ([P12](P12-wiki-first.md));
+4. local rules, only where they add to FUNDAMENTO.
+
+Block to paste in every repository:
+
+```markdown
+## Qimono (TM) rules
+
+This repository follows [FUNDAMENTO](https://github.com/qimono-repos/fundamento),
+the policies of Qimono (TM). Read its `AGENTS.md` first.
+If the human says "TS" or "troubleshooting", follow policy P10 at once.
+Project knowledge: [wiki/index.md](wiki/index.md).
+```
+
+## CLAUDE.md
+
+One line, nothing more:
+
+```markdown
+Follow [AGENTS.md](AGENTS.md).
+```
+
+Claude Code looks for `CLAUDE.md`; other tools look for `AGENTS.md`. Two files
+with content would drift apart, so one of them only points.
+
+## The only exception
+
+FUNDAMENTO does not link to itself. It still has its `CLAUDE.md`.
+
+## Related
+
+- [Single source of truth](../concepts/single-source-of-truth.md)
+- [P12. Wiki first](P12-wiki-first.md)
+- [Repository rollout](../knowledge-transfer/repository-rollout.md): which repositories comply today.
