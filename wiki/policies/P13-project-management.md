@@ -24,15 +24,49 @@ see.**
 An issue links to the page it is about and does not copy it. A page never says how
 urgent it is.
 
-## How Linear is set up
+## How the pieces fit
 
-- **Workspace:** Qimono Workspace. **Team key:** `QIM`.
-- **One project per repository or product,** with the same name. This one is [FUNDAMENTO](https://linear.app/qimono-workspace/project/fundamento-2c2455df452a).
-- **Initiatives** group projects that belong together (FIDI groups ZUMI).
-- **Milestones** split a project into parts. Here: Policies, Onboarding, Knowledge transfer, Culture, Tooling.
+Each layer answers one question and lives as long as that answer does.
+
+| Layer | Answers | Lives |
+|---|---|---|
+| **Group** = Linear initiative = one monorepo, same name (P5) | why, and where the code is | years |
+| **Linear project** inside the initiative | what are we finishing now | weeks; it has an end |
+| **Issue** | the next step | days |
+| **Wiki**, in the monorepo | what we know | forever |
+| **Claude chat** | who is working on it right now | one project |
+
+### The groups
+
+| Group | Initiative | Monorepo | Members |
+|---|---|---|---|
+| FIDI | [FIDI](https://linear.app/qimono-workspace/initiative/fidi-06de30204be3) | `fidi` | FIDI core, ARANGXU, ZUMI, dotfiles |
+| Kad-VANTEJO | [Kad-VANTEJO](https://linear.app/qimono-workspace/initiative/kad-vantejo-e63b2e82d7ad) | `kadvantejo` | QU, PROXORA, TORCXO, ELSTARU, course and study repositories |
+| BORSO | [BORSO](https://linear.app/qimono-workspace/initiative/borso-0b934aa49e34) | `borso` | THE-PORKETO, QimonoPortfolio, porketo76qimono76 |
+| MARKO | [MARKO](https://linear.app/qimono-workspace/initiative/marko-f2ea25e567bf) | `marko` | STILo, RAKONTU |
+| TROVU | [TROVU](https://linear.app/qimono-workspace/initiative/trovu-fe6c37906ce7) | `trovu` | GUWABY |
+
+FUNDAMENTO stands above the groups: its own repository (SHA-256 objects,
+knowledge rather than code) and its own Linear project.
+
+### Rules for groups
+
+1. **One group, one monorepo.** No submodules, no subtrees. A new member arrives
+   with its history merged into a folder.
+2. **Group by meaning,** never by screen: every Qimono (TM) product is anti-web
+   (P8), so "beyond the web" is no group.
+3. **A Linear project has an end.** Name it after the outcome ("PROXORA: packaged
+   release"), not after the repository. When it is done, close it and open the next.
+4. **One Claude chat per Linear project,** inside the Qimono (TM) Claude project.
+   When the Linear project ends, the chat leaves a handoff in the wiki and closes.
+
+### Linear settings
+
+- **Workspace:** Qimono Workspace. **Team key:** `QIM` (the Free plan allows two teams and 250 active issues).
 - **Priority:** Urgent, High, Medium, Low. That is the whole system.
 - **Status:** Backlog, Todo, In Progress, In Review, Done, Canceled.
-- **GitHub** is connected for the whole `qimono-repos` organization, so pull requests move issues on their own.
+- **GitHub pull requests** are linked for the whole `qimono-repos` organization: a key in a branch or a `Fixes` line moves the issue.
+- **GitHub issue sync** mirrors every `QIM` issue into one repository only (a Linear team syncs with a single repository). The issues are public there.
 
 Estimates, points and ceremonies are optional. Use them only if they help.
 
@@ -63,11 +97,11 @@ Short phrases any agent should understand:
 | "park QIM-40" | moves it to Backlog, with a comment saying why |
 | "close QIM-40" | moves it to Done, with the commit or the proof |
 
-## A repository without a Linear project
+## A repository outside the groups
 
-Create the project with the repository's name, turn any backlog file into issues,
-and delete the file. FUNDAMENTO did exactly this on 2026-12-21 (QIM-33 to QIM-46):
-copy it.
+Decide its group (or archive it), merge it into that monorepo, turn any backlog
+file into issues, and delete the file. FUNDAMENTO did exactly this on 2026-12-21
+(QIM-33 to QIM-50): copy it.
 
 A repository can add local rules. FIDI adds one issue per spec, titled with the
 spec ID (`specs/project-management.md`).

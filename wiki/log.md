@@ -22,3 +22,9 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 - **Moved:** the 12 items of `wiki/backlog.md` became QIM-33 to QIM-45 in the new Linear project FUNDAMENTO (Mission and Vision are now two issues). The file is deleted.
 - **Added:** P13, project management (proposed).
 - **Adopted:** P10, P11 and P12, merged in pull request #4.
+
+## [2026-12-21] refactor | Groups, initiatives and monorepos
+
+- Five groups, each one Linear initiative and one monorepo: FIDI, Kad-VANTEJO, BORSO, MARKO, TROVU.
+- P13 now explains groups, projects with an end, and one Claude chat per project.
+- Repository map and rollout updated; lore gains Kad-VANTEJO.

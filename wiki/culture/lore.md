@@ -45,6 +45,17 @@ At Qimono (TM) small reusable code is a **utility**. The other word, "h?lper", i
 treated like a swear word and written censored. The serious half of the joke is
 in [P6](../policies/P6-writing-teamwork.md).
 
+## Kad-VANTEJO
+
+The quantum lab is *kvantumejo*, "the quantum place", cut short. Read it out loud,
+Kad-**VANTEJO**, and you hear *advantage*: a quantum lab with the quantum advantage
+hidden in its name. Albert Gruning's wink, loose Esperanto on purpose.
+
+## BORSO, MARKO, TROVU
+
+Stock exchange, brand (with the (TM) wink) and "find!". Each group got its name
+in the naming game on 2026-12-21, the same night as the monorepos.
+
 ## Caveman mode
 
 Say "TS" and the agents stop being teachers and start talking like cavemen.
