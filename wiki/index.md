@@ -15,7 +15,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 | P5 | [Naming](policies/P5-naming.md) | meaning first, Esperanto second, mutation third, coolness last |
 | P6 | [Writing and teamwork](policies/P6-writing-teamwork.md) | plain prose, "Qimono (TM)", utilities, handoffs |
 | P7 | [Domains](policies/P7-domains.md) | qimono.vip for users, qimono.online for services |
-| P8 | [Non-web first](policies/P8-non-web-first.md) | the first release of a full-stack app ships on a non-web screen |
+| P8 | [Anti-web](policies/P8-non-web-first.md) | we build for non-conventional screens, mobile first; no web apps, landing pages only when dead easy |
 | P9 | [Machine roles](policies/P9-machine-roles.md) | every machine is for development unless a role is recorded |
 | P10 | [Troubleshooting (TS)](policies/P10-troubleshooting.md) | "TS": maximum autonomy first, blockers second, caveman talk, no teaching until fixed |
 | P11 | [Agent files](policies/P11-agent-files.md) | `AGENTS.md` has the content, `CLAUDE.md` is one line pointing to it |
