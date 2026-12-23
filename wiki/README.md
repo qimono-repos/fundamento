@@ -13,3 +13,14 @@ What is missing is not a file here: it is tracked in Linear
 ([P13](policies/P13-project-management.md)).
 
 How to write a page: [AGENTS.md](../AGENTS.md).
+
+## Was this useful?
+
+- [ ] Useful
+- [ ] Outdated
+- [ ] Incomplete
+- [ ] Other:
+
+In Obsidian, tick a box (and write after "Other:") and commit; the next
+[wiki rank](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/concepts/wiki-rank.md)
+run counts it and clears the boxes. On GitHub, [send feedback](https://github.com/qimono-repos/lancxu/issues/new?title=Wiki%20feedback%3A%20wiki/README.md&body=Page%3A%20https%3A//github.com/qimono-repos/fundamento/blob/trunk/wiki/README.md%0AUseful%20/%20outdated%20/%20incomplete%20/%20other%3A%20).

@@ -33,3 +33,14 @@ would commit a secret.
 
 - [P6. Writing and teamwork](P6-writing-teamwork.md): the handoff that goes with the push.
 - [Single source of truth](../concepts/single-source-of-truth.md): git is where the work exists.
+
+## Was this useful?
+
+- [ ] Useful
+- [ ] Outdated
+- [ ] Incomplete
+- [ ] Other:
+
+In Obsidian, tick a box (and write after "Other:") and commit; the next
+[wiki rank](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/concepts/wiki-rank.md)
+run counts it and clears the boxes. On GitHub, [send feedback](https://github.com/qimono-repos/lancxu/issues/new?title=Wiki%20feedback%3A%20wiki/policies/P4-always-commit-push.md&body=Page%3A%20https%3A//github.com/qimono-repos/fundamento/blob/trunk/wiki/policies/P4-always-commit-push.md%0AUseful%20/%20outdated%20/%20incomplete%20/%20other%3A%20).

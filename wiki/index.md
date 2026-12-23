@@ -22,7 +22,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 | P11 | [Agent files](policies/P11-agent-files.md) | `AGENTS.md` has the content, `CLAUDE.md` is one line pointing to it |
 | P12 | [Wiki first](policies/P12-wiki-first.md) | every repository has a `wiki/`; `docs/` is renamed |
 | P13 | [Project management](policies/P13-project-management.md) | work is tracked in Linear, never in a file |
-| P14 | [MCP out of the box](policies/P14-mcp-out-of-the-box.md) | every project ships an MCP server, written in a Lisp, that answers `summarize_this_project` (proposed) |
+| P14 | [MCP out of the box](policies/P14-mcp-out-of-the-box.md) | every group monorepo ships one MCP server and CLI named after it, in a Lisp, answering `summarize_this_project` |
 
 ## Onboarding
 
@@ -52,6 +52,8 @@ How we work:
 - [Memex](concepts/memex.md): the 1945 idea behind both.
 - [Teaching mode](concepts/teaching-mode.md): the default of every agent.
 - [Single source of truth](concepts/single-source-of-truth.md): each fact in one place, links everywhere else.
+- [Model Context Protocol (MCP)](concepts/mcp.md): what it is, why one server per initiative, why Lisp.
+- [Wiki rank](concepts/wiki-rank.md): PageRank plus usage hits; the report is [rank.md](rank.md).
 - [GTD at Qimono (TM)](concepts/gtd-at-qimono.md): Getting Things Done as concentric circles, run from LANCXU.
 
 What we say and mean:

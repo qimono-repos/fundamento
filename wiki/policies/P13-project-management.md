@@ -113,3 +113,14 @@ spec ID (`specs/project-management.md`).
 - [P4. Always commit, always push](P4-always-commit-push.md): the git half of the same idea.
 - [P11. Agent files](P11-agent-files.md): where agents learn which project to look at.
 - [Single source of truth](../concepts/single-source-of-truth.md): why there is no backlog file.
+
+## Was this useful?
+
+- [ ] Useful
+- [ ] Outdated
+- [ ] Incomplete
+- [ ] Other:
+
+In Obsidian, tick a box (and write after "Other:") and commit; the next
+[wiki rank](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/concepts/wiki-rank.md)
+run counts it and clears the boxes. On GitHub, [send feedback](https://github.com/qimono-repos/lancxu/issues/new?title=Wiki%20feedback%3A%20wiki/policies/P13-project-management.md&body=Page%3A%20https%3A//github.com/qimono-repos/fundamento/blob/trunk/wiki/policies/P13-project-management.md%0AUseful%20/%20outdated%20/%20incomplete%20/%20other%3A%20).

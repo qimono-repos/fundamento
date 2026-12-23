@@ -1,0 +1,129 @@
+#!/usr/bin/env bb
+;; wiki-rank: a PageRank-alike for the FUNDAMENTO wiki.
+;; Usage, from the repository root:  bb tools/wiki-rank.bb > wiki/rank.md
+;;
+;; Two signals:
+;;   1. links:  PageRank over the markdown links between wiki pages
+;;              (what the wiki itself treats as central);
+;;   2. hits:   wiki/hits.tsv, one line each time a person or an agent answered
+;;              something from a page (what is actually useful).
+;; score = 0.5 * links + 0.5 * hits, each scaled to 0..1.
+;;
+;; With --harvest it first reads the "Was this useful?" boxes ticked on each page,
+;; appends one hits.tsv line per tick (source useful / outdated / incomplete /
+;; other, who = human), and clears the boxes. Run it with --harvest, then commit.
+(require '[clojure.java.io :as io]
+         '[clojure.string :as str])
+
+(def root (.getCanonicalFile (io/file ".")))
+
+(defn rel [f] (str (.relativize (.toPath root) (.toPath (.getCanonicalFile (io/file f))))))
+
+(def pages
+  (->> (file-seq (io/file "wiki"))
+       (filter #(and (.isFile %) (str/ends-with? (.getName %) ".md")))
+       (map rel)
+       (remove #{"wiki/rank.md"})
+       sort vec))
+
+(def sources (into pages (filter #(.exists (io/file %)) ["AGENTS.md" "README.md"])))
+
+(defn strip-code [s]
+  (-> s (str/replace #"(?s)```.*?```" "") (str/replace #"`[^`\n]*`" "")))
+
+(defn links-of [f]
+  (let [dir (or (.getParent (io/file f)) ".")]
+    (->> (re-seq #"\]\(<?([^)\s>]+)>?[^)]*\)" (strip-code (slurp f)))
+         (map second)
+         (map #(first (str/split % #"#")))
+         (remove #(or (str/blank? %) (re-find #"^[a-z]+:" %)))
+         (map #(rel (io/file dir %)))
+         (filter (set pages))
+         (remove #{f})
+         distinct)))
+
+(def graph (into {} (for [f sources] [f (links-of f)])))
+
+(defn pagerank [nodes out d iters]
+  (let [n (count nodes)
+        start (zipmap nodes (repeat (/ 1.0 n)))]
+    (loop [pr start i 0]
+      (if (= i iters) pr
+          (let [dangling (reduce + (for [v nodes :when (empty? (out v))] (pr v)))
+                base (+ (/ (- 1 d) n) (/ (* d dangling) n))
+                inflow (reduce (fn [acc v]
+                                 (let [ts (out v)]
+                                   (if (empty? ts) acc
+                                       (reduce #(update %1 %2 + (/ (* d (pr v)) (count ts))) acc ts))))
+                               (zipmap nodes (repeat 0.0)) nodes)]
+            (recur (into {} (for [v nodes] [v (+ base (inflow v))])) (inc i)))))))
+
+(def pr (pagerank pages (fn [v] (filter (set pages) (graph v))) 0.85 60))
+
+;; --- harvest the "Was this useful?" boxes ------------------------------------
+(def kinds {"Useful" "useful" "Outdated" "outdated" "Incomplete" "incomplete" "Other:" "other"})
+(def today (str (java.time.LocalDate/now (java.time.ZoneId/of "America/Paramaribo"))))
+
+(defn harvest-page! [f]
+  (let [s (slurp f)
+        idx (str/index-of s "## Was this useful?")]
+    (when idx
+      (let [head (subs s 0 idx) foot (subs s idx)
+            ticks (for [[_ label rest] (re-seq #"(?m)^- \[[xX]\] (Useful|Outdated|Incomplete|Other:)(.*)$" foot)]
+                    [(kinds label) (str/trim rest)])]
+        (when (seq ticks)
+          (spit "wiki/hits.tsv"
+                (apply str (for [[k note] ticks]
+                             (str today "\thuman\t" f "\t" k "\t" (if (str/blank? note) "ticked in the page" note) "\n")))
+                :append true)
+          (spit f (str head (-> foot
+                                (str/replace #"(?m)^- \[[xX]\] Other:.*$" "- [ ] Other:")
+                                (str/replace #"(?m)^- \[[xX]\] " "- [ ] "))))
+          (binding [*out* *err*] (println "harvested" (count ticks) "from" f)))))))
+
+(when (some #{"--harvest"} *command-line-args*)
+  (run! harvest-page! pages))
+
+(def hit-rows
+  (let [f (io/file "wiki/hits.tsv")]
+    (if (.exists f)
+      (->> (str/split-lines (slurp f))
+           (remove #(or (str/blank? %) (str/starts-with? % "#") (str/starts-with? % "date\t")))
+           (map #(str/split % #"\t")))
+      [])))
+
+(def wiki-hits (frequencies (for [[_ _ page source] hit-rows :when (#{"wiki" "useful"} source)] page)))
+(def flags (frequencies (for [[_ _ page source] hit-rows :when (#{"outdated" "incomplete" "other"} source)] [page source])))
+(def web-count (count (filter #(= "web" (nth % 3 nil)) hit-rows)))
+(def wiki-count (count (filter #(= "wiki" (nth % 3 nil)) hit-rows)))
+
+(defn scale [m] (let [mx (apply max 1e-9 (vals m))] (fn [k] (/ (get m k 0.0) mx))))
+(def pr* (scale pr))
+(def hits* (scale (merge (zipmap pages (repeat 0.0)) (update-vals wiki-hits double))))
+(def score (into {} (for [p pages] [p (+ (* 0.5 (pr* p)) (* 0.5 (hits* p)))])))
+
+(def inbound (frequencies (for [[s ts] graph t ts :when (not= s "wiki/index.md")] t)))
+
+(defn link [p] (format "[%s](%s)" (str/replace p #"^wiki/" "") (str/replace p #"^wiki/" "")))
+
+(println "---\ntitle: \"Wiki rank\"\ntype: report\nstatus: generated\n---\n")
+(println "# Wiki rank\n")
+(println "Generated by `bb tools/wiki-rank.bb > wiki/rank.md`. Do not edit by hand.")
+(println "How it works: [concepts/wiki-rank.md](concepts/wiki-rank.md).\n")
+(println (format "Wiki answers: %d. Web searches: %d. %s\n" wiki-count web-count
+                 (if (pos? (+ wiki-count web-count))
+                   (format "The wiki answered %.0f%% of the logged questions." (* 100.0 (/ wiki-count (+ wiki-count web-count))))
+                   "Nothing logged yet.")))
+(println "| # | Page | Score | Links (PageRank) | Hits | Linked from |")
+(println "|---|---|---|---|---|---|")
+(doseq [[i p] (map-indexed vector (sort-by (comp - score) pages))]
+  (println (format "| %d | %s | %.2f | %.3f | %d | %d |" (inc i) (link p) (score p) (pr p) (get wiki-hits p 0) (get inbound p 0))))
+(println "\n## Flagged by readers\n")
+(println "Ticked as outdated, incomplete or other in the page's \"Was this useful?\" box. Each one becomes a Linear issue or a fix (Lint, `AGENTS.md`).\n")
+(if (seq flags)
+  (doseq [[[p k] c] (sort-by (comp - val) flags)] (println (format "- %s: %s ×%d" (link p) k c)))
+  (println "None."))
+(let [orphans (filter #(and (zero? (get inbound % 0)) (not (#{"wiki/index.md" "wiki/README.md"} %))) pages)]
+  (println "\n## Orphans\n")
+  (println "Pages that no page links to, apart from the index. Link them from a related page.\n")
+  (if (seq orphans) (doseq [p orphans] (println "-" (link p))) (println "None.")))

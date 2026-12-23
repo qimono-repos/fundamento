@@ -1,0 +1,10 @@
+date	who	page	source	question
+2026-12-23	claude	wiki/culture/mission.md	wiki	writing concepts/mcp.md (why MCP, why Lisp, mission alignment)
+2026-12-23	claude	wiki/culture/vision.md	wiki	writing concepts/mcp.md (why MCP, why Lisp, mission alignment)
+2026-12-23	claude	wiki/concepts/agents-first.md	wiki	writing concepts/mcp.md (why MCP, why Lisp, mission alignment)
+2026-12-23	claude	wiki/policies/P1-language.md	wiki	writing concepts/mcp.md (why MCP, why Lisp, mission alignment)
+2026-12-23	claude	wiki/policies/P13-project-management.md	wiki	writing concepts/mcp.md (why MCP, why Lisp, mission alignment)
+2026-12-23	claude	wiki/policies/P11-agent-files.md	wiki	writing concepts/mcp.md (why MCP, why Lisp, mission alignment)
+2026-12-23	claude	wiki/policies/P14-mcp-out-of-the-box.md	wiki	writing concepts/mcp.md (why MCP, why Lisp, mission alignment)
+2026-12-23	claude	wiki/concepts/llm-wiki.md	wiki	where wiki rank fits in the LLM wiki pattern
+2026-12-23	claude	wiki/policies/P5-naming.md	wiki	why the server name is the monorepo name

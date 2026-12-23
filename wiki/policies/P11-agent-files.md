@@ -55,3 +55,14 @@ FUNDAMENTO does not link to itself. It still has its `CLAUDE.md`.
 - [Single source of truth](../concepts/single-source-of-truth.md)
 - [P12. Wiki first](P12-wiki-first.md)
 - [Repository rollout](../knowledge-transfer/repository-rollout.md): which repositories comply today.
+
+## Was this useful?
+
+- [ ] Useful
+- [ ] Outdated
+- [ ] Incomplete
+- [ ] Other:
+
+In Obsidian, tick a box (and write after "Other:") and commit; the next
+[wiki rank](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/concepts/wiki-rank.md)
+run counts it and clears the boxes. On GitHub, [send feedback](https://github.com/qimono-repos/lancxu/issues/new?title=Wiki%20feedback%3A%20wiki/policies/P11-agent-files.md&body=Page%3A%20https%3A//github.com/qimono-repos/fundamento/blob/trunk/wiki/policies/P11-agent-files.md%0AUseful%20/%20outdated%20/%20incomplete%20/%20other%3A%20).

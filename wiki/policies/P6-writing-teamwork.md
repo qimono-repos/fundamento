@@ -48,3 +48,14 @@ New Qimono (TM) code and documents: AGPL-3.0-or-later.
 - [P4. Always commit, always push](P4-always-commit-push.md)
 - [P11. Agent files](P11-agent-files.md): where agents find these rules.
 - [Lore](../culture/lore.md): the house joke about the h-word.
+
+## Was this useful?
+
+- [ ] Useful
+- [ ] Outdated
+- [ ] Incomplete
+- [ ] Other:
+
+In Obsidian, tick a box (and write after "Other:") and commit; the next
+[wiki rank](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/concepts/wiki-rank.md)
+run counts it and clears the boxes. On GitHub, [send feedback](https://github.com/qimono-repos/lancxu/issues/new?title=Wiki%20feedback%3A%20wiki/policies/P6-writing-teamwork.md&body=Page%3A%20https%3A//github.com/qimono-repos/fundamento/blob/trunk/wiki/policies/P6-writing-teamwork.md%0AUseful%20/%20outdated%20/%20incomplete%20/%20other%3A%20).
