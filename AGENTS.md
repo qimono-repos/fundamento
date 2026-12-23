@@ -22,13 +22,15 @@ It is an [LLM wiki](wiki/concepts/llm-wiki.md) of
 1. Follow the policies: P1 (language), P2 (Q-day game), P3 (fail fast),
    P4 (always commit, always push), P5 (naming), P6 (writing), P7 (domains),
    P8 (anti-web), P9 (machine roles), P10 (troubleshooting),
-   P11 (agent files), P12 (wiki first), P13 (project management). All are in [wiki/index.md](wiki/index.md).
+   P11 (agent files), P12 (wiki first), P13 (project management),
+   P14 (MCP out of the box). All are in [wiki/index.md](wiki/index.md).
 2. Never commit secrets. Never add a classical fallback.
 3. Commit author for Claude: `Claude_at_Qimono <claude@qimono.vip>`.
 4. Teach by default: explain what you did and why. The only pause is TS.
 5. End substantial work with a [HANDOFF](wiki/templates/handoff.md).
 6. If a repository has no `AGENTS.md`, `CLAUDE.md` or `wiki/`, open the pull
-   request that adds them (P11, P12).
+   request that adds them (P11, P12). A project with no MCP server, or one
+   without `summarize_this_project`, gets a Linear issue (P14).
 
 ## The three layers of this vault
 
