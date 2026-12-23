@@ -33,6 +33,10 @@ one, the same way it starts with `AGENTS.md` (P11) and `wiki/` (P12).
    - where to go next: README, wiki index, Linear project.
 5. **No secrets, no network.** The summary is read from the repository itself
    and works offline.
+6. **Written in a Lisp.** The MCP server is implemented in a Lisp language
+   (P1): Clojure by default (Babashka is a good fit for a small stdio server),
+   or Guile Scheme as in FIDI. Another language only if no Lisp is possible for
+   that project, and the pull request says why.
 
 ## Where the summary comes from
 
@@ -47,13 +51,14 @@ FIDI, merged in [qimono-repos/fidi#42](https://github.com/qimono-repos/fidi/pull
 `guile/fidi/howto.scm` holds the topics (the first one is
 `summarize_this_project`), and `guile/fidi/mcp.scm` serves them as the
 `fidi_howto` tool and as the `howto` and `summarize_this_project` prompts
-(`prompts/list`, `prompts/get`). Copy it. Follow P1 for the language of new
-servers.
+(`prompts/list`, `prompts/get`). It is Guile Scheme, a Lisp, as rule 6 asks.
+Copy it.
 
 ## Knowledge repositories
 
-FUNDAMENTO and LANCXU are markdown, not software. Their MCP server can be tiny:
-`summarize_this_project` returns the README's opening and the wiki index. It
+FUNDAMENTO and LANCXU are markdown, not software. Their MCP server can be tiny, and
+still in a Lisp: `summarize_this_project` returns the README's opening and the
+wiki index. It
 still counts as out of the box.
 
 ## Rollout
@@ -69,6 +74,7 @@ Each "to do" becomes a Linear issue in that project (P13).
 
 ## Related
 
+- [P1 Language](P1-language.md): why the server is written in a Lisp.
 - [P5 Naming](P5-naming.md): where the server's name comes from.
 - [P11 Agent files](P11-agent-files.md) and [P12 Wiki first](P12-wiki-first.md): the other day-one files of a repository.
 - [P13 Project management](P13-project-management.md): the rollout issues live in Linear.
