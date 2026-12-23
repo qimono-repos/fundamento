@@ -28,7 +28,7 @@ At the founding of Qimono (TM) the pillars are open source, technology, innovati
 
 ## The idea in one paragraph
 
-Qimono (TM) does not try to out-build Microsoft, Meta or Amazon. It wins where their scale turns into a cost: one product for millions, per-seat billing, one shared cloud, and classical fallbacks kept for compatibility with billions of old devices. A small, local, security-first company can be strict, cheap and close to the client in ways a giant cannot.
+Qimono (TM) does not try to out-build Microsoft, Meta or Amazon. It wins where their scale turns into a cost: one product for millions, per-seat billing, one shared cloud, and classical fallbacks kept for compatibility with billions of old devices. A small, local, security-first startup can be strict, cheap and close to the client in ways a giant cannot.
 
 ## Wording: security framework, not security layer
 

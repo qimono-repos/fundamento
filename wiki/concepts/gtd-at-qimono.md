@@ -1,0 +1,54 @@
+---
+title: "GTD at Qimono (TM)"
+type: concept
+status: living
+created: 2026-12-23
+updated: 2026-12-23
+---
+
+# GTD at Qimono (TM)
+
+Getting Things Done (GTD, David Allen) is how the Qimono (TM) startup keeps
+work out of people's heads and in a system they trust. We read it as
+concentric circles: the core is why we work, and each circle out is further
+from now.
+
+![How Qimono (TM) applies GTD](../../assets/gtd-concentric-circles.svg)
+
+## The circles
+
+| Circle | Band | What lives there | Where |
+|---|---|---|---|
+| FUNDAMENTO | core | why, rules, reference | this repository |
+| LANCXU | core | capture, clarify, weekly review, first next steps | [qimono-repos/lancxu](https://github.com/qimono-repos/lancxu), Linear Triage |
+| Next actions | in motion | the issues to do today and this week | Linear, team `QIM` |
+| Projects doing now | in motion | active, time-boxed outcomes | Linear projects, group monorepos |
+| Urgent projects | in motion | deadline-driven, queued | Linear projects |
+| Waiting for | in motion | delegated or blocked | Linear, Blocked |
+| Maybe later | later | someday/maybe | `lancxu/incubator/` |
+| Incubator | later | raw ideas, not yet clarified | `lancxu/incubator/` |
+
+The colours are bands: red is the core (who we are, how we launch), orange is
+committed work, yellow is not committed yet.
+
+## The five steps
+
+1. **Capture** everything into one inbox: Linear Triage.
+2. **Clarify** each item: under two minutes, do it; otherwise a next action, an
+   incubator idea, a reference page here, or the bin.
+3. **Organize** it into its circle.
+4. **Reflect** every week in LANCXU: inboxes to zero, every active project has a
+   next action, the incubator re-read. Ideas ripen inward.
+5. **Engage** from the next actions, not from whatever is loudest.
+
+## Why ideas live in git, not in Linear
+
+The Linear Free plan allows 250 active issues. Someday/maybe is the list that
+grows without limit, so it lives as markdown in `lancxu/incubator/`. An idea
+becomes a Linear issue only when it has a real next action.
+
+## Related
+
+- [P13 Project management](../policies/P13-project-management.md): the Linear rules these circles use.
+- [Single source of truth](single-source-of-truth.md): why each item lives in exactly one circle.
+- [Zettelkasten](zettelkasten.md): the incubator notes follow the same one-idea-per-page habit.
