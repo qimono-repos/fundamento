@@ -61,10 +61,25 @@ It is an [LLM wiki](wiki/concepts/llm-wiki.md) of
 - Cite where a claim comes from. Never invent mission, history or numbers.
 - The repository is public. No secrets, no personal data.
 
+## Guardian of FUNDAMENTO
+
+Every agent that touches this repository is its guardian:
+
+1. **Leave insight, not only content.** Every change adds at least one useful
+   explanation, connection or lesson to the wiki, not just the requested text.
+2. **Link generously.** Every new page links to at least three related pages and
+   is linked from at least one; a page nobody links to is an orphan.
+3. **Wiki before web.** Look here first, log hits, and file web findings back.
+4. **Rank at the end.** Run `bb tools/wiki-rank.bb > wiki/rank.md` and fix any
+   orphan it lists.
+
 ## Operations
 
 **Query.** Read `wiki/index.md`, open only the pages that can answer, and answer
-with links to them. If the answer is worth keeping, file it as a page.
+with links to them. If the answer is worth keeping, file it as a page. Log one
+line per page used in `wiki/hits.tsv` (`source` = `wiki`); if you had to search
+the web instead, log `web` and file what you found. The wiki wins every time it
+answers before the web does ([wiki rank](wiki/concepts/wiki-rank.md)).
 
 **Ingest.** Put the source in `raw/`. Read it. Update every page it changes, add
 new notes, then update `wiki/index.md` and append to `wiki/log.md`.

@@ -91,6 +91,7 @@ Each "to do" becomes a Linear issue in that group's initiative (P13).
 
 ## Related
 
+- [Model Context Protocol (MCP)](../concepts/mcp.md): what MCP is, and the reasons behind this policy.
 - [P1 Language](P1-language.md): why the server is written in a Lisp.
 - [P5 Naming](P5-naming.md): where the server's name comes from.
 - [P11 Agent files](P11-agent-files.md) and [P12 Wiki first](P12-wiki-first.md): the other day-one files of a repository.

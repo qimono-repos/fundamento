@@ -50,6 +50,8 @@ only exists somewhere else".
 | ARANGXU fixture generator | Python | PySCF and OpenFermion exist only in Python |
 | FIDI `rust/pq-probe`, `rust/zumi-core` | Rust | memory-safe TLS client for untrusted servers; post-quantum-only rustls provider, shared by ZUMI through UniFFI (FIDI `wiki/proposals/rust-sim-core.md`, `specs/zumi/ZUMI-003-pq-transport.md`) |
 | ZUMI (in FIDI) `android/` | ClojureDart (Lisp, clause 1); Kotlin only inside Flutter plugins | Lisp route for Android and Wear OS through Flutter: Tiles and complications (`wear_os_tiles`), haptic primitives (`haptic_kit`) and the watch UI (`wear_plus`) are reachable from Dart, so from ClojureDart; their Kotlin is plugin code, not ours. To be confirmed by a spike on the Galaxy Watch 5 (FIDI `specs/zumi/`) |
+| FIDI MCP server (`guile/fidi/mcp.scm`) | Guile Scheme (Lisp) | lives in Guix; JSON-RPC messages map onto association lists ([MCP](../concepts/mcp.md), [P14](P14-mcp-out-of-the-box.md)) |
+| FUNDAMENTO `tools/wiki-rank.bb` | Clojure via Babashka (Lisp, clause 1) | a small script that starts fast and needs no build ([wiki rank](../concepts/wiki-rank.md)) |
 
 ## Decided questions
 

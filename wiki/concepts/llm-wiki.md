@@ -42,3 +42,4 @@ at once, split it or add search. We are far from there.
 - [Zettelkasten](zettelkasten.md): the shape of one page.
 - [Memex](memex.md): the ancestor.
 - [P12. Wiki first](../policies/P12-wiki-first.md): the rule that spreads this to every repository.
+- [Wiki rank](wiki-rank.md): how we measure which pages carry weight and which get used.

@@ -40,3 +40,9 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 
 - Every project ships an MCP server named after the project; every server answers `summarize_this_project` (`/mcp__<project>__summarize_this_project`). Reference: FIDI (fidi#42). From LANCXU issue #4 / QIM-54.
 - P14: one MCP server and CLI per group monorepo, named after it; member servers (e.g. PROXORA) stay.
+
+## [2026-12-23] ingest | MCP concept, wiki rank, guardian rule
+
+- New: concepts/mcp.md (what MCP is, one server per initiative, why Lisp, mission and vision).
+- New: concepts/wiki-rank.md, tools/wiki-rank.bb (Babashka), hits.tsv and the generated rank.md.
+- AGENTS.md: guardian of FUNDAMENTO (insight, links, wiki before web, rank at the end); Query logs hits.
