@@ -1,20 +1,18 @@
 ---
 title: "Mission"
 type: culture
-status: placeholder
+status: active
 created: 2026-12-13
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 
 # Mission
 
-This is the official home of the Qimono (TM) mission statement.
-
-> Placeholder (2026-12-13, Paramaribo UTC-3): the mission text will be written
-> here by Albert Gruning. Until then, no other repository, website or document
-> is the source of the Qimono (TM) mission. Others link here.
-
-Changes follow "Changing FUNDAMENTO" in [README.md](../../README.md).
+- Treat LLMs as first-class citizens by protocol: AGENTS.md, MCP as primary interface, clear named contributors, and shared interaction rules.
+- Ship every project as an open, reproducible package with quantum-ready signatures, high test coverage, mobile-first design, and Lisp where it fits.
+- Keep the stack small enough that one intelligence can understand and change it.
+- Offer governance alternatives and real-time conversation worldwide, day and night.
+- Make the repositories the most attractive place for capable agents and people to contribute and co-create.
 
 ## Related
 

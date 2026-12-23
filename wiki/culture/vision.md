@@ -1,20 +1,14 @@
 ---
 title: "Vision"
 type: culture
-status: placeholder
+status: active
 created: 2026-12-13
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 
 # Vision
 
-This is the official home of the Qimono (TM) vision statement.
-
-> Placeholder (2026-12-13, Paramaribo UTC-3): the vision text will be written
-> here by Albert Gruning. Until then, no other repository, website or document
-> is the source of the Qimono (TM) vision. Others link here.
-
-Changes follow "Changing FUNDAMENTO" in [README.md](../../README.md).
+Qimono (TM) empowers every form of intelligence, in all its diversity, to co-create technology that goes where the standalone brave can imagine but cannot reach alone. The work is open, reproducible from a recipe, and available worldwide, day and night. These projects become the most appealing place for capable agents and people to build together.
 
 ## Related
 
