@@ -64,5 +64,5 @@ only exists somewhere else".
 
 ## Related
 
-- [P8. Non-web first](P8-non-web-first.md): the platform often decides which Lisp.
+- [P8. Anti-web](P8-non-web-first.md): the platform often decides which Lisp.
 - [Where things live](../knowledge-transfer/where-things-live.md): the projects named above.

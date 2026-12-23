@@ -12,3 +12,7 @@ Asked for by Albert Gruning, done by Claude. Modelled on
 - **Fixed:** the X-system example (`vizagxo`, not `vizajxo`); "seven policies" in onboarding; the status of P9 (merged on 2026-12-17); one-line summaries of P1 and P4.
 - **Different from the model:** relative markdown links instead of wikilinks, so links also work on GitHub; Obsidian templates are on.
 - **Left open:** conflicts and gaps are in the [backlog](backlog.md).
+
+## [2026-12-21] policy | P8 becomes Anti-web
+
+Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on WordPress, mobile-first; "beyond the web" is never a grouping.

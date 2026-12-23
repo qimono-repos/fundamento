@@ -21,7 +21,7 @@ It is an [LLM wiki](wiki/concepts/llm-wiki.md) of
 
 1. Follow the policies: P1 (language), P2 (Q-day game), P3 (fail fast),
    P4 (always commit, always push), P5 (naming), P6 (writing), P7 (domains),
-   P8 (non-web first), P9 (machine roles), P10 (troubleshooting),
+   P8 (anti-web), P9 (machine roles), P10 (troubleshooting),
    P11 (agent files), P12 (wiki first). All are in [wiki/index.md](wiki/index.md).
 2. Never commit secrets. Never add a classical fallback.
 3. Commit author for Claude: `Claude_at_Qimono <claude@qimono.vip>`.
