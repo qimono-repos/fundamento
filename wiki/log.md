@@ -39,3 +39,4 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-23] policy | P14 MCP out of the box (proposed)
 
 - Every project ships an MCP server named after the project; every server answers `summarize_this_project` (`/mcp__<project>__summarize_this_project`). Reference: FIDI (fidi#42). From LANCXU issue #4 / QIM-54.
+- P14: one MCP server and CLI per group monorepo, named after it; member servers (e.g. PROXORA) stay.

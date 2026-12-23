@@ -1,34 +1,40 @@
 ---
 title: "P14. MCP out of the box"
 type: policy
-status: proposed
+status: adopted
 created: 2026-12-23
 updated: 2026-12-23
 ---
 
 # P14. MCP out of the box
 
-Proposed 2026-12-23 (Paramaribo, UTC-3). Albert Gruning decides.
+Adopted 2026-12-23 (Paramaribo, UTC-3).
 
-**Every Qimono (TM) project ships an MCP server, and every MCP server answers
-`summarize_this_project`.** A new repository starts with that minimum on day
-one, the same way it starts with `AGENTS.md` (P11) and `wiki/` (P12).
+**Every group monorepo ships one MCP server and one command-line tool, named
+after the group, and every MCP server answers `summarize_this_project`.** A new
+repository starts with that minimum on day one, the same way it starts with
+`AGENTS.md` (P11) and `wiki/` (P12).
+
+One MCP per group, not per old repository: the group is the unit people and
+agents ask about (P13: group = Linear initiative = one monorepo). A member that
+already has its own MCP server keeps it; the group server sits on top.
 
 ## The minimum
 
-1. **Server name = project name.** The MCP server is named after the project's
-   naming-game name (P5) in lowercase ASCII, X-system included: `fidi`,
-   `lancxu`, `proxora`, `torcxo`. The command-line tool uses the same name, so
-   the Esperanto-born name is what people type.
+1. **Server name = monorepo name.** The MCP server and the command-line tool are
+   named after the group's naming-game name (P5), lowercase ASCII, X-system
+   included, the same as the monorepo: `fidi`, `kadvantejo`, `borso`, `marko`,
+   `trovu`, plus `fundamento` and `lancxu`. The Esperanto-born name is what
+   people type.
 2. **One prompt, `summarize_this_project`,** with no arguments. Clients show MCP
    prompts as slash commands, so in Claude Code it is
-   `/mcp__<project>__summarize_this_project`, for example
-   `/mcp__fidi__summarize_this_project`.
+   `/mcp__<monorepo>__summarize_this_project`, for example
+   `/mcp__kadvantejo__summarize_this_project`.
 3. **The same topic in the how-to tool,** for clients that only call tools:
-   `<project>_howto` answers `summarize_this_project` with the same text.
+   `<monorepo>_howto` answers `summarize_this_project` with the same text.
 4. **The answer is one page:**
-   - what the project is, and what its name means;
-   - its members or parts;
+   - what the group is, and what its name means;
+   - its members, and which of them have their own MCP server;
    - its honest status: what works today, what does not yet;
    - where to go next: README, wiki index, Linear project.
 5. **No secrets, no network.** The summary is read from the repository itself
@@ -41,7 +47,7 @@ one, the same way it starts with `AGENTS.md` (P11) and `wiki/` (P12).
 ## Where the summary comes from
 
 Single source of truth: the summary is built from, or kept in step with, the
-project's `README.md`, `AGENTS.md` and `wiki/index.md`. When those change, the
+monorepo's `README.md`, `AGENTS.md` and `wiki/index.md`. When those change, the
 summary changes in the same pull request. A summary that disagrees with the
 README is a bug.
 
@@ -61,16 +67,27 @@ still in a Lisp: `summarize_this_project` returns the README's opening and the
 wiki index. It
 still counts as out of the box.
 
+## Member servers
+
+A member that already ships an MCP server (PROXORA, for example) keeps it, under
+its own name (`proxora`). It adds `summarize_this_project` for itself when it is
+next touched. The group server names it in its summary, so an agent can find it.
+
 ## Rollout
 
-| Repository | Server | Status |
-|---|---|---|
-| `fidi` | `fidi` | done (fidi#42) |
-| `kadvantejo` (PROXORA, TORCXO, QU and others) | one per product: `proxora`, `torcxo`, ... | to check |
-| `borso`, `marko`, `trovu` | one per product | to do |
-| `lancxu`, `fundamento` | `lancxu`, `fundamento` | to do (tiny) |
+One server per monorepo, so one Linear issue per group:
 
-Each "to do" becomes a Linear issue in that project (P13).
+| Monorepo | Server and CLI | Status |
+|---|---|---|
+| `fidi` | `fidi` | done (fidi#42); the monorepo is merged (fidi#38) |
+| `kadvantejo` (QU, PROXORA, TORCXO, ELSTARU, course repos) | `kadvantejo` | to do; PROXORA's own server stays |
+| `borso` (THE-PORKETO, QimonoPortfolio, porketo76) | `borso` | to do |
+| `marko` (STILo, RAKONTU) | `marko` | to do |
+| `trovu` (GUWABY) | `trovu` | to do |
+| `lancxu` | `lancxu` | to do (tiny) |
+| `fundamento` | `fundamento` | to do (tiny) |
+
+Each "to do" becomes a Linear issue in that group's initiative (P13).
 
 ## Related
 
