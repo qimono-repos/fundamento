@@ -41,6 +41,21 @@ committed work, yellow is not committed yet.
    next action, the incubator re-read. Ideas ripen inward.
 5. **Engage** from the next actions, not from whatever is loudest.
 
+## GTD as a team habit
+
+GTD was designed for one person. Qimono (TM) runs it as a team habit: agile
+simplified, GTD on steroids. The rule that makes it work is about the week, not
+the weekday:
+
+- **Once per week, non-negotiable.** Every ISO week has exactly one weekly
+  review, written to `lancxu/reviews/YYYY-Www.md`.
+- **The day is negotiable.** Members pick the day that week by availability.
+  A holiday, a trip or an outage moves the day; it never skips the week.
+- **Late is better than skipped.** A review on Sunday still counts for its week.
+
+People and agents both take part: an agent can gather Triage, the inbox and the
+incubator before the review, and people decide.
+
 ## Why ideas live in git, not in Linear
 
 The Linear Free plan allows 250 active issues. Someday/maybe is the list that

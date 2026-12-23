@@ -68,7 +68,7 @@ steps ([GTD at Qimono (TM)](../concepts/gtd-at-qimono.md)).
 - **Priority:** Urgent, High, Medium, Low. That is the whole system.
 - **Status:** Backlog, Todo, In Progress, In Review, Done, Canceled.
 - **GitHub pull requests** are linked for the whole `qimono-repos` organization: a key in a branch or a `Fixes` line moves the issue.
-- **GitHub issue sync** is two-way with one repository only (a Linear team syncs with a single repository): `qimono-repos/lancxu`, the startup's launch pad. It is private.
+- **GitHub issue sync** is two-way with one repository only (a Linear team syncs with a single repository): `qimono-repos/lancxu`, the startup's launch pad. It is public: a board anyone can read, so no secrets or personal data in issues.
 
 Estimates, points and ceremonies are optional. Use them only if they help.
 

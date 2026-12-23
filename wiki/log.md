@@ -34,3 +34,4 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 - New concept page with the concentric circles picture: FUNDAMENTO, LANCXU, next actions, projects, waiting for, maybe later, incubator.
 - P13: LANCXU is the launch pad; GitHub issue sync moves to `qimono-repos/lancxu`.
 - Wording: Qimono (TM) is a startup, not a company.
+- Weekly review: once per ISO week, non-negotiable; the day is negotiable. LANCXU is public.
