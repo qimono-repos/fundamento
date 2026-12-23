@@ -9,4 +9,4 @@ transcripts, PDFs, articles, exported chats.
 
 How a source becomes knowledge: "Ingest" in [AGENTS.md](../AGENTS.md).
 
-Empty today. The first candidate is in the [backlog](../wiki/backlog.md).
+Empty today. The first candidate is the naming game dossier (QIM-40).

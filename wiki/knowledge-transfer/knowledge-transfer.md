@@ -25,6 +25,7 @@ Qimono (TM) knows. If it is not in a wiki, it has not been transferred.
 | Qimono (TM) as a whole | this wiki |
 | one project | the `wiki/` of that repository |
 | a machine or the network | `qimono-repos/dotfiles` |
+| a task, or something still undecided | Linear ([P13](../policies/P13-project-management.md)) |
 | a secret | never in a repository |
 
 This wiki is internal in scope, not secret: the repository is public. Write

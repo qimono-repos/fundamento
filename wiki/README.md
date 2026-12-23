@@ -8,6 +8,8 @@ full reasoning is in [LLM wiki](concepts/llm-wiki.md).
 
 - [index.md](index.md): every page, one line each. Start here.
 - [log.md](log.md): what changed and when. Append-only.
-- [backlog.md](backlog.md): what is missing, and reminders for agents.
+
+What is missing is not a file here: it is tracked in Linear
+([P13](policies/P13-project-management.md)).
 
 How to write a page: [AGENTS.md](../AGENTS.md).

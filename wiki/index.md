@@ -2,7 +2,8 @@
 
 Every page of FUNDAMENTO, one line each. Read this first, then open only what you
 need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
-[log](log.md); what is missing is in the [backlog](backlog.md).
+[log](log.md); what is missing is in [Linear](https://linear.app/qimono-workspace/project/fundamento-2c2455df452a)
+([how](policies/P13-project-management.md)).
 
 ## Policies
 
@@ -20,6 +21,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 | P10 | [Troubleshooting (TS)](policies/P10-troubleshooting.md) | "TS": maximum autonomy first, blockers second, caveman talk, no teaching until fixed |
 | P11 | [Agent files](policies/P11-agent-files.md) | `AGENTS.md` has the content, `CLAUDE.md` is one line pointing to it |
 | P12 | [Wiki first](policies/P12-wiki-first.md) | every repository has a `wiki/`; `docs/` is renamed |
+| P13 | [Project management](policies/P13-project-management.md) | work is tracked in Linear, never in a file |
 
 ## Onboarding
 

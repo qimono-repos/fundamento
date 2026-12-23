@@ -30,6 +30,7 @@ Every Qimono (TM) repository works this way: see
 | an AI teammate | [AGENTS.md](AGENTS.md), then the [index](wiki/index.md) |
 | chasing a bug right now | say `TS` and see [P10](wiki/policies/P10-troubleshooting.md) |
 | looking for a rule, a story or a project | the [index](wiki/index.md) |
+| looking for what to do next | [Linear](https://linear.app/qimono-workspace/project/fundamento-2c2455df452a), and [P13](wiki/policies/P13-project-management.md) for how we use it |
 | handing something over | [Knowledge transfer](wiki/knowledge-transfer/knowledge-transfer.md) |
 
 ## Open it in Obsidian

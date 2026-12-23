@@ -11,8 +11,20 @@ Asked for by Albert Gruning, done by Claude. Modelled on
 - **Added:** P10, P11 and P12 (proposed), ten concept notes, lore, knowledge transfer pages, templates, index, log, backlog, Obsidian settings, `raw/`.
 - **Fixed:** the X-system example (`vizagxo`, not `vizajxo`); "seven policies" in onboarding; the status of P9 (merged on 2026-12-17); one-line summaries of P1 and P4.
 - **Different from the model:** relative markdown links instead of wikilinks, so links also work on GitHub; Obsidian templates are on.
-- **Left open:** conflicts and gaps are in the [backlog](backlog.md).
+- **Left open:** conflicts and gaps are in `backlog.md` (moved to Linear later the same day).
 
 ## [2026-12-21] policy | P8 becomes Anti-web
 
 Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on WordPress, mobile-first; "beyond the web" is never a grouping.
+
+## [2026-12-21] refactor | The backlog moves to Linear
+
+- **Moved:** the 12 items of `wiki/backlog.md` became QIM-33 to QIM-45 in the new Linear project FUNDAMENTO (Mission and Vision are now two issues). The file is deleted.
+- **Added:** P13, project management (proposed).
+- **Adopted:** P10, P11 and P12, merged in pull request #4.
+
+## [2026-12-21] refactor | Groups, initiatives and monorepos
+
+- Five groups, each one Linear initiative and one monorepo: FIDI, Kad-VANTEJO, BORSO, MARKO, TROVU.
+- P13 now explains groups, projects with an end, and one Claude chat per project.
+- Repository map and rollout updated; lore gains Kad-VANTEJO.

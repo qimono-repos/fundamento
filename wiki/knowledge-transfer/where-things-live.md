@@ -13,10 +13,13 @@ A map from "I need to know about X" to the repository that knows it.
 | Repository | What it is |
 |---|---|
 | `qimono-repos/fundamento` | this: rules, onboarding, knowledge transfer, culture |
-| [`qimono-repos/fidi`](https://github.com/qimono-repos/fidi) | FIDI, the quantum-ready Guix package suite, with ARANGXU and ZUMI inside |
-| [`qimono-repos/dotfiles`](https://github.com/qimono-repos/dotfiles) | the fleet: machines, the Guix lobby, SSH and TLS settings |
-| [`qimono-repos/stilo`](https://github.com/qimono-repos/stilo) | the design system: palette, materials, mascots |
-| [`qimono-repos/mit-x-pro-wiki`](https://github.com/qimono-repos/mit-x-pro-wiki) | the course vault this wiki is modelled on |
+| [`fidi`](https://github.com/qimono-repos/fidi) | **FIDI**: the Guix suite, ARANGXU, ZUMI, and the fleet in `dotfiles/` |
+| `kadvantejo` (today [`qu`](https://github.com/qimono-repos/qu)) | **Kad-VANTEJO**, the quantum lab: QU, PROXORA, TORCXO, ELSTARU, course notes (`mit-x-pro-wiki/`) |
+| `borso` (today [`the-porketo`](https://github.com/qimono-repos/the-porketo)) | **BORSO**, finance: THE-PORKETO and its apps |
+| `marko` (today [`stilo`](https://github.com/qimono-repos/stilo)) | **MARKO**, the brand: STILo (palette, mascots) and RAKONTU |
+| `trovu` (today [`guwaby-mono`](https://github.com/qimono-repos/guwaby-mono)) | **TROVU**: GUWABY, pet tracking |
+
+The group monorepos are open pull requests until merged; QIM-50 renames them.
 
 Domains and what runs on each: [P7](../policies/P7-domains.md).
 
