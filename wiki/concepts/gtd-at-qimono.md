@@ -52,6 +52,10 @@ the weekday:
 - **The day is negotiable.** Members pick the day that week by availability.
   A holiday, a trip or an outage moves the day; it never skips the week.
 - **Late is better than skipped.** A review on Sunday still counts for its week.
+- **The rhythm is a default, not a cage.** Month ends, quarter closes and
+  launches can reshape it; ideas such as a month-shaped or lunar rhythm wait in
+  `lancxu/incubator/review-rhythm.md`. The master of ceremonies role is in
+  `lancxu/skills/mc__as__scrum-master.md`.
 
 People and agents both take part: an agent can gather Triage, the inbox and the
 incubator before the review, and people decide.
