@@ -46,3 +46,4 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 - New: concepts/mcp.md (what MCP is, one server per initiative, why Lisp, mission and vision).
 - New: concepts/wiki-rank.md, tools/wiki-rank.bb (Babashka), hits.tsv and the generated rank.md.
 - AGENTS.md: guardian of FUNDAMENTO (insight, links, wiki before web, rank at the end); Query logs hits.
+- Every wiki page ends with "Was this useful?" (useful, outdated, incomplete, other); `wiki-rank.bb --harvest` turns ticks into hits and flags.

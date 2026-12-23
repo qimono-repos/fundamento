@@ -46,7 +46,7 @@ Wiki answers: 9. Web searches: 0. The wiki answered 100% of the logged questions
 | 31 | [concepts/wiki-rank.md](concepts/wiki-rank.md) | 0.13 | 0.014 | 0 | 3 |
 | 32 | [onboarding/day-1-and-week-1.md](onboarding/day-1-and-week-1.md) | 0.12 | 0.014 | 0 | 3 |
 | 33 | [concepts/x-system.md](concepts/x-system.md) | 0.12 | 0.014 | 0 | 2 |
-| 34 | [templates/note.md](templates/note.md) | 0.12 | 0.014 | 0 | 2 |
+| 34 | [templates/note.md](templates/note.md) | 0.12 | 0.014 | 0 | 3 |
 | 35 | [policies/P9-machine-roles.md](policies/P9-machine-roles.md) | 0.12 | 0.014 | 0 | 2 |
 | 36 | [templates/handoff.md](templates/handoff.md) | 0.12 | 0.013 | 0 | 4 |
 | 37 | [templates/ts-report.md](templates/ts-report.md) | 0.10 | 0.012 | 0 | 2 |
@@ -56,6 +56,12 @@ Wiki answers: 9. Web searches: 0. The wiki answered 100% of the logged questions
 | 41 | [knowledge-transfer/open-the-vault.md](knowledge-transfer/open-the-vault.md) | 0.06 | 0.007 | 0 | 3 |
 | 42 | [log.md](log.md) | 0.06 | 0.007 | 0 | 2 |
 | 43 | [README.md](README.md) | 0.04 | 0.004 | 0 | 1 |
+
+## Flagged by readers
+
+Ticked as outdated, incomplete or other in the page's "Was this useful?" box. Each one becomes a Linear issue or a fix (Lint, `AGENTS.md`).
+
+None.
 
 ## Orphans
 

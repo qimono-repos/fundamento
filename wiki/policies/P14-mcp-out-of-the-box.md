@@ -96,3 +96,14 @@ Each "to do" becomes a Linear issue in that group's initiative (P13).
 - [P5 Naming](P5-naming.md): where the server's name comes from.
 - [P11 Agent files](P11-agent-files.md) and [P12 Wiki first](P12-wiki-first.md): the other day-one files of a repository.
 - [P13 Project management](P13-project-management.md): the rollout issues live in Linear.
+
+## Was this useful?
+
+- [ ] Useful
+- [ ] Outdated
+- [ ] Incomplete
+- [ ] Other:
+
+In Obsidian, tick a box (and write after "Other:") and commit; the next
+[wiki rank](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/concepts/wiki-rank.md)
+run counts it and clears the boxes. On GitHub, [send feedback](https://github.com/qimono-repos/lancxu/issues/new?title=Wiki%20feedback%3A%20wiki/policies/P14-mcp-out-of-the-box.md&body=Page%3A%20https%3A//github.com/qimono-repos/fundamento/blob/trunk/wiki/policies/P14-mcp-out-of-the-box.md%0AUseful%20/%20outdated%20/%20incomplete%20/%20other%3A%20).

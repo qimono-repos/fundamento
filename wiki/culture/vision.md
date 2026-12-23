@@ -14,3 +14,14 @@ Qimono (TM) empowers every form of intelligence, in all its diversity, to co-cre
 
 - [Mission](mission.md)
 - [David vs Goliath](../strategy/david-vs-goliath.md): raw material for this text.
+
+## Was this useful?
+
+- [ ] Useful
+- [ ] Outdated
+- [ ] Incomplete
+- [ ] Other:
+
+In Obsidian, tick a box (and write after "Other:") and commit; the next
+[wiki rank](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/concepts/wiki-rank.md)
+run counts it and clears the boxes. On GitHub, [send feedback](https://github.com/qimono-repos/lancxu/issues/new?title=Wiki%20feedback%3A%20wiki/culture/vision.md&body=Page%3A%20https%3A//github.com/qimono-repos/fundamento/blob/trunk/wiki/culture/vision.md%0AUseful%20/%20outdated%20/%20incomplete%20/%20other%3A%20).

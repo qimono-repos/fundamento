@@ -8,6 +8,10 @@
 ;;   2. hits:   wiki/hits.tsv, one line each time a person or an agent answered
 ;;              something from a page (what is actually useful).
 ;; score = 0.5 * links + 0.5 * hits, each scaled to 0..1.
+;;
+;; With --harvest it first reads the "Was this useful?" boxes ticked on each page,
+;; appends one hits.tsv line per tick (source useful / outdated / incomplete /
+;; other, who = human), and clears the boxes. Run it with --harvest, then commit.
 (require '[clojure.java.io :as io]
          '[clojure.string :as str])
 
@@ -56,6 +60,30 @@
 
 (def pr (pagerank pages (fn [v] (filter (set pages) (graph v))) 0.85 60))
 
+;; --- harvest the "Was this useful?" boxes ------------------------------------
+(def kinds {"Useful" "useful" "Outdated" "outdated" "Incomplete" "incomplete" "Other:" "other"})
+(def today (str (java.time.LocalDate/now (java.time.ZoneId/of "America/Paramaribo"))))
+
+(defn harvest-page! [f]
+  (let [s (slurp f)
+        idx (str/index-of s "## Was this useful?")]
+    (when idx
+      (let [head (subs s 0 idx) foot (subs s idx)
+            ticks (for [[_ label rest] (re-seq #"(?m)^- \[[xX]\] (Useful|Outdated|Incomplete|Other:)(.*)$" foot)]
+                    [(kinds label) (str/trim rest)])]
+        (when (seq ticks)
+          (spit "wiki/hits.tsv"
+                (apply str (for [[k note] ticks]
+                             (str today "\thuman\t" f "\t" k "\t" (if (str/blank? note) "ticked in the page" note) "\n")))
+                :append true)
+          (spit f (str head (-> foot
+                                (str/replace #"(?m)^- \[[xX]\] Other:.*$" "- [ ] Other:")
+                                (str/replace #"(?m)^- \[[xX]\] " "- [ ] "))))
+          (binding [*out* *err*] (println "harvested" (count ticks) "from" f)))))))
+
+(when (some #{"--harvest"} *command-line-args*)
+  (run! harvest-page! pages))
+
 (def hit-rows
   (let [f (io/file "wiki/hits.tsv")]
     (if (.exists f)
@@ -64,7 +92,8 @@
            (map #(str/split % #"\t")))
       [])))
 
-(def wiki-hits (frequencies (for [[_ _ page source] hit-rows :when (= source "wiki")] page)))
+(def wiki-hits (frequencies (for [[_ _ page source] hit-rows :when (#{"wiki" "useful"} source)] page)))
+(def flags (frequencies (for [[_ _ page source] hit-rows :when (#{"outdated" "incomplete" "other"} source)] [page source])))
 (def web-count (count (filter #(= "web" (nth % 3 nil)) hit-rows)))
 (def wiki-count (count (filter #(= "wiki" (nth % 3 nil)) hit-rows)))
 
@@ -89,6 +118,11 @@
 (println "|---|---|---|---|---|---|")
 (doseq [[i p] (map-indexed vector (sort-by (comp - score) pages))]
   (println (format "| %d | %s | %.2f | %.3f | %d | %d |" (inc i) (link p) (score p) (pr p) (get wiki-hits p 0) (get inbound p 0))))
+(println "\n## Flagged by readers\n")
+(println "Ticked as outdated, incomplete or other in the page's \"Was this useful?\" box. Each one becomes a Linear issue or a fix (Lint, `AGENTS.md`).\n")
+(if (seq flags)
+  (doseq [[[p k] c] (sort-by (comp - val) flags)] (println (format "- %s: %s ×%d" (link p) k c)))
+  (println "None."))
 (let [orphans (filter #(and (zero? (get inbound % 0)) (not (#{"wiki/index.md" "wiki/README.md"} %))) pages)]
   (println "\n## Orphans\n")
   (println "Pages that no page links to, apart from the index. Link them from a related page.\n")

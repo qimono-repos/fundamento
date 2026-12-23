@@ -43,3 +43,14 @@ at once, split it or add search. We are far from there.
 - [Memex](memex.md): the ancestor.
 - [P12. Wiki first](../policies/P12-wiki-first.md): the rule that spreads this to every repository.
 - [Wiki rank](wiki-rank.md): how we measure which pages carry weight and which get used.
+
+## Was this useful?
+
+- [ ] Useful
+- [ ] Outdated
+- [ ] Incomplete
+- [ ] Other:
+
+In Obsidian, tick a box (and write after "Other:") and commit; the next
+[wiki rank](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/concepts/wiki-rank.md)
+run counts it and clears the boxes. On GitHub, [send feedback](https://github.com/qimono-repos/lancxu/issues/new?title=Wiki%20feedback%3A%20wiki/concepts/llm-wiki.md&body=Page%3A%20https%3A//github.com/qimono-repos/fundamento/blob/trunk/wiki/concepts/llm-wiki.md%0AUseful%20/%20outdated%20/%20incomplete%20/%20other%3A%20).

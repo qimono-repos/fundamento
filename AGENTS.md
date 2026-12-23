@@ -70,8 +70,10 @@ Every agent that touches this repository is its guardian:
 2. **Link generously.** Every new page links to at least three related pages and
    is linked from at least one; a page nobody links to is an orphan.
 3. **Wiki before web.** Look here first, log hits, and file web findings back.
-4. **Rank at the end.** Run `bb tools/wiki-rank.bb > wiki/rank.md` and fix any
-   orphan it lists.
+4. **Rank at the end.** Run `bb tools/wiki-rank.bb --harvest > wiki/rank.md`,
+   fix any orphan it lists, and act on pages readers flagged.
+5. **Every page ends with "Was this useful?"**, copied from
+   [the note template](wiki/templates/note.md).
 
 ## Operations
 
