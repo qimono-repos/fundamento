@@ -22,6 +22,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 | P11 | [Agent files](policies/P11-agent-files.md) | `AGENTS.md` has the content, `CLAUDE.md` is one line pointing to it |
 | P12 | [Wiki first](policies/P12-wiki-first.md) | every repository has a `wiki/`; `docs/` is renamed |
 | P13 | [Project management](policies/P13-project-management.md) | work is tracked in Linear, never in a file |
+| P14 | [MCP out of the box](policies/P14-mcp-out-of-the-box.md) | every project ships an MCP server, written in a Lisp, that answers `summarize_this_project` (proposed) |
 
 ## Onboarding
 

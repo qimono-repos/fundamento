@@ -35,3 +35,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 - P13: LANCXU is the launch pad; GitHub issue sync moves to `qimono-repos/lancxu`.
 - Wording: Qimono (TM) is a startup, not a company.
 - Weekly review: once per ISO week, non-negotiable; the day is negotiable. LANCXU is public.
+
+## [2026-12-23] policy | P14 MCP out of the box (proposed)
+
+- Every project ships an MCP server named after the project; every server answers `summarize_this_project` (`/mcp__<project>__summarize_this_project`). Reference: FIDI (fidi#42). From LANCXU issue #4 / QIM-54.
