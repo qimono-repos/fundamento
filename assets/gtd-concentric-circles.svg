@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 900" width="1320" height="900" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<title>How Qimono (TM) applies GTD: concentric circles</title>
+<desc>Nested circles share one edge on the left. FUNDAMENTO is the core, LANCXU wraps it, then next actions, projects doing now, urgent projects, waiting for, maybe later and the incubator. Ideas move inward at every weekly review.</desc>
+<ellipse cx="655" cy="452" rx="615" ry="347.5" fill="#D9A400" fill-opacity="0.045" stroke="#D9A400" stroke-width="3"/>
+<ellipse cx="592" cy="452" rx="540" ry="310.0" fill="#D9A400" fill-opacity="0.05" stroke="#D9A400" stroke-width="3"/>
+<ellipse cx="529" cy="452" rx="465" ry="272.5" fill="#E8761B" fill-opacity="0.045" stroke="#E8761B" stroke-width="3"/>
+<ellipse cx="466" cy="452" rx="390" ry="235.0" fill="#E8761B" fill-opacity="0.05" stroke="#E8761B" stroke-width="3"/>
+<ellipse cx="403" cy="452" rx="315" ry="197.5" fill="#E8761B" fill-opacity="0.06" stroke="#E8761B" stroke-width="3"/>
+<ellipse cx="340" cy="452" rx="240" ry="160.0" fill="#E8761B" fill-opacity="0.07" stroke="#E8761B" stroke-width="3"/>
+<ellipse cx="277" cy="452" rx="165" ry="122.5" fill="#D93B3B" fill-opacity="0.08" stroke="#D93B3B" stroke-width="3"/>
+<ellipse cx="214" cy="452" rx="90" ry="85.0" fill="#D93B3B" fill-opacity="0.1" stroke="#D93B3B" stroke-width="3"/>
+<text x="214" y="442" text-anchor="middle" font-size="19" font-weight="700" fill="#D93B3B">FUNDAMENTO</text>
+<text x="214" y="468" text-anchor="middle" font-size="15" fill="#8A8A8A">why · rules</text>
+<text x="373.0" y="432" text-anchor="middle" font-size="19" font-weight="700" fill="#D93B3B">LANCXU</text>
+<text x="373.0" y="458" text-anchor="middle" font-size="15" fill="#8A8A8A">capture · clarify</text>
+<text x="373.0" y="478" text-anchor="middle" font-size="15" fill="#8A8A8A">review · launch</text>
+<text x="511.0" y="432" text-anchor="middle" font-size="19" font-weight="700" fill="#E8761B">Next actions</text>
+<text x="511.0" y="458" text-anchor="middle" font-size="15" fill="#8A8A8A">Linear issues</text>
+<text x="511.0" y="478" text-anchor="middle" font-size="15" fill="#8A8A8A">today, this week</text>
+<text x="649.0" y="432" text-anchor="middle" font-size="19" font-weight="700" fill="#E8761B">Projects</text>
+<text x="649.0" y="458" text-anchor="middle" font-size="15" fill="#8A8A8A">doing now</text>
+<text x="649.0" y="478" text-anchor="middle" font-size="15" fill="#8A8A8A">active projects</text>
+<text x="787.0" y="432" text-anchor="middle" font-size="19" font-weight="700" fill="#E8761B">Urgent</text>
+<text x="787.0" y="458" text-anchor="middle" font-size="15" fill="#8A8A8A">projects</text>
+<text x="787.0" y="478" text-anchor="middle" font-size="15" fill="#8A8A8A">deadline-driven</text>
+<text x="925.0" y="432" text-anchor="middle" font-size="19" font-weight="700" fill="#E8761B">Waiting for</text>
+<text x="925.0" y="458" text-anchor="middle" font-size="15" fill="#8A8A8A">delegated</text>
+<text x="925.0" y="478" text-anchor="middle" font-size="15" fill="#8A8A8A">blocked</text>
+<text x="1063.0" y="442" text-anchor="middle" font-size="19" font-weight="700" fill="#D9A400">Maybe later</text>
+<text x="1063.0" y="468" text-anchor="middle" font-size="15" fill="#8A8A8A">someday/maybe</text>
+<text x="1201.0" y="432" text-anchor="middle" font-size="19" font-weight="700" fill="#D9A400">Incubator</text>
+<text x="1201.0" y="458" text-anchor="middle" font-size="15" fill="#8A8A8A">raw ideas</text>
+<text x="1201.0" y="478" text-anchor="middle" font-size="15" fill="#8A8A8A">kovejo</text>
+<text x="60" y="48" font-size="30" font-weight="700" fill="#8A8A8A">How Qimono (TM) applies GTD</text>
+<text x="60" y="78" font-size="16" fill="#8A8A8A">The core is why we work; each circle out is further from now. Ideas ripen inward at every weekly review.</text>
+<circle cx="70" cy="856" r="9" fill="#D93B3B" fill-opacity=".25" stroke="#D93B3B" stroke-width="3"/>
+<text x="90" y="862" font-size="16" fill="#8A8A8A">Core: who we are, how we launch</text>
+<circle cx="490" cy="856" r="9" fill="#E8761B" fill-opacity=".25" stroke="#E8761B" stroke-width="3"/>
+<text x="510" y="862" font-size="16" fill="#8A8A8A">In motion: committed work</text>
+<circle cx="910" cy="856" r="9" fill="#D9A400" fill-opacity=".25" stroke="#D9A400" stroke-width="3"/>
+<text x="930" y="862" font-size="16" fill="#8A8A8A">Later: not committed yet</text>
+</svg>

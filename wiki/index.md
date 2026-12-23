@@ -51,6 +51,7 @@ How we work:
 - [Memex](concepts/memex.md): the 1945 idea behind both.
 - [Teaching mode](concepts/teaching-mode.md): the default of every agent.
 - [Single source of truth](concepts/single-source-of-truth.md): each fact in one place, links everywhere else.
+- [GTD at Qimono (TM)](concepts/gtd-at-qimono.md): Getting Things Done as concentric circles, run from LANCXU.
 
 What we say and mean:
 

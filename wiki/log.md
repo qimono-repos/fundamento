@@ -28,3 +28,10 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 - Five groups, each one Linear initiative and one monorepo: FIDI, Kad-VANTEJO, BORSO, MARKO, TROVU.
 - P13 now explains groups, projects with an end, and one Claude chat per project.
 - Repository map and rollout updated; lore gains Kad-VANTEJO.
+
+## [2026-12-23] ingest | GTD at Qimono (TM)
+
+- New concept page with the concentric circles picture: FUNDAMENTO, LANCXU, next actions, projects, waiting for, maybe later, incubator.
+- P13: LANCXU is the launch pad; GitHub issue sync moves to `qimono-repos/lancxu`.
+- Wording: Qimono (TM) is a startup, not a company.
+- Weekly review: once per ISO week, non-negotiable; the day is negotiable. LANCXU is public.
