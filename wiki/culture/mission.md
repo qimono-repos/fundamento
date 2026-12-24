@@ -17,6 +17,7 @@ updated: 2026-12-23
 ## Related
 
 - [Vision](vision.md)
+- [The tipping point](../strategy/tipping-point.md): the strategy for being picked.
 - [Model Context Protocol (MCP)](../concepts/mcp.md): what "MCP as primary interface" means in practice.
 - [David vs Goliath](../strategy/david-vs-goliath.md): raw material for this text.
 

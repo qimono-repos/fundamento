@@ -104,6 +104,7 @@ the project already lives in Guix, as FIDI does.
 - [P1 Language](../policies/P1-language.md): why the servers are Lisp.
 - [Agents first](agents-first.md): MCP is how products put agents first.
 - [LLM wiki](llm-wiki.md): the summary an MCP server returns comes from the wiki.
+- [The tipping point](../strategy/tipping-point.md): tool descriptions are landing pages for agents.
 - Reference code: `guile/fidi/mcp.scm` and `guile/fidi/howto.scm` in [qimono-repos/fidi](https://github.com/qimono-repos/fidi).
 
 ## Was this useful?

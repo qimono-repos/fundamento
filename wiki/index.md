@@ -66,6 +66,7 @@ What we say and mean:
 ## Strategy
 
 - [David with vs Goliath?](strategy/david-vs-goliath.md): our strengths against the giants, the IoT open call, three candidate clients. Brainstorm, not policy.
+- [The tipping point](strategy/tipping-point.md): how Qimono (TM) gets chosen by people and agents; Linux, iPhone and ChatGPT lessons, viral loops, one spearhead. Brainstorm, not policy.
 
 ## Templates
 

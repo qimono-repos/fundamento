@@ -14,6 +14,7 @@ Qimono (TM) empowers every form of intelligence, in all its diversity, to co-cre
 
 - [Mission](mission.md)
 - [David vs Goliath](../strategy/david-vs-goliath.md): raw material for this text.
+- [The tipping point](../strategy/tipping-point.md): how "the most appealing place" becomes true.
 
 ## Was this useful?
 
