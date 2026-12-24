@@ -114,6 +114,7 @@ So our public wording is **"quantum-benchmarked"**: the client gets cheaper deli
 - [Quantum-benchmarked](../concepts/quantum-benchmarked.md)
 - [Agents first](../concepts/agents-first.md)
 - [Mission](../culture/mission.md) and [Vision](../culture/vision.md): where these ideas may end up.
+- [The tipping point](tipping-point.md): winning against giants is not enough; this is how we get picked.
 
 ## Was this useful?
 

@@ -25,6 +25,7 @@ purpose: play as if the computer exists and the harvest already happened.
 
 - [P2. The Q-day game](../policies/P2-q-day-game.md)
 - [P3. Fail fast, never fall back](../policies/P3-fail-fast.md)
+- [The tipping point](../strategy/tipping-point.md): this fear is an overstory Qimono (TM) rides; encryption is being commoditized, authentication is the open half.
 
 ## Was this useful?
 

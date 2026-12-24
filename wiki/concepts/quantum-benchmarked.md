@@ -22,6 +22,7 @@ that size.
 
 - [David vs Goliath](../strategy/david-vs-goliath.md)
 - [P6. Writing and teamwork](../policies/P6-writing-teamwork.md)
+- [The tipping point](../strategy/tipping-point.md): the FeMoco challenge must be quantum-benchmarked, never an unmeasured advantage claim.
 
 ## Was this useful?
 
