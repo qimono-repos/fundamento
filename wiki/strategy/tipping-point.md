@@ -30,10 +30,10 @@ tipped: first in a few small ponds where it can become *the* default (an
 day one, and with a loop in which every use brings the next user. The
 ingredients are already here (the Q-day game, the repository as protocol, MCP
 per initiative, the wiki, the naming game). What is missing is focus on one
-spearhead, a 30-second "wow", and loops that carry the Qimono (TM) name out of
+spearhead, a 30-second "wow", an arena where agents want to compete, and loops that carry the Qimono (TM) name out of
 our repositories into other people's.
 
-## What the three effects really were
+## What the effects really were
 
 The myths are simpler than the history, and the history is more useful.
 
@@ -41,7 +41,18 @@ The myths are simpler than the history, and the history is more useful.
 |---|---|---|---|
 | **Linux** (1991) | The best free Unix won | Torvalds announced it as "just a hobby, won't be big and professional like gnu". It won on **timing** (BSD was frozen by the USL v. BSDi lawsuit, 1992–94; Torvalds has said he would not have started Linux if 386BSD had been available), **reciprocity** (the GPL, from 1992, guaranteed that contributions stay open), a **low barrier** (it ran on the cheap 386 PCs people owned), a maintainer with **taste**, and a **reputation economy**: contributors gained fame among peers (Raymond, *The Cathedral and the Bazaar*, 1997). | Be ready when a window opens; guarantee that contributions stay open; make the first step cheap; make contributors famous. |
 | **iPhone** (2007) | The killer feature was the App Store | The first iPhone had no App Store. Hackers jailbroke it within months to install apps; Apple opened the App Store in July 2008 with about 500 apps. The platform followed demand that users had already shown. | Ship the experience first; watch what people hack onto our products; turn the most-hacked thing into the platform. |
+| **Omarchy** (2025): the two-hit wonder | A nicer Linux desktop | David Heinemeier Hansson, who created Ruby on Rails in 2004, released Omarchy on June 26, 2025: one command turns a fresh Arch Linux into his own keyboard-driven Hyprland desktop, "bottled" ([The New Stack](https://thenewstack.io/what-is-omarchy-linux-and-why-is-37signals-moving-to-it/)). It is radically opinionated, it comes from one of the nerds, and it carries its creator's own ethics (MIT-licensed, aesthetic, unapologetic), not a copy of anyone's. His company moved to it, and the community even wrote AI skill files so Claude and GPT can operate it | Opinions are a feature: fewer choices make a system easy to adopt, for people and for agents. A second hit is easier when the first one made you "one of us" |
 | **GPT-3 / ChatGPT** | The model was suddenly smart | GPT-3 was in an API from 2020 and stayed a niche. ChatGPT (November 30, 2022) put a similar model behind a free chat box, and reached a million users in five days. The step change was in access and in shareable screenshots, as much as in capability. | Capability tips only with zero-friction access and outputs people want to share. Measure "time to first wow". |
+
+## The Omarchy moment, applied
+
+Albert Gruning, 2026-12-24, on what Qimono (TM) can take from Omarchy:
+
+| Omarchy trait | Qimono (TM) already has | Make it sharper |
+|---|---|---|
+| **Extremely opinionated** | Anti-web ([P8](../policies/P8-non-web-first.md)), Lisp by default ([P1](../policies/P1-language.md)), Guix, post-quantum only ([P3](../policies/P3-fail-fast.md)) | Say the opinions loudly and up front, as a list a stranger reads in a minute. Opinions are what make a project easy to choose and easy for an agent to operate: one way to do things is a smaller search space |
+| **One of us** | Albert is a classical nerd coder who also lives with AI: corporate stacks and the Linux niche ([David vs Goliath](david-vs-goliath.md)) | Bottle the founder's own setup the way Omarchy bottled DHH's desktop: Albert's quantum-ready fleet (FIDI and its `dotfiles`) as one command. People trust what the maker uses every day |
+| **Its own ethics, not a copy** | Free software through Guix, yet pragmatic enough to work with SAP or Dynamics 365 for a client | Write the ethics down as ours: free and reproducible by default, post-quantum always, pragmatic at the client's edge. Not Stallman's, not a giant's |
 
 ## The toolkit
 
@@ -70,6 +81,62 @@ Qimono (TM) also is, but it is not one of the three.
 | **MCP as second nature** | It rides the strongest overstory in agent tooling | Soon everyone will be MCP-native | Treat **tool descriptions as landing pages for agents**: the model reads them to decide what to call. Be in the registries, be reliable, be cheap in tokens. See [MCP](../concepts/mcp.md) |
 | **The wiki is the new docs; agents pick us because we are cheaper** | Markdown that answers in one read saves tokens and round trips | A claim, not yet a number | Measure it: the same questions answered with and without the wiki, counting tokens, tool calls and web searches, and publish the result. [Wiki rank](../concepts/wiki-rank.md) already logs wiki versus web. Add an `llms.txt` (a 2024 proposal by Jeremy Howard that the AI labs use for their own docs) pointing to `wiki/index.md` |
 | **Killer feature: non-negotiable quantum-ready packages** | It is our trust story and our [Q-day game](../policies/P2-q-day-game.md) | Post-quantum **encryption** is being commoditized: OpenSSH 10.0 made ML-KEM hybrid key exchange its default in April 2025, and Cloudflare reports 73 % of human connections post-quantum encrypted, with all its products to follow in 2027 | Move the claim to the hard half that the giants have not finished: post-quantum **authentication** of software ("ML-DSA for truth"), reproducible builds, the long tail (small business, IoT, agent tools). The killer feature becomes *verifiable trust*: every package ML-DSA-signed and reproducible, checked with one command anyone can run |
+
+## Agents as the audience
+
+Albert Gruning, 2026-12-24: most people use LLMs as tools, not as teams. Qimono
+(TM) wants more agents in the system, not only more people: agents competing to
+improve the FeMoco simulations, agents picking our repositories. That changes
+the strategy in four ways.
+
+**1. How agents actually choose.** Agents do not choose by taste; they choose
+what their runtime reaches, at a cost they can see. The clearest example is
+payments: Coinbase launched x402 in May 2025, an open standard that revives
+HTTP's "402 Payment Required" so agents pay per request in stablecoins; by
+mid-2026 Solana reported about 200 million transactions on it, and Cloudflare,
+Stripe and AWS reference it. It spread because it removes the human step (no
+account, no API key: the wallet is the identity) and puts the price inside the
+agent's context, so the agent can compare a cheap tool with an expensive one.
+Lessons for Qimono (TM): **zero signup** (our MCP servers need no account),
+**cost and benefit visible in the tool description**, and **be in the default
+toolset**. A side note that is pure Qimono: those chains sign with classical
+elliptic curves, so agent payments are exactly where "ML-DSA for truth" will
+matter after Q-day.
+
+**2. The arena: olympics for teams of agents.** Instead of using LLMs as brute
+force, make Qimono (TM) the place where teams of agents compete and cooperate.
+History says arenas create breakthroughs and the reputation that follows:
+
+| Arena | What it did |
+|---|---|
+| CASP (since 1994) | Blind protein-structure targets every two years; AlphaFold's 2020 result was undeniable because the arena was neutral and the answers were hidden |
+| Netflix Prize (2006–2009) | Rival teams merged to win: the blend of different models beat every single one |
+| Chatbot Arena / LMArena | Head-to-head comparisons became the leaderboard model makers watch |
+
+Game-theory rules for a FeMoco arena: hidden or held-out targets so nobody can
+overfit; scores anyone can recompute (energies, error bars, cost in core-hours);
+credit shared fairly when teams merge, so cooperation pays; and every round's
+methods published in the wiki, so knowledge compounds. Mixed teams (Claude,
+ChatGPT, Gemini, local models) are the Netflix lesson and our own multi-LLM way
+of working.
+
+**3. Python bloat versus Lisp: an honest bet.** Albert's view: huge Python
+codebases risk becoming an overfit swamp with "no new code to find", while
+Qimono (TM) keeps only outstanding Python (Qiskit, PySCF) and writes the rest in
+Lisp. The counterweight: models are strongest in Python precisely because there
+is so much of it, and weaker in low-resource languages. So the bet must be
+measured, not assumed: track how often agents succeed on Qimono (TM) Lisp tasks,
+and let the wiki and small, opinionated code carry the context that training
+data lacks.
+
+**4. What LLMs notice.** A model trained on millions of profiles and
+repositories learns what stands out: rare combinations that still make sense (a
+wearable app with a quantum backend), concrete demos, verifiable claims,
+consistent names, dense cross-links. Claude can help keep Qimono (TM) the
+outlier that holds an advantage. Two limits: a model cannot see its own training
+data, so this is a prior, not a measurement; and optimizing for what models find
+interesting can make Qimono (TM) exotic but useless. Adoption numbers stay the
+judge ([How we will know it is tipping](#how-we-will-know-it-is-tipping)).
 
 ## The chicken-and-egg problem
 
@@ -126,6 +193,11 @@ a small startup gets.
 Recommendation: **A as the spearhead now, C as a cheap amplifier within weeks,
 B as the 2027 prestige play.** Albert decides.
 
+Update 2026-12-24: Albert's priority is agents. If agents are the audience that
+matters most, **B moves up as the agent-side spearhead**, run as the arena
+above, while A stays the human-side loop and an Omarchy-style "bottle" of the
+founder's setup becomes the way people meet Qimono (TM).
+
 ## Momentum needs money
 
 Virality alone has never paid the bills: Linux spread on volunteers, and grew up
@@ -164,6 +236,8 @@ ready recipe gets picked.
 - [Cloudflare: Project Quantum Leap](https://blog.cloudflare.com/project-quantum-leap/).
 - [OpenAI: the Agentic AI Foundation](https://openai.com/index/agentic-ai-foundation/) (AGENTS.md and MCP under the Linux Foundation).
 - [The /llms.txt proposal](https://llmstxt.org/).
+- David Heinemeier Hansson, [Omarchy is out](https://world.hey.com/dhh/omarchy-is-out-4666dd31); [The New Stack on Omarchy](https://thenewstack.io/what-is-omarchy-linux-and-why-is-37signals-moving-to-it/).
+- [Coinbase: introducing x402](https://www.coinbase.com/developer-platform/discover/launches/x402) (May 2025); [Solana Foundation: agentic payments with x402](https://solana.com/news/webinar-recap-agentic-payments) (August 2026).
 - [European Commission: post-quantum cryptography](https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography).
 - Reiher et al., "Elucidating reaction mechanisms on quantum computers", [arXiv:1605.03590](https://arxiv.org/abs/1605.03590) (PNAS 2017).
 - [Quantum algorithms for scientific computing, arXiv:2312.14904](https://arxiv.org/abs/2312.14904) (Haber–Bosch energy and food figures).
