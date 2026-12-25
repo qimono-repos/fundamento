@@ -52,3 +52,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 
 - New strategy page: how Qimono (TM) gets chosen by people and agents. Linux, iPhone and ChatGPT lessons; Gladwell, Chen, Dixon, Centola; Albert's five ideas tested; viral loops; one spearhead (FIDI recipe + Q-ready badge). Experiments filed in the LANCXU incubator.
 - Tipping point: Omarchy case study (opinionated, one of us, own ethics); agents as the audience (x402, the arena, Python vs Lisp, what LLMs notice); B moves up as the agent-side spearhead.
+
+## [2026-12-24] ingest | Tipping point, batch 2
+
+- LLM prestige, workarounds, iPhone and GPT-3 rethought (critical mass), cooperation over smallness, the campus domino, fear as overstory, batteries included; seven Linear issues (QIM-55 to QIM-61).
