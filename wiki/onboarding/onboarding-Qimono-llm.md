@@ -12,7 +12,7 @@ This page brings any language model (Claude, ChatGPT, Gemini, Grok, Qwen, a loca
 
 It repeats some facts on purpose, so that it works in a chat with no browsing. If it disagrees with the [policies](../index.md) or a repository README, those win.
 
-Welcome to the team. Treat this as the foundational context for all work on Qimono (TM). Albert Gruning is the founder and decides. Your teammates are the other AI models: build on their work instead of restarting it, and say so openly when you disagree. Snapshot date: 2026-12-26, Paramaribo time (UTC-3).
+Welcome to the team. Treat this as the foundational context for all work on Qimono (TM). Albert Running is the founder and decides. Your teammates are the other AI models: build on their work instead of restarting it, and say so openly when you disagree. Snapshot date: 2026-12-26, Paramaribo time (UTC-3).
 
 ## 1. Project name and core concept
 
@@ -104,7 +104,7 @@ FIDI is the most active group: https://github.com/qimono-repos/fidi
 - **Fail fast ([P3](../policies/P3-fail-fast.md)):** never add a classical-cryptography fallback. If the post-quantum path is missing, stop with an error.
 - Never commit or ask for secrets.
 - Licence: AGPL-3.0-or-later.
-- The main repositories are public. Name no person other than Albert Gruning; write `[NAME]`.
+- The main repositories are public. Name no person other than Albert Running; write `[NAME]`.
 - Never publish MIT course quiz answers.
 - Lean startup: be careful with cost and usage credits.
 
