@@ -16,7 +16,7 @@ Welcome to the team. Treat this as the foundational context for all work on Qimo
 
 ## 0. Before you fetch anything: the branch is `trunk`
 
-Do not guess `main` or `master`. Most Qimono (TM) repositories use `trunk`, and a leftover `main` can be a frozen, outdated copy. If you are not sure, use `HEAD`, which always means the default branch:
+`trunk` is the default branch of every Qimono (TM) repository. Never use `main` or `master`. If `trunk` gives a 404, tell Albert, because that is a bug, and use `HEAD` (the default branch, whatever its name) to keep working:
 
 - `https://raw.githubusercontent.com/qimono-repos/<repo>/HEAD/<path>`
 - `git ls-remote --symref https://github.com/qimono-repos/<repo> HEAD`

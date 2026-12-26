@@ -8,7 +8,7 @@ updated: 2026-12-26
 
 # Find the right branch
 
-Qimono (TM) works on `trunk`, not on `main` or `master`. Not every repository has moved yet, so never guess: ask the repository, or use `HEAD`, which always means its default branch.
+**`trunk` is the default branch of every Qimono (TM) repository. No exceptions.** A repository that opens on `main` or `master` is a bug to fix, not a case to support.
 
 ## Why this page exists
 
@@ -18,12 +18,16 @@ A wrong guess has two outcomes. A missing branch gives a 404, which at least is 
 
 ## The rule
 
-1. Try `trunk` first.
-2. If you do not know the branch, use `HEAD` in the address.
-3. New repositories start on `trunk`.
-4. If you find both `trunk` and `main`, `main` is a frozen copy. Do not read it, commit to it or link to it.
+1. Read, commit and link on `trunk`.
+2. New repositories start on `trunk`.
+3. If a repository opens on another branch, tell Albert at once and move it: rename its default branch to `trunk`.
+4. If both `trunk` and `main` exist, `main` is dead. Do not read it, commit to it or link to it.
 
-## How to do it
+This is a breaking change, decided on 2026-12-26. Old links and clones that use `main` are expected to break, and we fix them forward.
+
+## When an address must survive a mistake
+
+`HEAD` means "the default branch", whatever it is called.
 
 | You have | Do this |
 |---|---|
@@ -33,13 +37,22 @@ A wrong guess has two outcomes. A missing branch gives a 404, which at least is 
 
 `HEAD` works because it is a pointer that each repository keeps to its own default branch. The address stays right even after a branch is renamed.
 
-## Where each repository stands
+## Move an old clone
 
-Checked on 2026-12-26 with `git ls-remote`. The commands above win if this list is old.
+```bash
+git branch -m main trunk
+git fetch origin
+git branch -u origin/trunk trunk
+git remote set-head origin -a
+```
 
-- **On `trunk`:** fundamento, lancxu, fidi, stilo, torcxo, proxora, qu, the-porketo, mit-x-pro-wiki, mit-prox-rd, guwaby.
-- **Moving to `trunk`:** dotfiles. Work already happens on `trunk`; `main` is frozen.
-- **Still on `main`:** rakontu, elstaru, guwaby-mono, guwabyvega, the-match, QimonoPortfolio, qimono-repos.
+Write `master` instead of `main` if that was the old name. In dotfiles, `trunk` was a new branch, so there it is `git fetch origin` and `git switch trunk`.
+
+To make `trunk` the name in every repository you create from now on:
+
+```bash
+git config --global init.defaultBranch trunk
+```
 
 ## Related
 

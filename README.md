@@ -24,13 +24,13 @@ Every Qimono (TM) repository works this way: see
 
 ## Branch: `trunk`
 
-**Our branch is `trunk`, not `main` or `master`.** Reading over the web? Start with these:
+**`trunk` is the default branch of every Qimono (TM) repository. No exceptions.** Reading over the web? Start with these:
 
 - <https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/AGENTS.md>
 - <https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/index.md>
 
-For any other repository, put `HEAD` where the branch goes and GitHub picks the right one:
-[how it works](wiki/knowledge-transfer/find-the-branch.md).
+A repository that opens on `main` or `master` is a bug:
+[what to do](wiki/knowledge-transfer/find-the-branch.md).
 
 ## Start here
 
