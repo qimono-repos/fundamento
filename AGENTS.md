@@ -32,6 +32,10 @@ It is an [LLM wiki](wiki/concepts/llm-wiki.md) of
    request that adds them (P11, P12). A monorepo with no MCP server, or one
    without `summarize_this_project`, gets a Linear issue (P14).
 
+7. Work on `trunk`. Never guess `main` or `master`: if unsure, use `HEAD`
+   ([find the right branch](wiki/knowledge-transfer/find-the-branch.md)). New
+   repositories start on `trunk`.
+
 ## The three layers of this vault
 
 | Layer | Path | Who writes it |
