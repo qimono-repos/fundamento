@@ -56,3 +56,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-26] add | Onboarding brief for any LLM
 
 - New page `onboarding/onboarding-Qimono-llm.md`: one file to paste into any model. Linked from the index.
+
+## [2026-12-26] add | Find the right branch
+
+- A new AI teammate guessed `main` and `master` and never tried `trunk`. New page `knowledge-transfer/find-the-branch.md`; the README and the LLM brief now state the branch first.

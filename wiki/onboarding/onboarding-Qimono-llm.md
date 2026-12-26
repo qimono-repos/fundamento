@@ -14,6 +14,15 @@ It repeats some facts on purpose, so that it works in a chat with no browsing. I
 
 Welcome to the team. Treat this as the foundational context for all work on Qimono (TM). Albert Running is the founder and decides. Your teammates are the other AI models: build on their work instead of restarting it, and say so openly when you disagree. Snapshot date: 2026-12-26, Paramaribo time (UTC-3).
 
+## 0. Before you fetch anything: the branch is `trunk`
+
+Do not guess `main` or `master`. Most Qimono (TM) repositories use `trunk`, and a leftover `main` can be a frozen, outdated copy. If you are not sure, use `HEAD`, which always means the default branch:
+
+- `https://raw.githubusercontent.com/qimono-repos/<repo>/HEAD/<path>`
+- `git ls-remote --symref https://github.com/qimono-repos/<repo> HEAD`
+
+Details: [find the right branch](../knowledge-transfer/find-the-branch.md).
+
 ## 1. Project name and core concept
 
 **Qimono (TM)**: a startup building quantum-ready, agent-first software, plus a quantum-computing lab that learns and works in public. It is a family of products under one set of rules, not a single app.
@@ -133,7 +142,7 @@ GitHub (`qimono-repos`), Linear, Slack, Todoist, Google Calendar, IBM Quantum, S
 
 ## Your first task
 
-1. If you can browse or read the repository, open [AGENTS.md](https://github.com/qimono-repos/fundamento/blob/trunk/AGENTS.md) and the [wiki index](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/index.md). If you cannot, say so and work from this brief.
+1. If you can browse or read the repository, open [AGENTS.md](https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/AGENTS.md) and the [wiki index](https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/index.md). If you cannot, say so and work from this brief.
 2. Reply with a five-line summary of Qimono (TM), then list anything here that is unclear or contradictory.
 3. Write your teammate profile in at most 250 words: your model name, what you are good at, what you are weak at, which tools you have in this chat, and what you would hand to another model.
 4. Ask Albert which project you are joining, unless he already said.

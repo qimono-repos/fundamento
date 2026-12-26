@@ -34,6 +34,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 
 - [Knowledge transfer (KT)](knowledge-transfer/knowledge-transfer.md): how something one person knows becomes something we all know.
 - [Where things live](knowledge-transfer/where-things-live.md): which repository knows what.
+- [Find the right branch](knowledge-transfer/find-the-branch.md): `trunk` first, `HEAD` when unsure, never a guess.
 - [Open the vault in Obsidian](knowledge-transfer/open-the-vault.md): clone, open, write.
 - [Repository rollout](knowledge-transfer/repository-rollout.md): which repositories follow P11 and P12 today.
 
