@@ -248,16 +248,28 @@ end, not when it demos well. A history lesson still to study: how GPT-2's
 staged "too dangerous to release" story and the API waitlist built attention.
 
 **Short and small are symptoms, not causes.** Albert's correction: brevity and
-small teams suit human limits; they are not why things win. The deeper factor
-is **cooperation at scale**. Strong hands did not make chimpanzees win, nor a
-big brain Neanderthals, nor powerful bodies lions; ants and bees cooperate in
-huge numbers with little intelligence each. Sapiens combines intelligence with
-flexible cooperation in large groups, held together by shared stories. Our
-protocols (AGENTS.md, the wiki, P-policies, MCP per initiative) are those shared
-stories for agents: a well-prepared, multiplexed AI system can work like a
-startup of hundreds. So the goal is not a short codebase but one that any number
-of cooperating agents can understand. (DHH remains the instructive exception:
-he knows when to work solo and when to run a company.)
+small teams suit human limits; they are not why things win. The deeper factor is
+**cooperation at scale**, and the human story says more than the slogan
+"cooperation wins":
+
+| Observation | What it shows | Lesson for Qimono (TM) |
+|---|---|---|
+| Chimpanzees and bonobos still exist; Neanderthals do not | Sapiens did not need to beat the apes: they live in another niche (central African forests). Neanderthals hunted the same large game in the same Eurasian landscapes. Competitive exclusion bites when two species share one niche | Do not sit in the exact niche of a better-connected rival; choose a niche where we are the best cooperators ([David vs Goliath](david-vs-goliath.md)) |
+| Neanderthals had brains at least as large as ours, used fire, made tools and probably symbols | Raw intelligence was not the difference | "Smarter code" is not a moat either |
+| Small, fragmented, inbred populations (visible in Neanderthal genomes) met abrupt climate swings around 40,000 years ago; most estimates put their disappearance about 41,000–39,000 years ago, after millennia of overlap with Sapiens | Small isolated groups die from shocks they could survive with more people and links | Bus factor and runway: a one-person startup is a small, fragmented population. Redundancy (people, agents, written runbooks) is survival, not overhead |
+| People outside Africa carry roughly 1–2 % Neanderthal DNA; some borrowed genes helped (immunity; a Denisovan gene for high altitude in Tibetans) | Part of the "loser" survived by merging: adaptive introgression | Absorb proven genes from other ecosystems instead of fighting them: AGENTS.md, MCP, Qiskit, Guix, Rails-style conventions |
+| Cultural complexity tracks population size and connectivity (Powell, Shennan and Thomas, *Science* 2009); isolated Tasmania lost technologies after the sea cut it off (Henrich, 2004) | Knowledge needs a big, connected network or it decays: critical mass again | Isolation makes a team lose skills. Stay connected to many communities and many models; open source is how a small startup borrows a big population |
+| Bonobos are more tolerant than chimpanzees, whose groups raid neighbours; the "survival of the friendliest" idea (Hare and Woods, 2020) argues Sapiens selected for tolerance of strangers | Tolerance lets networks grow past the people you already know | Welcome strangers: new contributors and agents from every vendor get a fast, friendly first review |
+| Dunbar's number (about 150 stable relationships) caps groups held together by personal ties; Sapiens went beyond it with shared stories (Harari, *Sapiens*) | Large cooperation needs shared fictions, not just friendships | Our protocols (AGENTS.md, the wiki, the policies, MCP per initiative) are the shared stories that let hundreds of agents cooperate like one startup |
+
+The next evolution step, by this reading, is not a lone genius but a hybrid
+network: people and agents of many vendors, connected, tolerant of strangers,
+absorbing what works elsewhere, with enough redundancy to survive shocks. The
+codebase does not need to be short; it needs to be understood by any number of
+cooperating agents. (DHH remains the instructive exception: he knows when to
+work solo and when to run a company.) Contested points (Neanderthal symbolism,
+the exact causes of extinction) deserve a specialist's check: see
+[the expert prompt template](../templates/expert-prompt.md).
 
 **The campus domino.** Facebook started at Harvard in 2004 and spread school by
 school; Google grew out of Stanford with PageRank; IRC was born at the University
