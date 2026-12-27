@@ -3,7 +3,7 @@ title: "Where things live"
 type: kt
 status: living
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-27
 ---
 
 # Where things live
@@ -15,7 +15,8 @@ A map from "I need to know about X" to the repository that knows it.
 | `qimono-repos/fundamento` | this: rules, onboarding, knowledge transfer, culture |
 | `qimono-repos/lancxu` | the launch pad: GTD inbox, incubator, weekly reviews ([GTD at Qimono (TM)](../concepts/gtd-at-qimono.md)) |
 | [`fidi`](https://github.com/qimono-repos/fidi) | **FIDI**: the Guix suite, ARANGXU, ZUMI, and the fleet in `dotfiles/` |
-| `kadvantejo` (today [`qu`](https://github.com/qimono-repos/qu)) | **Kad-VANTEJO**, the quantum lab: QU, PROXORA, TORCXO, ELSTARU, course notes (`mit-x-pro-wiki/`) |
+| [`kadvantejo`](https://github.com/qimono-repos/kadvantejo) | **Kad-VANTEJO**, the quantum lab: QU, the [arena](https://github.com/qimono-repos/kadvantejo/tree/trunk/arena), PROXORA, TORCXO, ELSTARU, course notes (`mit-x-pro-wiki/`) |
+| `jugxejo` (private) | **JUGXEJO**, the arena's court, part of the Kad-VANTEJO initiative: sealed molecules, unpublished entries, reviews. Its own repository because GitHub cannot hide one folder of a public one |
 | `borso` (today [`the-porketo`](https://github.com/qimono-repos/the-porketo)) | **BORSO**, finance: THE-PORKETO and its apps |
 | `marko` (today [`stilo`](https://github.com/qimono-repos/stilo)) | **MARKO**, the brand: STILo (palette, mascots) and RAKONTU |
 | `trovu` (today [`guwaby-mono`](https://github.com/qimono-repos/guwaby-mono)) | **TROVU**: GUWABY, pet tracking |
