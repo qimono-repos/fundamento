@@ -34,6 +34,8 @@ It is an [LLM wiki](wiki/concepts/llm-wiki.md) of
 7. `trunk` is the default branch of every repository, no exceptions. One that
    opens on `main` or `master` is a bug: tell Albert and move it
    ([find the right branch](wiki/knowledge-transfer/find-the-branch.md)).
+8. Create a new repository only with the `new-repo` script, so it is born on
+   `trunk` ([create a repository](wiki/knowledge-transfer/create-a-repository.md)).
 
 ## The three layers of this vault
 
