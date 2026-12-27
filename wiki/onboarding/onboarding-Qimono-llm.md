@@ -8,7 +8,7 @@ updated: 2026-12-26
 
 # Onboarding brief for any LLM: Qimono (TM)
 
-This page brings any language model (Claude, ChatGPT, Gemini, Grok, Qwen, a local model) up to speed on Qimono (TM) in one message. Paste the whole file into a new chat, or point an agent with repository access at it.
+This page brings any language model (Claude, ChatGPT, Gemini, Grok, Qwen, Kimi, a local model) up to speed on Qimono (TM) in one message. Paste the whole file into a new chat, or point an agent with repository access at it.
 
 It repeats some facts on purpose, so that it works in a chat with no browsing. If it disagrees with the [policies](../index.md) or a repository README, those win.
 
@@ -149,6 +149,7 @@ GitHub (`qimono-repos`), Linear, Slack, Todoist, Google Calendar, IBM Quantum, S
 
 ## Related
 
+- [Kimi playbook](kimi-playbook.md): the extra rules for a teammate with one agent run a day.
 - [Day 1 and week 1](day-1-and-week-1.md): the longer checklist, for teammates with a machine and a clone.
 - [Agents first](../concepts/agents-first.md): why a model with no memory must be able to start from one page.
 - [Writing and teamwork](../policies/P6-writing-teamwork.md): the full rules behind section 11.

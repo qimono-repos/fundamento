@@ -65,3 +65,8 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-26] add | Create a repository
 
 - New page `knowledge-transfer/create-a-repository.md`: every new repository is born on `trunk`, with the `new-repo` script from dotfiles. Linked from the index and from find-the-branch.
+
+## [2026-12-26] add | Kimi playbook
+
+- Kimi joined on the free plan. New page `onboarding/kimi-playbook.md`: who to call (Qwen or Kimi), the daily loop, four run cards, and the instructions to paste.
+- The trunk emergency is closed. Enough work done, back to the fun part.
