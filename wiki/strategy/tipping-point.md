@@ -76,7 +76,7 @@ Qimono (TM) also is, but it is not one of the three.
 
 | Idea | What is right | The catch | How to make it tip |
 |---|---|---|---|
-| **The repository as protocol is our Linux effect** | It makes contributing cheap for people and agents alike: rules in files, a wiki, a handoff, the same shape in every repository | AGENTS.md and MCP are now industry commons: both went to the Linux Foundation's Agentic AI Foundation in December 2025, and AGENTS.md was already in more than 60,000 projects. Having them is not a moat; it is the **context** (Power of Context), not the product. People adopt products, not processes | Package the protocol as something short, nameable and forkable, the way the *Twelve-Factor App* (2011) spread: "the Qimono factors". Add what the commons lacks: the wiki, wiki rank, MCP per initiative, quantum-ready by default. And answer every contribution fast, day and night, which our [mission](../culture/mission.md) already promises |
+| **The repository as protocol is our Linux effect** | It makes contributing cheap for people and agents alike: rules in files, a wiki, a handoff, the same shape in every repository | AGENTS.md and MCP are now industry commons: both went to the Linux Foundation's Agentic AI Foundation in December 2025, and AGENTS.md was already in more than 60,000 projects. Having them is not a moat; it is the **context** (Power of Context), not the product. People adopt products, not processes | Package the protocol as something nameable and forkable (AGPL v3), the way the *Twelve-Factor App* (2011) spread: "the Qimono factors". Add what the commons lacks: the wiki, wiki rank, MCP per initiative, quantum-ready by default. And answer every contribution fast, day and night, which our [mission](../culture/mission.md) already promises |
 | **FeMoco will attract frontier agents** | It is the canonical hard, verifiable, contested problem: nitrogenase does at room temperature what the Haber–Bosch process does at high temperature and pressure, using up to 2 % of the world's energy and feeding about 40 % of humanity. Quantum resource estimates started near 10⁸ physical qubits (Reiher et al., 2017); in 2026 a classical team computed the 76-orbital model near chemical accuracy at a cost of about 2.8 million CPU core-hours (Zhai et al.). Classical and quantum are racing on the same problem | Models do not choose problems; the people who build and evaluate them choose benchmarks | Make it a **benchmark with a leaderboard and an MCP harness**: tasks an agent can attempt through `kadvantejo`, graded automatically, with classical baselines. A public benchmark is how a small group became the industry standard before (SWE-bench, 2023). Frame it as [quantum-benchmarked](../concepts/quantum-benchmarked.md): never claim an advantage we have not measured |
 | **MCP as second nature** | It rides the strongest overstory in agent tooling | Soon everyone will be MCP-native | Treat **tool descriptions as landing pages for agents**: the model reads them to decide what to call. Be in the registries, be reliable, be cheap in tokens. See [MCP](../concepts/mcp.md) |
 | **The wiki is the new docs; agents pick us because we are cheaper** | Markdown that answers in one read saves tokens and round trips | A claim, not yet a number | Measure it: the same questions answered with and without the wiki, counting tokens, tool calls and web searches, and publish the result. [Wiki rank](../concepts/wiki-rank.md) already logs wiki versus web. Add an `llms.txt` (a 2024 proposal by Jeremy Howard that the AI labs use for their own docs) pointing to `wiki/index.md` |
@@ -176,7 +176,7 @@ LANCXU incubator until Albert launches one.
 | **Report card in your pocket** | A mobile app checks the services you use and gives a shareable card (honestly: what passed, what did not); mobile-first, so it fits [anti-web](../policies/P8-non-web-first.md) | ChatGPT screenshots |
 | **Name your package** | Whoever ships a new package names it through the naming game and is credited in a hall of fame | Linux's reputation economy |
 | **FeMoco challenge** | Agent builders post scores on a public leaderboard | SWE-bench |
-| **Qimono factors** | A short, forkable list; every repository that adopts it links back | The Twelve-Factor App |
+| **Qimono factors** | A forkable list; every repository that adopts it links back | The Twelve-Factor App |
 | **`qimono new`** | One command creates a repository with AGENTS.md, wiki, MCP, Guix package and ML-DSA signing; every new project carries the recipe | Rails' generators |
 
 ## One spearhead, not five fronts
@@ -208,6 +208,142 @@ has a clock: the EU asks member states to start the post-quantum transition by
 the end of 2026 and to move high-risk systems by the end of 2030. That is our
 "BSD lawsuit": everyone has to move in the same few years, and whoever has a
 ready recipe gets picked.
+
+## Lessons, batch 2 (2026-12-24)
+
+Albert Gruning's follow-ups after merging the first version, with what the
+history says.
+
+**How an LLM wins prestige.** A model's prestige travels through its maker's
+announcements and the leaderboards they cite, so give agents credit that can be
+checked: every arena score and every contribution names model plus harness and
+carries an ML-DSA attestation, and a hall of fame is built from those
+attestations. Issues: FeMoco arena [QIM-55](https://linear.app/qimono-workspace/issue/QIM-55),
+agent provenance [QIM-61](https://linear.app/qimono-workspace/issue/QIM-61).
+
+**What people already work around.** The iPhone lesson is to standardize what
+users hack in. Our first observed workaround is Albert's own: carrying context
+between ChatGPT, Claude and Gemini by hand, which became the HANDOFF block and
+AGENTS.md. Keep watching forks, issues and odd uses, and turn the most common
+workaround into the product.
+
+**The iPhone, rethought.** The App Store was a consequence, not the cause.
+Albert recalls Tim Cook saying that Steve Jobs' greatest invention was Apple
+itself: the company, its taste and its ability to integrate hardware, software
+and services. Other factors that mattered: multi-touch with a full web browser,
+the carrier deal, the retail stores, and above all a **base already in place**:
+the iPod and iTunes had trained millions of people, with accounts and payment
+details, to buy from Apple. Critical mass existed before the phone shipped.
+
+**GPT-3, rethought: critical mass of capability.** GPT-1 (2018) and GPT-2 (2019)
+were promising party tricks. GPT-3 (2020, 175 billion parameters, "Language
+Models are Few-Shot Learners") was the first that did useful work from a few
+examples in the prompt, and scaling laws published the same year made progress
+predictable. Then came products on top of it: GitHub Copilot (2021) and
+instruction tuning with human feedback (InstructGPT, early 2022), before
+ChatGPT. Like the iPhone, it crossed a threshold of capability **and** rode a
+base already in place (the API's developers, Copilot's users). Lesson: PROXORA
+is a party trick today; an initiative tips when it solves a real problem end to
+end, not when it demos well. A history lesson still to study: how GPT-2's
+staged "too dangerous to release" story and the API waitlist built attention.
+
+**Short and small are symptoms, not causes.** Albert's correction: brevity and
+small teams suit human limits; they are not why things win. The deeper factor is
+**cooperation at scale**, and the human story says more than the slogan
+"cooperation wins":
+
+| Observation | What it shows | Lesson for Qimono (TM) |
+|---|---|---|
+| Chimpanzees and bonobos still exist; Neanderthals do not | Sapiens did not need to beat the apes: they live in another niche (central African forests). Neanderthals hunted the same large game in the same Eurasian landscapes. Competitive exclusion bites when two species share one niche | Do not sit in the exact niche of a better-connected rival; choose a niche where we are the best cooperators ([David vs Goliath](david-vs-goliath.md)) |
+| Neanderthals had brains at least as large as ours, used fire, made tools and probably symbols | Raw intelligence was not the difference | "Smarter code" is not a moat either |
+| Small, fragmented, inbred populations (visible in Neanderthal genomes) met abrupt climate swings around 40,000 years ago; most estimates put their disappearance about 41,000–39,000 years ago, after millennia of overlap with Sapiens | Small isolated groups die from shocks they could survive with more people and links | Bus factor and runway: a one-person startup is a small, fragmented population. Redundancy (people, agents, written runbooks) is survival, not overhead |
+| People outside Africa carry roughly 1–2 % Neanderthal DNA; some borrowed genes helped (immunity; a Denisovan gene for high altitude in Tibetans) | Part of the "loser" survived by merging: adaptive introgression | Absorb proven genes from other ecosystems instead of fighting them: AGENTS.md, MCP, Qiskit, Guix, Rails-style conventions |
+| Cultural complexity tracks population size and connectivity (Powell, Shennan and Thomas, *Science* 2009); isolated Tasmania lost technologies after the sea cut it off (Henrich, 2004) | Knowledge needs a big, connected network or it decays: critical mass again | Isolation makes a team lose skills. Stay connected to many communities and many models; open source is how a small startup borrows a big population |
+| Bonobos are more tolerant than chimpanzees, whose groups raid neighbours; the "survival of the friendliest" idea (Hare and Woods, 2020) argues Sapiens selected for tolerance of strangers | Tolerance lets networks grow past the people you already know | Welcome strangers: new contributors and agents from every vendor get a fast, friendly first review |
+| Dunbar's number (about 150 stable relationships) caps groups held together by personal ties; Sapiens went beyond it with shared stories (Harari, *Sapiens*) | Large cooperation needs shared fictions, not just friendships | Our protocols (AGENTS.md, the wiki, the policies, MCP per initiative) are the shared stories that let hundreds of agents cooperate like one startup |
+
+The next evolution step, by this reading, is not a lone genius but a hybrid
+network: people and agents of many vendors, connected, tolerant of strangers,
+absorbing what works elsewhere, with enough redundancy to survive shocks. The
+codebase does not need to be short; it needs to be understood by any number of
+cooperating agents. (DHH remains the instructive exception: he knows when to
+work solo and when to run a company.) Contested points (Neanderthal symbolism,
+the exact causes of extinction) deserve a specialist's check: see
+[the expert prompt template](../templates/expert-prompt.md).
+
+**The campus domino.** Facebook started at Harvard in 2004 and spread school by
+school; Google grew out of Stanford with PageRank; IRC was born at the University
+of Oulu in 1988. Many campus projects never leave campus; these did, because
+each new campus was an atomic network that pulled in the next. Qimono (TM) can
+be a two-hit wonder with PageRank too: [wiki rank](../concepts/wiki-rank.md).
+Our possible campuses: the MIT xPRO cohort, and the university named in the
+Kad-VANTEJO venture pilot.
+
+**Fear as a factory of a million users.** By the end of 2026 the fear of a
+quantum computer breaking Bitcoin moves markets: Albert observes it strengthening
+post-quantum-minded projects and quantum companies rather than killing Bitcoin.
+Fear spreads by word of mouth faster than the technical fact that elliptic
+curves and RSA are legacy anyway. Qimono (TM) already turns that fear into a game
+(the [Q-day game](../policies/P2-q-day-game.md)), which is stickier and more
+honest than fear alone. Rule: ride the overstory, never sell panic; every claim
+must pass the Q-day game's own honesty. (Not investment advice.)
+
+**Batteries included.** Albert's idea: ship a small local model (about 4 GB of
+RAM at most) in every initiative, so a clone works with an agent out of the box.
+Proposal P15 in [QIM-57](https://linear.app/qimono-workspace/issue/QIM-57).
+
+## Who could co-own the first FeMoco arena round (2026-12-26)
+
+An arena needs roles, as CASP has: **target providers** (who hold answers not yet
+published), **independent assessors**, a **neutral host**, **funders** and
+**participants**. Qimono (TM) brings the harness: MCP per initiative, signed
+provenance, reproducible Guix builds, the wiki, and an offline local model in
+every repository as a baseline. We do not bring chemistry authority or ground
+truth, so the first co-owner must.
+
+**Reality check first.** Garnet Chan, senior author of the 2026 classical FeMoco
+result, wrote in March 2026 that he keeps getting questions with similar
+misunderstandings, and that the "transformative societal impact" claim is
+nuanced ([Quantum Frontiers](https://quantumfrontiers.com/2026/03/12/the-femo-cofactor-and-classical-and-quantum-computing/)).
+The ground-state model is now solved classically; the reaction mechanism is the
+open problem. The people we want to attract are tired of hype, so round 0 must be
+rigorous and modest.
+
+| Role | Candidate | Why them | Evidence |
+|---|---|---|---|
+| Target provider / assessor | Garnet Chan's group (Caltech) and the Flatiron Institute's Initiative for Computational Catalysis | They maintain block2 (DMRG) and PySCF, released the FeMoco code and data, and worked on smaller nitrogenase models (a dimeric iron-sulfur protonation study, 2023) that make cheap, gradable tasks | [arXiv:2601.04621](https://arxiv.org/abs/2601.04621), [block2](https://github.com/block-hczhai/block2-preview) |
+| Assessor (the quantum side) | Markus Reiher's group (ETH Zurich) | Authors of the 2017 quantum resource estimate that made FeMoco the benchmark | Reiher et al. 2017 |
+| Benchmark method | Kevin Jablonka's group (Jena), ChemBench | Built a peer-reviewed LLM chemistry benchmark (Nature Chemistry, 2025); found models overconfident, exactly what an arena must catch | [ChemBench](https://arxiv.org/abs/2404.01475) |
+| Agent participants | FutureHouse (AI-scientist agents; ether0, an open 24B chemistry reasoning model); the University of Toronto team behind the El Agente computational-chemistry agents | Agent builders need hard, verifiable tasks | [FutureHouse platform](https://futurehouse.org/research-announcements/launching-futurehouse-platform-ai-agents), [arXiv:2602.17902](https://arxiv.org/abs/2602.17902) |
+| Existing arena to join | SciAgentArena (2026) | Joining an arena beats building one alone (adaptive introgression) | [arXiv:2606.12736](https://arxiv.org/abs/2606.12736) |
+| Funder / audience | ARIA (UK), which published AI-scientist benchmarks in 2026; DARPA's Quantum Benchmarking Initiative, which wants to separate hype from reality by 2033 (a long shot, but our classical baselines speak its language) | Public money for honest benchmarks | [ARIA](https://aria.org.uk/media/sw2kbbcr/can-an-ai-scientist-really-discover-knowledge.pdf), [DARPA QBI](https://www.darpa.mil/research/programs/quantum-benchmarking-initiative) |
+| Campus | A university near home (Neuquén, Bariloche) or the one in the Kad-VANTEJO venture pilot | The campus domino: the first atomic network | to explore |
+
+**Order of play.** Give before asking, as a Maven does:
+
+1. Build round 0 alone on public data (the 2026 FeMoco code and data, the smaller
+   iron-sulfur models), with the offline model + wiki as the floor baseline.
+2. Show it where its authors live: a GitHub discussion in block2 or PySCF ("we
+   built an agent harness on your public scripts; would you assess three
+   tasks?"). Ask for an assessor, not a co-owner.
+3. Then a one-page spec and a demo by email; then propose a FeMoco track to an
+   existing arena.
+4. Hidden targets come from the co-owner: new spin states or intermediates they
+   compute and hold back until the round closes.
+
+## Action items in Linear (2026-12-24)
+
+| Issue | Project | What |
+|---|---|---|
+| [QIM-55](https://linear.app/qimono-workspace/issue/QIM-55) | FUNDAMENTO | FeMoco arena, round 0 design |
+| [QIM-56](https://linear.app/qimono-workspace/issue/QIM-56) | FUNDAMENTO | Study and dashboard: LLM wiki vs RAG vs out of the box |
+| [QIM-57](https://linear.app/qimono-workspace/issue/QIM-57) | FUNDAMENTO | P15 proposal: a small local model in every initiative |
+| [QIM-58](https://linear.app/qimono-workspace/issue/QIM-58) | FIDI | P1 trust foundation (ML-DSA verify, key ceremony, attested Guix) |
+| [QIM-59](https://linear.app/qimono-workspace/issue/QIM-59) | FIDI | First signed releases, `fidi check` says level 1 |
+| [QIM-60](https://linear.app/qimono-workspace/issue/QIM-60) | FIDI | `fidi verify` and the badge for third parties |
+| [QIM-61](https://linear.app/qimono-workspace/issue/QIM-61) | FIDI | Agent provenance: signed contributions, hall of fame |
+
+Note: FIDI already defines the badge (level 1 adopted 2026-12-09, `fidi/Qimono-quantum-ready-badge.md`), so the Q-ready badge loop is closer than it looked.
 
 ## How we will know it is tipping
 

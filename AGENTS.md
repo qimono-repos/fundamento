@@ -72,7 +72,13 @@ Every agent that touches this repository is its guardian:
 3. **Wiki before web.** Look here first, log hits, and file web findings back.
 4. **Rank at the end.** Run `bb tools/wiki-rank.bb --harvest > wiki/rank.md`,
    fix any orphan it lists, and act on pages readers flagged.
-5. **Every page ends with "Was this useful?"**, copied from
+5. **Depth or delegate.** When a topic is outside your depth (anthropology,
+   history, a market, law), do not repeat the first popular summary. Research
+   it properly, or hand it to another model as a short-term expert with
+   [the expert prompt](wiki/templates/expert-prompt.md), and file what comes
+   back. Surface knowledge is not useful; entrepreneurship needs knowledge
+   from entrepreneurs and specialists, not only developer advice.
+6. **Every page ends with "Was this useful?"**, copied from
    [the note template](wiki/templates/note.md).
 
 ## Operations

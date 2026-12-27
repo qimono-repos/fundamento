@@ -70,3 +70,8 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 
 - Kimi joined on the free plan. New page `onboarding/kimi-playbook.md`: who to call (Qwen or Kimi), the daily loop, four run cards, and the instructions to paste.
 - The trunk emergency is closed. Enough work done, back to the fun part.
+## [2026-12-24] ingest | Tipping point, batch 2
+
+- LLM prestige, workarounds, iPhone and GPT-3 rethought (critical mass), cooperation over smallness, the campus domino, fear as overstory, batteries included; seven Linear issues (QIM-55 to QIM-61).
+- 2026-12-26: tipping point, anthropology lesson redone in depth (niches, introgression, population size, tolerance, Dunbar); AGENTS.md rule "Depth or delegate"; new template wiki/templates/expert-prompt.md.
+- 2026-12-26: tipping point, who could co-own the FeMoco arena (roles, candidates with sources, order of play).
