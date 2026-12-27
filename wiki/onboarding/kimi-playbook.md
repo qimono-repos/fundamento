@@ -31,7 +31,7 @@ If a run on the VPS works anyway, note it here. The same rules apply there.
 
 ## The daily loop
 
-1. **Collect, free.** A scheduled script on the VPS writes one small file. No AI. We already have `scripts/fleet-health.sh` and `vps-ubuntu/scripts/inventory.sh` in dotfiles.
+1. **Collect, free.** A scheduled script on the VPS writes one small file. No AI. Starting points in dotfiles: `scripts/fleet-health.sh` (battery and network) and `vps-ubuntu/scripts/inventory.sh` (the VPS). Both look at one machine, and the inventory prints addresses and the host name, so clean it first. A collector for the whole fleet does not exist yet.
 2. **Filter, free.** The script does everything with a fixed rule: thresholds, sorting, counting. Kimi gets only what needs judgement.
 3. **Clean.** Remove secrets, and swap real addresses, host names and user names for short labels (`host-01`). The file goes to an outside service.
 4. **Run, once.** Upload the file and paste a run card.
