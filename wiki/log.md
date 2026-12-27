@@ -53,6 +53,23 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 - New strategy page: how Qimono (TM) gets chosen by people and agents. Linux, iPhone and ChatGPT lessons; Gladwell, Chen, Dixon, Centola; Albert's five ideas tested; viral loops; one spearhead (FIDI recipe + Q-ready badge). Experiments filed in the LANCXU incubator.
 - Tipping point: Omarchy case study (opinionated, one of us, own ethics); agents as the audience (x402, the arena, Python vs Lisp, what LLMs notice); B moves up as the agent-side spearhead.
 
+## [2026-12-26] add | Onboarding brief for any LLM
+
+- New page `onboarding/onboarding-Qimono-llm.md`: one file to paste into any model. Linked from the index.
+
+## [2026-12-26] add | Find the right branch
+
+- A new AI teammate guessed `main` and `master` and never tried `trunk`. New page `knowledge-transfer/find-the-branch.md`; the README and the LLM brief now state the branch first.
+- Same day, breaking change: `trunk` is the default branch of every repository, no exceptions. The list of repositories still on `main` is gone from the page on purpose.
+
+## [2026-12-26] add | Create a repository
+
+- New page `knowledge-transfer/create-a-repository.md`: every new repository is born on `trunk`, with the `new-repo` script from dotfiles. Linked from the index and from find-the-branch.
+
+## [2026-12-26] add | Kimi playbook
+
+- Kimi joined on the free plan. New page `onboarding/kimi-playbook.md`: who to call (Qwen or Kimi), the daily loop, four run cards, and the instructions to paste.
+- The trunk emergency is closed. Enough work done, back to the fun part.
 ## [2026-12-24] ingest | Tipping point, batch 2
 
 - LLM prestige, workarounds, iPhone and GPT-3 rethought (critical mass), cooperation over smallness, the campus domino, fear as overstory, batteries included; seven Linear issues (QIM-55 to QIM-61).

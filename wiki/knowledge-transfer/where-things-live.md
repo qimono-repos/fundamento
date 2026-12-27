@@ -29,6 +29,7 @@ Every other active repository and its state is in the
 
 ## Related
 
+- [Find the right branch](find-the-branch.md): it is `trunk`, in every repository.
 - [Knowledge transfer](knowledge-transfer.md)
 - [P9. Machine roles](../policies/P9-machine-roles.md)
 

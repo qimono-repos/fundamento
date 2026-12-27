@@ -22,6 +22,16 @@ links.
 Every Qimono (TM) repository works this way: see
 [P11](wiki/policies/P11-agent-files.md) and [P12](wiki/policies/P12-wiki-first.md).
 
+## Branch: `trunk`
+
+**`trunk` is the default branch of every Qimono (TM) repository. No exceptions.** Reading over the web? Start with these:
+
+- <https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/AGENTS.md>
+- <https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/index.md>
+
+A repository that opens on `main` or `master` is a bug:
+[what to do](wiki/knowledge-transfer/find-the-branch.md).
+
 ## Start here
 
 | You are | Go to |
