@@ -31,6 +31,11 @@ It is an [LLM wiki](wiki/concepts/llm-wiki.md) of
 6. If a repository has no `AGENTS.md`, `CLAUDE.md` or `wiki/`, open the pull
    request that adds them (P11, P12). A monorepo with no MCP server, or one
    without `summarize_this_project`, gets a Linear issue (P14).
+7. `trunk` is the default branch of every repository, no exceptions. One that
+   opens on `main` or `master` is a bug: tell Albert and move it
+   ([find the right branch](wiki/knowledge-transfer/find-the-branch.md)).
+8. Create a new repository only with the `new-repo` script, so it is born on
+   `trunk` ([create a repository](wiki/knowledge-transfer/create-a-repository.md)).
 
 ## The three layers of this vault
 
