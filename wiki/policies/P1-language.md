@@ -3,7 +3,7 @@ title: "P1. Language"
 type: policy
 status: adopted
 created: 2026-12-09
-updated: 2026-12-21
+updated: 2026-12-27
 ---
 
 # P1. Language
@@ -38,7 +38,9 @@ only exists somewhere else".
    - the ecosystem exists only there (Qiskit, PyTorch, PySCF and OpenFermion,
      mature NumPy and SciPy numerics);
    - the platform mandates it (Swift on iOS, Kotlin on Android);
-   - a speed-critical core (C or Rust).
+   - a speed-critical core (C or Rust);
+   - a mathematical claim that must be proved ([Lean](../concepts/lean.md)). No Lisp we use
+     has a library like Mathlib.
 4. Write the reason as one line in the project README, for example
    "Python because NumPy and SciPy numerics".
 
@@ -52,6 +54,26 @@ only exists somewhere else".
 | ZUMI (in FIDI) `android/` | ClojureDart (Lisp, clause 1); Kotlin only inside Flutter plugins | Lisp route for Android and Wear OS through Flutter: Tiles and complications (`wear_os_tiles`), haptic primitives (`haptic_kit`) and the watch UI (`wear_plus`) are reachable from Dart, so from ClojureDart; their Kotlin is plugin code, not ours. To be confirmed by a spike on the Galaxy Watch 5 (FIDI `specs/zumi/`) |
 | FIDI MCP server (`guile/fidi/mcp.scm`) | Guile Scheme (Lisp) | lives in Guix; JSON-RPC messages map onto association lists ([MCP](../concepts/mcp.md), [P14](P14-mcp-out-of-the-box.md)) |
 | FUNDAMENTO `tools/wiki-rank.bb` | Clojure via Babashka (Lisp, clause 1) | a small script that starts fast and needs no build ([wiki rank](../concepts/wiki-rank.md)) |
+| Arena `arena/lean` (in Kad-VANTEJO) | Lean 4 | proofs behind error bars, checked by a compiler ([Lean](../concepts/lean.md)) |
+
+## The canon
+
+What Albert Gruning reaches for first (his list, 2026-12-27). Languages, libraries and
+frameworks on one shelf, on purpose: the question is "what do we know well", not "what kind
+of thing is it".
+
+| Tool | What it is | Where it goes |
+|---|---|---|
+| Lisp | language family | everything, by default (rule B) |
+| Rust | language | speed-critical or memory-safe cores |
+| Kotlin | language | Android, when the platform demands it |
+| Q# | language | quantum programs, next to Qiskit |
+| Qiskit | Python library | quantum circuits and IBM hardware |
+| React Native | framework | mobile. New apps start in ClojureDart, so say why in the README |
+| Ansible | automation tool | setting up our own machines. First use still to come |
+| Lean | language and proof assistant | mathematics that must be right |
+
+The canon says what we are good at. The rules above still decide what a new project uses.
 
 ## Decided questions
 
@@ -66,6 +88,7 @@ only exists somewhere else".
 
 ## Related
 
+- [Lean](../concepts/lean.md): what a proof covers, and what it does not.
 - [P8. Anti-web](P8-non-web-first.md): the platform often decides which Lisp.
 - [Where things live](../knowledge-transfer/where-things-live.md): the projects named above.
 
