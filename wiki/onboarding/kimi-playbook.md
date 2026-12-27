@@ -198,6 +198,7 @@ Read the two project files: onboarding-Qimono-llm.md and kimi-playbook.md. Then 
 
 ## Related
 
+- [Kimi as chemistry expert](kimi-chemistry-expert.md): what to paste to make Kimi our chemistry expert.
 - [Onboarding brief for any LLM](onboarding-Qimono-llm.md): the context Kimi reads first.
 - [Find the right branch](../knowledge-transfer/find-the-branch.md): Qwen's lesson, in full.
 - [Fail fast](../policies/P3-fail-fast.md): why a script stops instead of falling back.

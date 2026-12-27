@@ -29,6 +29,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 - [Day 1 and week 1](onboarding/day-1-and-week-1.md): the checklist for a new teammate.
 - [Onboarding brief for any LLM](onboarding/onboarding-Qimono-llm.md): paste it into any model to start it with full context.
 - [Kimi playbook](onboarding/kimi-playbook.md): when to call Qwen or Kimi, and how to spend one agent run a day.
+- [Kimi as chemistry expert](onboarding/kimi-chemistry-expert.md): instruction box, first message and first task (review FeMoco arena round 0).
 - [Role: key holder](onboarding/role-key-holder.md): who holds the release key, and what they never do.
 
 ## Knowledge transfer
