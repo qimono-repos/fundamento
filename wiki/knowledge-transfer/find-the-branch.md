@@ -19,7 +19,7 @@ A wrong guess has two outcomes. A missing branch gives a 404, which at least is 
 ## The rule
 
 1. Read, commit and link on `trunk`.
-2. New repositories start on `trunk`.
+2. New repositories start on `trunk`: [create a repository](create-a-repository.md).
 3. If a repository opens on another branch, tell Albert at once and move it: rename its default branch to `trunk`.
 4. If both `trunk` and `main` exist, `main` is dead. Do not read it, commit to it or link to it.
 

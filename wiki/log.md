@@ -61,3 +61,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 
 - A new AI teammate guessed `main` and `master` and never tried `trunk`. New page `knowledge-transfer/find-the-branch.md`; the README and the LLM brief now state the branch first.
 - Same day, breaking change: `trunk` is the default branch of every repository, no exceptions. The list of repositories still on `main` is gone from the page on purpose.
+
+## [2026-12-26] add | Create a repository
+
+- New page `knowledge-transfer/create-a-repository.md`: every new repository is born on `trunk`, with the `new-repo` script from dotfiles. Linked from the index and from find-the-branch.
