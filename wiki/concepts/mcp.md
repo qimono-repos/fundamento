@@ -37,7 +37,7 @@ structured messages, below.
   keeps logs on standard error). *Streamable HTTP*: for remote servers.
 - **What a server offers:**
   - **tools**: functions the model can call (`tools/list`, `tools/call`), for
-    example `fidi_howto`;
+    example `fidu_howto`;
   - **resources**: data the client can read, such as files or records;
   - **prompts**: ready-made messages a person picks, which clients show as slash
     commands: in Claude Code, `/mcp__<server>__<prompt>`, so
