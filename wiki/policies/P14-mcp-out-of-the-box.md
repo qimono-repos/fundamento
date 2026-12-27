@@ -30,10 +30,10 @@ already has its own MCP server keeps it; the group server sits on top.
 1. **CLI and server name = project-name root + `u`.** Take the canonical
    group/monorepo name from the naming game (P5), preserve its lowercase ASCII
    spelling (including documented X-system spelling), and append one `u`.
-   Examples: `fidu`, `kadvantejou`, `borsou`, `markou`, `trov u` (written
-   without a space as `trov u`? No: `trovu` already ends in `u`, so the
-   resulting identity is `trovu`), `fundamentou`, and `lancx u` (written
-   `lancxu` because the root already ends in `u`). The repository itself keeps
+   Examples: `fidi` → `fidu`, `kadvantejo` → `kadvantejou`, `borso` →
+   `borsou`, `marko` → `markou`, `trovu` → `trovu`, `lancxu` → `lancxu`,
+   and `fundamento` → `fundamentou`. If the root already ends in `u`, keep
+   that final `u` rather than adding another. The repository itself keeps
    its canonical project name; the U-suffixed form is the shared interface
    identity people type. Do not append a second `u` when the root already ends
    in `u`.
