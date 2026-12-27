@@ -76,3 +76,4 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 - 2026-12-26: tipping point, anthropology lesson redone in depth (niches, introgression, population size, tolerance, Dunbar); AGENTS.md rule "Depth or delegate"; new template wiki/templates/expert-prompt.md.
 - 2026-12-26: tipping point, who could co-own the FeMoco arena (roles, candidates with sources, order of play).
 - 2026-12-26: onboarding page for Kimi as chemistry expert (instruction box, first message, round 0 review task).
+- 2026-12-26: Qwen becomes the second chemistry expert (independent answers, never shown to each other); new page knowledge-transfer/model-hours.md with a daily rhythm, after Kimi refused us at 23:23.

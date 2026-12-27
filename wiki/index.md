@@ -30,6 +30,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 - [Onboarding brief for any LLM](onboarding/onboarding-Qimono-llm.md): paste it into any model to start it with full context.
 - [Kimi playbook](onboarding/kimi-playbook.md): when to call Qwen or Kimi, and how to spend one agent run a day.
 - [Kimi as chemistry expert](onboarding/kimi-chemistry-expert.md): instruction box, first message and first task (review FeMoco arena round 0).
+- [Qwen as second chemistry expert](onboarding/qwen-chemistry-expert.md): the prompt to paste, and how to use two experts without mixing their answers.
 - [Role: key holder](onboarding/role-key-holder.md): who holds the release key, and what they never do.
 
 ## Knowledge transfer
@@ -38,6 +39,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 - [Where things live](knowledge-transfer/where-things-live.md): which repository knows what.
 - [Find the right branch](knowledge-transfer/find-the-branch.md): `trunk` is the default everywhere, no exceptions.
 - [Create a repository](knowledge-transfer/create-a-repository.md): one script, born on `trunk`, checked on GitHub.
+- [Model hours](knowledge-transfer/model-hours.md): when to call which model; Chinese models work best from 13:00 to 21:00 Paramaribo time.
 - [Open the vault in Obsidian](knowledge-transfer/open-the-vault.md): clone, open, write.
 - [Repository rollout](knowledge-transfer/repository-rollout.md): which repositories follow P11 and P12 today.
 

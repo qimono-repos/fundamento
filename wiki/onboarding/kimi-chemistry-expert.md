@@ -104,6 +104,7 @@ File Kimi's answer in the Kad-VANTEJO wiki and link it from QIM-55.
 
 ## Related
 
+- [Qwen as second chemistry expert](qwen-chemistry-expert.md): the independent second opinion. Do not show Kimi its answer.
 - [Kimi playbook](kimi-playbook.md): when to call Kimi and the one-run-a-day rule.
 - [The tipping point](../strategy/tipping-point.md): why the FeMoco arena matters and who could co-own it.
 - [Expert prompt](../templates/expert-prompt.md): the same idea for one-off experts.
