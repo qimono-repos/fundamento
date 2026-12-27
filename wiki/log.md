@@ -82,3 +82,4 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 - 2026-12-27: Mistral changes from judge to contestant, Gemini takes the judge's seat; round 1 becomes open book for every team.
 - 2026-12-27: new concept page Lean (proofs a machine checks, and what they do not tell you), after Albert asked for it in our canon; the arena now asks every team for `proof.lean`. Lesson: a proof covers the step from assumptions to conclusion, never the assumptions.
 - 2026-12-27: JUGXEJO created, the arena's private court, inside the Kad-VANTEJO initiative (Linear P-QIM-16). Lesson: a member belongs in its monorepo unless its privacy differs; privacy is per repository, never per folder.
+- 2026-12-27: the arena roster now records which research mode each contestant used. Kimi's closest one is called Academic Data.

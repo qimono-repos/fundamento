@@ -48,6 +48,17 @@ our own machines, and a small team beating a giant is a good story, if it is tru
 It gets the same [contestant prompt](https://github.com/qimono-repos/kadvantejo/blob/trunk/arena/rounds/round-1/PROMPT.md)
 as everybody else. No onboarding, no extra help: that would be unfair to the others.
 
+## Which mode for message 1
+
+Every model has another name for its research mode. The text stays the same; only the button
+changes. Write down here what was really used, so that readers can judge the comparison.
+
+| Model | Mode used for research | Round 1 |
+|---|---|---|
+| Kimi | **Academic Data** (the closest one Kimi offers, says Albert) | sent on 2026-12-27, 11:11 Paramaribo time, in the "Qimono" project, which adds its own instruction box |
+| Mistral | deep research (`/deep-research` in Work mode) | not recorded yet |
+| Qwen | not recorded yet | not recorded yet |
+
 ## Related
 
 - [Mistral as arena contestant](mistral-contestant.md): how to start.
