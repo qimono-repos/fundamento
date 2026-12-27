@@ -32,7 +32,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 - [Kimi as chemistry expert](onboarding/kimi-chemistry-expert.md): instruction box, first message and first task (review FeMoco arena round 0).
 - [Qwen as second chemistry expert](onboarding/qwen-chemistry-expert.md): the prompt to paste, and how to use two experts without mixing their answers.
 - [Arena roster](onboarding/arena-roster.md): who competes, who judges, and who may see what.
-- [Mistral as arena judge](onboarding/mistral-judge.md): instructions, first message and exam.
+- [Mistral as arena contestant](onboarding/mistral-contestant.md): how to start, and which GitHub box to avoid.
 - [Role: key holder](onboarding/role-key-holder.md): who holds the release key, and what they never do.
 
 ## Knowledge transfer

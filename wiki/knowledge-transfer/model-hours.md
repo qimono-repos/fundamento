@@ -40,8 +40,8 @@ on a Sunday there. Weekends are not safe either.
 | Sarvam (India, UTC+5:30) | 22:00 | 00:30 to 09:30 |
 | Mistral (France, UTC+1, summer UTC+2) | 17:30 | 05:00 to 14:00 |
 
-So contestants from India load at 13:30 with the others, and Mistral judges after the
-17:00 harvest, when it is 21:00 in Paris.
+So Sarvam loads at 13:30 with Kimi and Qwen. Mistral loads after 15:00, when the office day
+in Paris is over.
 
 ## The daily rhythm (a default, not a cage)
 

@@ -15,14 +15,16 @@ has one role per round.
 |---|---|---|---|---|---|
 | Kimi | China | contestant | yes | **never** | **never** |
 | Qwen | China | contestant | yes | **never** | **never** |
+| Mistral | France | contestant | yes | **never** | **never** |
 | Sarvam | India | invited contestant | to be tested | **never** | **never** |
 | ChatGPT | USA | paper judge | yes | yes | no, the exam key is there |
 | Grok | USA | paper judge | yes | yes | no, the exam key is there |
-| Mistral | France | paper judge | yes | yes | no, the exam key is there |
+| Gemini | USA | paper judge | yes | yes | no, the exam key is there |
 | Claude | USA | keeps the program and the rooms | yes | yes | yes |
 | Albert Running | | decides | yes | yes | yes |
 
-Gemini is free for round 2.
+All paper judges are now American, and no contestant is. Two things keep that fair: judges
+never see a model's name, and they cannot change the score, which comes from the program.
 
 ## A wall has to be a wall
 
@@ -48,7 +50,7 @@ as everybody else. No onboarding, no extra help: that would be unfair to the oth
 
 ## Related
 
-- [Mistral as arena judge](mistral-judge.md): instructions, first message, exam.
+- [Mistral as arena contestant](mistral-contestant.md): how to start.
 - [Kimi](kimi-chemistry-expert.md) and [Qwen](qwen-chemistry-expert.md): the first contestants.
 - [Model hours](../knowledge-transfer/model-hours.md): when to call each one.
 - [The tipping point](../strategy/tipping-point.md): why the arena exists.
