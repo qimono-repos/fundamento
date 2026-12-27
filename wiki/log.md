@@ -57,3 +57,4 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 
 - LLM prestige, workarounds, iPhone and GPT-3 rethought (critical mass), cooperation over smallness, the campus domino, fear as overstory, batteries included; seven Linear issues (QIM-55 to QIM-61).
 - 2026-12-26: tipping point, anthropology lesson redone in depth (niches, introgression, population size, tolerance, Dunbar); AGENTS.md rule "Depth or delegate"; new template wiki/templates/expert-prompt.md.
+- 2026-12-26: tipping point, who could co-own the FeMoco arena (roles, candidates with sources, order of play).

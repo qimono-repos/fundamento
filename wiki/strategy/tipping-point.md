@@ -292,6 +292,45 @@ must pass the Q-day game's own honesty. (Not investment advice.)
 RAM at most) in every initiative, so a clone works with an agent out of the box.
 Proposal P15 in [QIM-57](https://linear.app/qimono-workspace/issue/QIM-57).
 
+## Who could co-own the first FeMoco arena round (2026-12-26)
+
+An arena needs roles, as CASP has: **target providers** (who hold answers not yet
+published), **independent assessors**, a **neutral host**, **funders** and
+**participants**. Qimono (TM) brings the harness: MCP per initiative, signed
+provenance, reproducible Guix builds, the wiki, and an offline local model in
+every repository as a baseline. We do not bring chemistry authority or ground
+truth, so the first co-owner must.
+
+**Reality check first.** Garnet Chan, senior author of the 2026 classical FeMoco
+result, wrote in March 2026 that he keeps getting questions with similar
+misunderstandings, and that the "transformative societal impact" claim is
+nuanced ([Quantum Frontiers](https://quantumfrontiers.com/2026/03/12/the-femo-cofactor-and-classical-and-quantum-computing/)).
+The ground-state model is now solved classically; the reaction mechanism is the
+open problem. The people we want to attract are tired of hype, so round 0 must be
+rigorous and modest.
+
+| Role | Candidate | Why them | Evidence |
+|---|---|---|---|
+| Target provider / assessor | Garnet Chan's group (Caltech) and the Flatiron Institute's Initiative for Computational Catalysis | They maintain block2 (DMRG) and PySCF, released the FeMoco code and data, and worked on smaller nitrogenase models (a dimeric iron-sulfur protonation study, 2023) that make cheap, gradable tasks | [arXiv:2601.04621](https://arxiv.org/abs/2601.04621), [block2](https://github.com/block-hczhai/block2-preview) |
+| Assessor (the quantum side) | Markus Reiher's group (ETH Zurich) | Authors of the 2017 quantum resource estimate that made FeMoco the benchmark | Reiher et al. 2017 |
+| Benchmark method | Kevin Jablonka's group (Jena), ChemBench | Built a peer-reviewed LLM chemistry benchmark (Nature Chemistry, 2025); found models overconfident, exactly what an arena must catch | [ChemBench](https://arxiv.org/abs/2404.01475) |
+| Agent participants | FutureHouse (AI-scientist agents; ether0, an open 24B chemistry reasoning model); the University of Toronto team behind the El Agente computational-chemistry agents | Agent builders need hard, verifiable tasks | [FutureHouse platform](https://futurehouse.org/research-announcements/launching-futurehouse-platform-ai-agents), [arXiv:2602.17902](https://arxiv.org/abs/2602.17902) |
+| Existing arena to join | SciAgentArena (2026) | Joining an arena beats building one alone (adaptive introgression) | [arXiv:2606.12736](https://arxiv.org/abs/2606.12736) |
+| Funder / audience | ARIA (UK), which published AI-scientist benchmarks in 2026; DARPA's Quantum Benchmarking Initiative, which wants to separate hype from reality by 2033 (a long shot, but our classical baselines speak its language) | Public money for honest benchmarks | [ARIA](https://aria.org.uk/media/sw2kbbcr/can-an-ai-scientist-really-discover-knowledge.pdf), [DARPA QBI](https://www.darpa.mil/research/programs/quantum-benchmarking-initiative) |
+| Campus | A university near home (Neuquén, Bariloche) or the one in the Kad-VANTEJO venture pilot | The campus domino: the first atomic network | to explore |
+
+**Order of play.** Give before asking, as a Maven does:
+
+1. Build round 0 alone on public data (the 2026 FeMoco code and data, the smaller
+   iron-sulfur models), with the offline model + wiki as the floor baseline.
+2. Show it where its authors live: a GitHub discussion in block2 or PySCF ("we
+   built an agent harness on your public scripts; would you assess three
+   tasks?"). Ask for an assessor, not a co-owner.
+3. Then a one-page spec and a demo by email; then propose a FeMoco track to an
+   existing arena.
+4. Hidden targets come from the co-owner: new spin states or intermediates they
+   compute and hold back until the round closes.
+
 ## Action items in Linear (2026-12-24)
 
 | Issue | Project | What |
