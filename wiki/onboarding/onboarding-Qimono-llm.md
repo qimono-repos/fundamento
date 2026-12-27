@@ -51,6 +51,7 @@ Details: [find the right branch](../knowledge-transfer/find-the-branch.md).
 | Guix platform code | Guile |
 | Speed-critical core, TLS probe | Rust |
 | Quantum | Qiskit, OpenQASM, some Q# |
+| Mathematical proofs | [Lean](../concepts/lean.md) 4 with Mathlib |
 | Python | only where the ecosystem requires it (Qiskit, PyTorch, NumPy, SciPy) |
 | Packaging | Guix; Nix flake for the Android toolchain |
 | Observability | Prometheus and Grafana |

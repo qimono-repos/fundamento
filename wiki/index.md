@@ -70,6 +70,7 @@ What we say and mean:
 - [Harvest now, decrypt later](concepts/harvest-now-decrypt-later.md): why post-quantum matters before Q-day.
 - [Security framework, not layer](concepts/security-framework-not-layer.md): designed in, not bolted on.
 - [Quantum-benchmarked](concepts/quantum-benchmarked.md): the claim we can defend.
+- [Lean](concepts/lean.md): proofs that a machine checks, and what they do not tell you.
 - [The X-system](concepts/x-system.md): Esperanto letters in ASCII.
 
 ## Strategy

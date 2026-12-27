@@ -20,9 +20,17 @@ teammate like that belongs in the ring.
    chat where it saw the judge instructions. If you saved those as custom instructions,
    delete them.
 2. Paste the [contestant prompt](https://github.com/qimono-repos/kadvantejo/blob/trunk/arena/rounds/round-1/PROMPT.md),
-   exactly as it is. No extra hints: every team gets the same text.
-3. Choose **Think**, not only deep research. Research mode is good for the paper's
-   sources, but the entry is a program, and it should be run before it is handed in.
+   two messages, exactly as they are. No extra hints: every team gets the same text.
+3. Send **message 1 with deep research on**. In Work mode, type `/deep-research` first
+   ([Mistral's documentation](https://docs.mistral.ai/vibe/work/web/skills)). It plans the
+   search, runs several queries and opens a brief with citations.
+4. Turn deep research off, choose **Think**, and send **message 2** in the same chat. If the
+   brief is not in the chat, paste it above message 2.
+
+Mistral's deep research works like Perplexity: it searches **the web**. NotebookLM is the
+opposite: it answers from documents that you give it. So message 1 brings its own questions
+and source rules instead of files. Kimi and Qwen get the same two messages; use their
+research mode for the first one if they offer it.
 
 ## GitHub: not needed, and one box to avoid
 

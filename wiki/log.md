@@ -80,3 +80,4 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 - 2026-12-27: Kimi and Qwen become the first arena contestants (chemistry, Qiskit code and paper); Claude judges and does not compete. A judge that competes is not a judge.
 - 2026-12-27: Mistral joins as arena judge; new roster page; Sarvam (India) invited as a contestant. Lesson: something a rival cannot see today is luck, a private repository is a wall.
 - 2026-12-27: Mistral changes from judge to contestant, Gemini takes the judge's seat; round 1 becomes open book for every team.
+- 2026-12-27: new concept page Lean (proofs a machine checks, and what they do not tell you), after Albert asked for it in our canon; the arena now asks every team for `proof.lean`. Lesson: a proof covers the step from assumptions to conclusion, never the assumptions.

@@ -20,6 +20,7 @@ that size.
 
 ## Related
 
+- [Lean](lean.md): the same honesty for theorems, where the check is a compiler.
 - [David vs Goliath](../strategy/david-vs-goliath.md)
 - [P6. Writing and teamwork](../policies/P6-writing-teamwork.md)
 - [The tipping point](../strategy/tipping-point.md): the FeMoco challenge must be quantum-benchmarked, never an unmeasured advantage claim.
