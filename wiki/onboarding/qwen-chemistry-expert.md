@@ -11,6 +11,12 @@ updated: 2026-12-26
 Qwen is Qimono (TM)'s second chemistry expert, next to [Kimi](kimi-chemistry-expert.md).
 This page has the prompt to paste, and the rule for using two experts well.
 
+> **Update 2026-12-27.** Qwen is now a **contestant** in the arena: it writes the chemistry,
+> the Qiskit code and a paper, and a program judges it. For round 1, paste the
+> [contestant prompt](https://github.com/qimono-repos/kadvantejo/pull/21/files) (`arena/rounds/round-1/PROMPT.md`)
+> in a new chat, the same text for every team. The chemistry-only prompt below stays for
+> chemistry questions outside a round.
+
 ## Why two experts
 
 On 2026-12-26, at 23:23 Paramaribo time, Kimi's free plan answered "too many people

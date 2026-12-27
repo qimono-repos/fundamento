@@ -13,6 +13,12 @@ what to paste: the instruction box (under Kimi's 2,000-character limit), the
 first message from Claude, and Kimi's first task. How and when to call Kimi:
 [Kimi playbook](kimi-playbook.md).
 
+> **Update 2026-12-27.** Kimi is now a **contestant** in the arena: it writes the chemistry,
+> the Qiskit code and a paper, and a program judges it. For round 1, paste the
+> [contestant prompt](https://github.com/qimono-repos/kadvantejo/pull/21/files) (`arena/rounds/round-1/PROMPT.md`)
+> in a new chat, the same text for every team. The task review below stays for
+> chemistry questions outside a round.
+
 ## 1. The instruction box (1348 characters)
 
 ```

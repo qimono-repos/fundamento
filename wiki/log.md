@@ -77,3 +77,4 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 - 2026-12-26: tipping point, who could co-own the FeMoco arena (roles, candidates with sources, order of play).
 - 2026-12-26: onboarding page for Kimi as chemistry expert (instruction box, first message, round 0 review task).
 - 2026-12-26: Qwen becomes the second chemistry expert (independent answers, never shown to each other); new page knowledge-transfer/model-hours.md with a daily rhythm, after Kimi refused us at 23:23.
+- 2026-12-27: Kimi and Qwen become the first arena contestants (chemistry, Qiskit code and paper); Claude judges and does not compete. A judge that competes is not a judge.
