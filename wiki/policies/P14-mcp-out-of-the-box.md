@@ -3,17 +3,23 @@ title: "P14. MCP out of the box"
 type: policy
 status: adopted
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-27
 ---
 
 # P14. MCP out of the box
 
 Adopted 2026-12-23 (Paramaribo, UTC-3).
 
-**Every group monorepo ships one MCP server and one command-line tool, named
-after the group, and every MCP server answers `summarize_this_project`.** A new
+**Every group monorepo ships one MCP server and one command-line tool, both
+named by appending `u` to the group's project-name root. Every MCP server
+answers `summarize_this_project` as its mandatory first topic.** A new
 repository starts with that minimum on day one, the same way it starts with
 `AGENTS.md` (P11) and `wiki/` (P12).
+
+This is the **U rule**: `<PROJECT-NAME-ROOT>u` is the shared CLI command and
+MCP server identity. The MCP topic is addressed through that identity, for
+example `/mcp__semu__summarize_this_project`. The `u` is part of the
+interface name, not part of the repository's canonical name.
 
 One MCP per group, not per old repository: the group is the unit people and
 agents ask about (P13: group = Linear initiative = one monorepo). A member that
@@ -21,17 +27,24 @@ already has its own MCP server keeps it; the group server sits on top.
 
 ## The minimum
 
-1. **Server name = monorepo name.** The MCP server and the command-line tool are
-   named after the group's naming-game name (P5), lowercase ASCII, X-system
-   included, the same as the monorepo: `fidi`, `kadvantejo`, `borso`, `marko`,
-   `trovu`, plus `fundamento` and `lancxu`. The Esperanto-born name is what
-   people type.
-2. **One prompt, `summarize_this_project`,** with no arguments. Clients show MCP
-   prompts as slash commands, so in Claude Code it is
-   `/mcp__<monorepo>__summarize_this_project`, for example
-   `/mcp__kadvantejo__summarize_this_project`.
+1. **CLI and server name = project-name root + `u`.** Take the canonical
+   group/monorepo name from the naming game (P5), preserve its lowercase ASCII
+   spelling (including documented X-system spelling), and append one `u`.
+   Examples: `fidu`, `kadvantejou`, `borsou`, `markou`, `trov u` (written
+   without a space as `trov u`? No: `trovu` already ends in `u`, so the
+   resulting identity is `trovu`), `fundamentou`, and `lancx u` (written
+   `lancxu` because the root already ends in `u`). The repository itself keeps
+   its canonical project name; the U-suffixed form is the shared interface
+   identity people type. Do not append a second `u` when the root already ends
+   in `u`.
+2. **One mandatory first prompt, `summarize_this_project`,** with no
+   arguments. Clients show MCP prompts as slash commands, so in Claude Code it
+   is `/mcp__<project-root>u__summarize_this_project`, for example
+   `/mcp__kadvantejou__summarize_this_project`. If the project root already
+   ends in `u`, do not duplicate it: `/mcp__trovu__summarize_this_project`.
 3. **The same topic in the how-to tool,** for clients that only call tools:
-   `<monorepo>_howto` answers `summarize_this_project` with the same text.
+   `<project-root>u_howto` answers `summarize_this_project` with the same
+   text, applying the same no-duplicate-`u` rule.
 4. **The answer is one page:**
    - what the group is, and what its name means;
    - its members, and which of them have their own MCP server;
@@ -53,12 +66,14 @@ README is a bug.
 
 ## Reference implementation
 
-FIDI, merged in [qimono-repos/fidi#42](https://github.com/qimono-repos/fidi/pull/42):
-`guile/fidi/howto.scm` holds the topics (the first one is
-`summarize_this_project`), and `guile/fidi/mcp.scm` serves them as the
-`fidi_howto` tool and as the `howto` and `summarize_this_project` prompts
-(`prompts/list`, `prompts/get`). It is Guile Scheme, a Lisp, as rule 6 asks.
-Copy it.
+FIDI, merged in [qimono-repos/fidi#42](https://github.com/qimono-repos/fidi/pull/42),
+is the protocol and implementation reference. Its current public identity is
+`fidi`; applying this policy's U rule means the group interface identity becomes
+`fidu`. The implementation and client configuration must be migrated together
+(or retain a temporary `fidi` compatibility alias during migration). The
+`summarize_this_project` topic remains the first topic. Copy the small Guile
+Scheme implementation pattern in `guile/fidi/howto.scm` and
+`guile/fidi/mcp.scm`.
 
 ## Knowledge repositories
 
@@ -77,15 +92,15 @@ next touched. The group server names it in its summary, so an agent can find it.
 
 One server per monorepo, so one Linear issue per group:
 
-| Monorepo | Server and CLI | Status |
+| Monorepo | U-rule server and CLI | Status |
 |---|---|---|
-| `fidi` | `fidi` | done (fidi#42); the monorepo is merged (fidi#38) |
-| `kadvantejo` (QU, PROXORA, TORCXO, ELSTARU, course repos) | `kadvantejo` | to do; PROXORA's own server stays |
-| `borso` (THE-PORKETO, QimonoPortfolio, porketo76) | `borso` | to do |
-| `marko` (STILo, RAKONTU) | `marko` | to do |
-| `trovu` (GUWABY) | `trovu` | to do |
-| `lancxu` | `lancxu` | to do (tiny) |
-| `fundamento` | `fundamento` | to do (tiny) |
+| `fidi` | `fidu` | implemented under legacy name; migrate identity/configuration |
+| `kadvantejo` (QU, PROXORA, TORCXO, ELSTARU, course repos) | `kadvantejou` | to do; PROXORA's own server stays |
+| `borso` (THE-PORKETO, QimonoPortfolio, porketo76) | `borsou` | to do |
+| `marko` (STILo, RAKONTU) | `markou` | to do |
+| `trovu` (GUWABY) | `trovu` | to do; root already ends in `u` |
+| `lancxu` | `lancxu` | to do (tiny; root already ends in `u`) |
+| `fundamento` | `fundamentou` | to do (tiny) |
 
 Each "to do" becomes a Linear issue in that group's initiative (P13).
 
