@@ -48,16 +48,18 @@ our own machines, and a small team beating a giant is a good story, if it is tru
 It gets the same [contestant prompt](https://github.com/qimono-repos/kadvantejo/blob/trunk/arena/rounds/round-1/PROMPT.md)
 as everybody else. No onboarding, no extra help: that would be unfair to the others.
 
-## Which mode for message 1
+## Model, mode and effort
 
 Every model has another name for its research mode. The text stays the same; only the button
 changes. Write down here what was really used, so that readers can judge the comparison.
 
-| Model | Mode used for research | Round 1 |
-|---|---|---|
-| Kimi | **Academic Data** (the closest one Kimi offers, says Albert) | sent on 2026-12-27, 11:11 Paramaribo time, in the "Qimono" project, which adds its own instruction box |
-| Mistral | deep research (`/deep-research` in Work mode) | not recorded yet |
-| Qwen | not recorded yet | not recorded yet |
+| Team | Model version | Research mode | Effort | Message 1, round 1 |
+|---|---|---|---|---|
+| Kimi | not recorded yet | **Academic Data** (the closest one Kimi offers, says Albert) | not recorded yet | 2026-12-27, 11:11, in the "Qimono" project, which adds its own instruction box |
+| Qwen | Qwen4-Max | **Deep Research** | Advanced (the other choice is Normal) | 2026-12-27, about 11:15, in the "Qimono" project, Chat tab |
+| Mistral | not recorded yet | deep research (`/deep-research` in Work mode) | not recorded yet | not recorded yet |
+
+Times are Paramaribo time. Note the version and effort for message 2 as well: they may differ.
 
 ## Related
 
