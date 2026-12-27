@@ -13,7 +13,7 @@ This page has the prompt to paste, and the rule for using two experts well.
 
 > **Update 2026-12-27.** Qwen is now a **contestant** in the arena: it writes the chemistry,
 > the Qiskit code and a paper, and a program judges it. For round 1, paste the
-> [contestant prompt](https://github.com/qimono-repos/kadvantejo/pull/22/files) (`arena/rounds/round-1/PROMPT.md`)
+> [contestant prompt](https://github.com/qimono-repos/kadvantejo/blob/trunk/arena/rounds/round-1/PROMPT.md) (`arena/rounds/round-1/PROMPT.md`)
 > in a new chat, the same text for every team. The chemistry-only prompt below stays for
 > chemistry questions outside a round.
 

@@ -33,6 +33,16 @@ Qwen publish no busy hours that we know of, so for them this is an estimate. One
 data point of our own: Kimi refused us at 23:23 Paramaribo time, 10:23 in Beijing,
 on a Sunday there. Weekends are not safe either.
 
+**Other clocks.** Computed from the time difference only; we have no load data for these.
+
+| Model | Local time at 13:30 Paramaribo | Office hours there, in Paramaribo time |
+|---|---|---|
+| Sarvam (India, UTC+5:30) | 22:00 | 00:30 to 09:30 |
+| Mistral (France, UTC+1, summer UTC+2) | 17:30 | 05:00 to 14:00 |
+
+So contestants from India load at 13:30 with the others, and Mistral judges after the
+17:00 harvest, when it is 21:00 in Paris.
+
 ## The daily rhythm (a default, not a cage)
 
 | Paramaribo | What | Who |
@@ -64,6 +74,7 @@ Loading at 13:30 leaves more than seven quiet hours for a retry or a second roun
 
 ## Related
 
+- [Arena roster](../onboarding/arena-roster.md): the teams behind these clocks.
 - [Kimi playbook](../onboarding/kimi-playbook.md): one agent run a day, and the run card.
 - [Qwen as second chemistry expert](../onboarding/qwen-chemistry-expert.md): the second expert.
 - [Knowledge transfer (KT)](knowledge-transfer.md): why we write down what one evening taught us.
