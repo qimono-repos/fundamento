@@ -101,3 +101,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-28] add | Fauna and flora
 
 - New page `strategy/fauna-and-flora.md`: a break lab next to the reproducible one. Lesson: our first fix record was out of date on the day we wrote it, because upstream had fixed the bug; retest before you publish.
+
+## [2026-12-28] add | Skills that guide people
+
+- New page `concepts/skills-that-guide-people.md`, and a correction in `fauna-and-flora.md`: good official documentation is no reason to stay out. Lesson: put the diagnosis in a program and the conversation in the model.

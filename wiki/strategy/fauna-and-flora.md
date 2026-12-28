@@ -41,9 +41,11 @@ against 14 versions, on one Linux container.
 - **Names from both sides mean a mixed answer.** A file with `execute` and
   `StatevectorSampler` runs on no version tested. An agent can learn to spot that.
 
-These errors are easy to reproduce, and Qiskit documents its own migrations. **That
-part is practice, not our advantage.** The advantage is the same run on machines
-that few people have.
+These errors are easy to reproduce, and Qiskit documents its own migrations. That is
+no reason to stay out (Albert, 2026-12-28): the pain is real, and a frontend agent
+may not even know where to look. **We document the way from this error on this
+machine to a working stack, and link to the official page.** The unusual machines
+make it harder to copy.
 
 ## The matrix
 
@@ -59,12 +61,12 @@ One command per machine, and the result is a page. No hand-written tables.
 
 ## Where else is the ground fresh?
 
-Read on 2026-12-28; none of this was run by us yet.
+Read on 2026-12-28. Only the ClojureDart row comes from our own machines.
 
 | Subject | What breaks | For us |
 |---|---|---|
 | Flutter 3.50 (November 2026) | [refuses older Android build tools](https://docs.flutter.dev/release/breaking-changes/android-build-tool-minimum-versions): AGP below 9.1.1, Gradle below 9.3.1 | **First.** New, common, and ZUMI builds on it |
-| ClojureDart on new Dart and Flutter | we searched and found no page about it | **Second.** Few users, but nobody else is writing, and we ship on a watch |
+| ClojureDart on new Dart and Flutter | the newest release hangs with Dart 3.14, [seen by us on 2026-12-17](https://github.com/qimono-repos/fidi/pull/45); we found no other page about it | **Second.** Few users, but nobody else is writing, and we ship on a watch |
 | Dart 3.13 | `final` on parameters is an error, which hit generated code | ClojureDart looks safe: its compiler writes no `final` there (read in the source, not run) |
 | JDK 26 and 27 | `Thread.stop` removed, warnings when [final fields are changed](https://openjdk.org/jeps/500) | Third. Large, but well documented by others |
 
@@ -86,6 +88,7 @@ installers matter.
 
 ## Related
 
+- [Skills that guide people](../concepts/skills-that-guide-people.md): when the machine needs a hand.
 - [Experience is scarce](experience-is-scarce.md): why a kept repair has value.
 - [The checking paradox](checking-paradox.md): a real run is a check.
 - [Fix record template](../templates/fix-record.md): the form of the result.
