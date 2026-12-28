@@ -125,3 +125,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-28] fix | Say what it is
 
 - Albert: "Design sketch, not a photo" denies something nobody claimed. Lesson: a label says what the thing is, and a good picture needs no disclaimer.
+
+## [2026-12-28] note | Explanations go in the wiki
+
+- Albert: use the wiki and linked notes for the Iron Pair, with no README in its code folder. Added as an example to [Zettelkasten](concepts/zettelkasten.md).
