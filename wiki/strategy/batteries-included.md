@@ -91,7 +91,15 @@ Sizes: [HoneyHive](https://www.honeyhive.ai/learn/gemma-4),
 [PromptQuorum](https://www.promptquorum.com/local-llms/small-local-llm-models),
 [Neocortex](https://neocortex.link/blog/best-local-llms-for-game-npcs),
 [BeingNeuron](https://beingneuron.com/best-small-language-models/). The fit
-column is an estimate. Next step: run the three on our own chores (summaries,
+column is an estimate.
+
+**Why the published sizes disagree:** the same model with the same label is not
+the same file. "Qwen3.5-4B, Q4_K_M" is 2.78 GB from
+[one converter](https://huggingface.co/munimentai/Qwen3.5-4B-GGUF) and 3.01 GB
+from [another](https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF). Name,
+size label and compression level together still do not say which bytes you get.
+Only the hash does, so the lock file pins one file from one converter, and we
+measure that same file. Next step: run the three on our own chores (summaries,
 wiki lint, questions over the wiki) and measure memory, speed and right answers.
 No small Kimi turned up in this search.
 
@@ -116,12 +124,12 @@ installer may sit on a public host while the services stay post-quantum only.
 
 ## What we already have
 
-`dotfiles/fleet/install` sets up a whole machine this way. Checked 2026-12-28:
-
-- `https://qimono.online/install` answers 404.
-- The documented `| sh` stops on Ubuntu, where `sh` is dash and has no
-  `pipefail`. `| bash` passes a dry run.
-- It checks no hash and no signature.
+`dotfiles/fleet/install` in `fidi` sets up a whole machine this way. On
+2026-12-28 it had three problems: the public address answered 404, the
+documented `| sh` stopped on Ubuntu, and it checked no hash. The fix is the
+branch `fleet-install-checks` in `fidi`
+([QIM-72](https://linear.app/qimono-workspace/issue/QIM-72)). It checks its own
+kit; what the kit downloads later is still unpinned.
 
 ## Rules for our one-liners
 
@@ -129,11 +137,15 @@ installer may sit on a public host while the services stay post-quantum only.
 Ours should be the careful version:
 
 1. Pipe to `bash`, never `sh`.
-2. Put everything in a `main` function called on the last line, so a download
-   cut in half runs nothing.
+2. Put everything in a `main` function called on the last line, inside braces:
+   `{ main "$@"; }`. A download cut in half then runs nothing. Without the
+   braces, a cut right after `main` runs the script and drops its options, so
+   `--dry-run` becomes a real run.
 3. Pin and check a hash for every file fetched. Stop on a mismatch.
 4. Offer `--dry-run` and an uninstall.
 5. Safe to run twice, and short enough to read before running.
+6. Pass options as `| bash -s -- --dry-run`. In `| sh -- --dry-run` the shell
+   takes the option for a file name.
 
 ## Later: native packages
 

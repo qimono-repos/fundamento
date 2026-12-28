@@ -39,3 +39,6 @@ date	who	page	source	question
 2026-12-28	claude	wiki/policies/P14-mcp-out-of-the-box.md	wiki	what a group's command is called (U rule)
 2026-12-28	claude	wiki/policies/P3-fail-fast.md	wiki	can the installer host accept classical TLS
 2026-12-28	claude	wiki/strategy/batteries-included.md	web	how ollama pull works, LFS quotas, stock curl and post-quantum TLS
+2026-12-28	claude	wiki/strategy/batteries-included.md	wiki	what the one-line installer must do
+2026-12-28	claude	wiki/policies/P13-project-management.md	wiki	how pull requests name their Linear issue
+2026-12-28	claude	wiki/strategy/batteries-included.md	web	why published GGUF sizes disagree
