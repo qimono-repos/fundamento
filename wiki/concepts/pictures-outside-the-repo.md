@@ -28,12 +28,12 @@ people discover it.** No host does all three well.
 
 1. **The words travel with it.** Alternative text says what the picture shows, numbers
    included. An agent may never open the file.
-2. **Say what it is:** photo, screenshot, sketch or generated.
-3. **A name that means something:** `iron-pair-qiskit-watch-sketch.png`, not `image.png`.
+2. **Say what it is:** "Design sketch", "Photo", "Screenshot". One label is enough.
+3. **A name that means something:** `iron-pair-qiskit-watch-blueprint.png`.
 4. **Two hosts and a SHA-256** in the pull request. If one address dies, the hash proves that
    the other file is the same.
-5. **Small:** the sketch is 21 KB. Remove location and camera data from photos.
-6. **Look at the published page.** The first version of ours came out green.
+5. **Small:** the blueprint is 84 KB. Remove location and camera data from photos.
+6. **Look at the published page.** The blog theme painted our first one green.
 
 ## Related
 

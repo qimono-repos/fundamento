@@ -121,3 +121,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-28] add | Pictures outside the repository
 
 - New page `concepts/pictures-outside-the-repo.md`. Lesson: storing, explaining and discovering are three jobs; and look at the published page, because the theme repainted our sketch.
+
+## [2026-12-28] fix | Say what it is
+
+- Albert: "Design sketch, not a photo" denies something nobody claimed. Lesson: a label says what the thing is, and a good picture needs no disclaimer.

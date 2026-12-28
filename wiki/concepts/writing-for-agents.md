@@ -40,7 +40,8 @@ The third one is about us: every Qimono (TM) repository opens with an overview i
 3. **Say what does not work, and why.** Nobody can see that in the code.
 4. **Give a check:** a command that fails without the fix and passes with it.
 5. **One problem per page.** A page about five errors is noise for four of them.
-6. **Say it once.**
+6. **Say what it is.** Write "Design sketch", and stop. See [P6](../policies/P6-writing-teamwork.md).
+7. **Say it once.**
 
 ## Good writing does not make them choose us
 
