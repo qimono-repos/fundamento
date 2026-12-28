@@ -104,6 +104,7 @@ what we show to get paid work; they are not the income yet.
 
 ## Related
 
+- [Fauna and flora](fauna-and-flora.md): the break lab, where new records come from.
 - [The checking paradox](checking-paradox.md): the other half of the same idea.
 - [Writing for agents](../concepts/writing-for-agents.md): how a record has to be written.
 - [The tipping point](tipping-point.md): the question behind this page.

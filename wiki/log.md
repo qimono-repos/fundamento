@@ -97,3 +97,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-28] add | Experience is scarce
 
 - New pages `strategy/experience-is-scarce.md`, `concepts/writing-for-agents.md`, `templates/fix-record.md`. Lesson: we fixed the Qiskit 2.6 import error on release day and buried it in a table cell; a repair nobody can find is a repair everybody repeats.
+
+## [2026-12-28] add | Fauna and flora
+
+- New page `strategy/fauna-and-flora.md`: a break lab next to the reproducible one. Lesson: our first fix record was out of date on the day we wrote it, because upstream had fixed the bug; retest before you publish.

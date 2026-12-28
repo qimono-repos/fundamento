@@ -80,6 +80,7 @@ What we say and mean:
 - [The tipping point](strategy/tipping-point.md): how Qimono (TM) gets chosen by people and agents; Linux, iPhone and ChatGPT lessons, viral loops, one spearhead. Brainstorm, not policy.
 - [The checking paradox](strategy/checking-paradox.md): answers get cheap, checking gets scarce; Watt, Lean's Engine Reporter and UL, and our bet. Brainstorm, not policy.
 - [Experience is scarce](strategy/experience-is-scarce.md): the same bug gets solved again and again and nobody keeps the answer; leading AIs, and fix records. Brainstorm, not policy.
+- [Fauna and flora](strategy/fauna-and-flora.md): break it on purpose, on real machines; first Qiskit run, and where Flutter, ClojureDart and the JVM stand. Brainstorm, not policy.
 - [Batteries included](strategy/batteries-included.md): one line to a working project, with its local model; why not Git LFS, what `ollama pull` does. Brainstorm, not policy.
 
 ## Templates
