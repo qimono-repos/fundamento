@@ -42,3 +42,6 @@ date	who	page	source	question
 2026-12-28	claude	wiki/strategy/batteries-included.md	wiki	what the one-line installer must do
 2026-12-28	claude	wiki/policies/P13-project-management.md	wiki	how pull requests name their Linear issue
 2026-12-28	claude	wiki/strategy/batteries-included.md	web	why published GGUF sizes disagree
+2026-12-28	claude	wiki/onboarding/arena-roster.md	wiki	Claude's role in the arena
+2026-12-28	claude	wiki/policies/P2-q-day-game.md	wiki	ML-KEM or ML-DSA for signing
+2026-12-28	claude	wiki/strategy/checking-paradox.md	web	Jevons, Lean's Engine Reporter, UL, GPT-2 staged release

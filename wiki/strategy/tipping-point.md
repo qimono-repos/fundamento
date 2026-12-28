@@ -358,6 +358,14 @@ Note: FIDI already defines the badge (level 1 adopted 2026-12-09, `fidi/Qimono-q
 
 ## Open questions
 
+Albert's answers, 2026-12-28:
+
+- **Pond:** large language models, through the contest. Execution is the problem, not the choice.
+- **Wow:** the TV, remote and watch demo ([QIM-62](https://linear.app/qimono-workspace/issue/QIM-62)).
+- **Paradox to profit from:** [the checking paradox](checking-paradox.md).
+
+Still open:
+
 - Which pond first?
 - What is our 30-second wow, and can a stranger reach it from a phone?
 - Which check does the Q-ready badge certify, exactly?

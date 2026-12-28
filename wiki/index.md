@@ -77,6 +77,7 @@ What we say and mean:
 
 - [David with vs Goliath?](strategy/david-vs-goliath.md): our strengths against the giants, the IoT open call, three candidate clients. Brainstorm, not policy.
 - [The tipping point](strategy/tipping-point.md): how Qimono (TM) gets chosen by people and agents; Linux, iPhone and ChatGPT lessons, viral loops, one spearhead. Brainstorm, not policy.
+- [The checking paradox](strategy/checking-paradox.md): answers get cheap, checking gets scarce; Watt, Lean's Engine Reporter and UL, and our bet. Brainstorm, not policy.
 - [Batteries included](strategy/batteries-included.md): one line to a working project, with its local model; why not Git LFS, what `ollama pull` does. Brainstorm, not policy.
 
 ## Templates
