@@ -12,7 +12,7 @@ Decided by Albert Gruning, 2026-12-28 (Paramaribo, UTC-3). In force when merged.
 
 **A function that builds or changes a quantum circuit draws that circuit in plain ASCII
 in its documentation comment.** It applies in every Qimono (TM) project and in every
-language with documentation comments: Python, TypeScript, Rust, Kotlin, Q#, Clojure.
+language with documentation comments. The table below says where to write it in each one.
 
 Ugly is fine. A person must see what the function does at a glance, without running it.
 
@@ -52,8 +52,33 @@ def quantum_pair():
 function ordinaryPair(): Circuit {
 ```
 
-Rust and Kotlin comments use the same `text` fence. In Rust it matters twice: `cargo test`
-runs a fenced block that has no language as if it were code.
+## Rust
+
+````rust
+/// Prepares two spins that always disagree: (|01> - |10>) / sqrt(2).
+///
+/// ```text
+/// q0: ---[X]---[H]---o---
+///                    |
+/// q1: ---[X]--------(+)--
+/// ```
+pub fn quantum_pair() -> State {
+````
+
+Never forget the word `text`: `cargo test` compiles a block without a language as Rust,
+and the drawing fails the build (seen with cargo 1.100.1, 2026-12-28).
+
+## Where to write it in each language
+
+| Language | Documentation comment | Put the drawing in |
+|---|---|---|
+| Python | docstring, `"""` | the text, indented |
+| TypeScript, JavaScript | `/** */` | a `text` fence |
+| Rust | `///`, and `//!` for a module | a `text` fence, always |
+| Kotlin | KDoc, `/** */` | a `text` fence |
+| C# | `/// <summary>` | `<code>` inside `<remarks>` |
+| Q# | `///` | a `text` fence |
+| Clojure, ClojureDart | the docstring, between the name and the arguments | the text, indented |
 
 ## Rules
 
