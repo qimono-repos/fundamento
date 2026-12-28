@@ -117,3 +117,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-28] add | The new SEO
 
 - New page `strategy/seo-for-llms.md`. Lesson: our best ranked page is the description of a pull request; nobody holds Qiskit on a watch.
+
+## [2026-12-28] add | Pictures outside the repository
+
+- New page `concepts/pictures-outside-the-repo.md`. Lesson: storing, explaining and discovering are three jobs; and look at the published page, because the theme repainted our sketch.

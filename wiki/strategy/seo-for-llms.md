@@ -77,6 +77,7 @@ are we found, are we chosen, and is what they say about us true?
 
 ## Related
 
+- [Pictures outside the repository](../concepts/pictures-outside-the-repo.md): the same for images.
 - [The tipping point](tipping-point.md): people and agents.
 - [Agents first](../concepts/agents-first.md) and [Writing for agents](../concepts/writing-for-agents.md): the form.
 - [Experience is scarce](experience-is-scarce.md): the content nobody else has.

@@ -60,6 +60,7 @@ How we work:
 - [Writing for agents](concepts/writing-for-agents.md): complete, not long; what the studies say.
 - [Skills that guide people](concepts/skills-that-guide-people.md): written for the agent, so that it can guide a person's hands; the watch case.
 - [The local model as a scout](concepts/local-model-as-scout.md): AGENTS.md, MCP and a small model, who does what, and what studies measured.
+- [Pictures outside the repository](concepts/pictures-outside-the-repo.md): where a photo or sketch lives, is explained and gets discovered; first test on GitHub and WordPress.
 - [Zettelkasten](concepts/zettelkasten.md): one idea per page, linked.
 - [Memex](concepts/memex.md): the 1945 idea behind both.
 - [Teaching mode](concepts/teaching-mode.md): the default of every agent.
