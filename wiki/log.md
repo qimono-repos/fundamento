@@ -129,3 +129,8 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-28] note | Explanations go in the wiki
 
 - Albert: use the wiki and linked notes for the Iron Pair, with no README in its code folder. Added as an example to [Zettelkasten](concepts/zettelkasten.md).
+
+## [2026-12-28] policy | P18 draw the circuit, P19 Python with uv
+
+- Asked for by Albert Gruning. Pull requests [19](https://github.com/qimono-repos/fundamento/pull/19) and [20](https://github.com/qimono-repos/fundamento/pull/20). First uses in FIDI: pull requests 47 and 48.
+- Finding: in our test of pip 26.3.1 against uv 0.13.12, the first import took the same time with both.

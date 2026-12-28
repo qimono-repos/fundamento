@@ -7,6 +7,11 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 
 ## Policies
 
+Waiting for Albert to merge: [P16 everything is a demo](https://github.com/qimono-repos/fundamento/pull/16),
+[P17 one change, one commit](https://github.com/qimono-repos/fundamento/pull/17),
+P18 draw the circuit ([pull request 19](https://github.com/qimono-repos/fundamento/pull/19)) and
+P19 Python with uv ([pull request 20](https://github.com/qimono-repos/fundamento/pull/20)).
+
 | # | Policy | One line |
 |---|---|---|
 | P1 | [Language](policies/P1-language.md) | a direction, not a barrier: Lisp by default, Clojure first; other languages with a written reason |

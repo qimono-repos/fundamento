@@ -59,3 +59,5 @@ date	who	page	source	question
 2026-12-28	claude	wiki/strategy/tipping-point.md	wiki	how agents choose us
 2026-12-28	claude	wiki/concepts/pictures-outside-the-repo.md	web	Canva export addresses, Zenodo limits, Pinterest
 2026-12-28	claude	wiki/concepts/zettelkasten.md	wiki	how to split a README into linked notes
+2026-12-28	claude	wiki/policies/P1-language.md	wiki	where Python is allowed, for P19
+2026-12-28	claude	wiki/policies/P3-fail-fast.md	wiki	a lock that fails, for P19
