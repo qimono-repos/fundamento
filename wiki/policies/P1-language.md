@@ -3,7 +3,7 @@ title: "P1. Language"
 type: policy
 status: adopted
 created: 2026-12-09
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # P1. Language
@@ -51,6 +51,7 @@ only exists somewhere else".
 | ARANGXU engine (in FIDI) | Python | NumPy and SciPy numerics (FIDI `wiki/plan.md`, D4) |
 | ARANGXU fixture generator | Python | PySCF and OpenFermion exist only in Python |
 | FIDI `rust/pq-probe`, `rust/zumi-core` | Rust | memory-safe TLS client for untrusted servers; post-quantum-only rustls provider, shared by ZUMI through UniFFI (FIDI `wiki/proposals/rust-sim-core.md`, `specs/zumi/ZUMI-003-pq-transport.md`) |
+| dotfiles `rust/card-check`, `rust/git-pq-check` | Rust | raw disk writes without `unsafe`; one check for Linux, macOS and Windows; both print EDN for Babashka ([dotfiles](https://github.com/qimono-repos/dotfiles/pull/4)) |
 | ZUMI (in FIDI) `android/` | ClojureDart (Lisp, clause 1); Kotlin only inside Flutter plugins | Lisp route for Android and Wear OS through Flutter: Tiles and complications (`wear_os_tiles`), haptic primitives (`haptic_kit`) and the watch UI (`wear_plus`) are reachable from Dart, so from ClojureDart; their Kotlin is plugin code, not ours. To be confirmed by a spike on the Galaxy Watch 5 (FIDI `specs/zumi/`) |
 | FIDI MCP server (`guile/fidi/mcp.scm`) | Guile Scheme (Lisp) | lives in Guix; JSON-RPC messages map onto association lists ([MCP](../concepts/mcp.md), [P14](P14-mcp-out-of-the-box.md)) |
 | FUNDAMENTO `tools/wiki-rank.bb` | Clojure via Babashka (Lisp, clause 1) | a small script that starts fast and needs no build ([wiki rank](../concepts/wiki-rank.md)) |
