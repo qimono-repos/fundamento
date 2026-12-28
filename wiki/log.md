@@ -134,3 +134,8 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 
 - Asked for by Albert Gruning. Pull requests [19](https://github.com/qimono-repos/fundamento/pull/19) and [20](https://github.com/qimono-repos/fundamento/pull/20). First uses in FIDI: pull requests 47 and 48.
 - Finding: in our test of pip 26.3.1 against uv 0.13.12, the first import took the same time with both.
+
+## [2026-12-28] note | Rust documentation that runs
+
+- New page [Rust documentation that runs](concepts/rust-docs-that-run.md), from FIDI pull request 49 and dotfiles pull request 4. P18 and P19 are merged and in the index.
+- Finding: write one block, read it back, does not catch a counterfeit SD card that wraps around.

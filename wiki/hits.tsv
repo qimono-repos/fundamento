@@ -61,3 +61,5 @@ date	who	page	source	question
 2026-12-28	claude	wiki/concepts/zettelkasten.md	wiki	how to split a README into linked notes
 2026-12-28	claude	wiki/policies/P1-language.md	wiki	where Python is allowed, for P19
 2026-12-28	claude	wiki/policies/P3-fail-fast.md	wiki	a lock that fails, for P19
+2026-12-28	claude	wiki/policies/P1-language.md	wiki	when Rust is allowed, for the dotfiles utilities
+2026-12-28	claude	wiki/policies/P18-draw-the-circuit.md	wiki	the text fence in Rust

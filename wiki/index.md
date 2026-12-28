@@ -8,9 +8,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 ## Policies
 
 Waiting for Albert to merge: [P16 everything is a demo](https://github.com/qimono-repos/fundamento/pull/16),
-[P17 one change, one commit](https://github.com/qimono-repos/fundamento/pull/17),
-P18 draw the circuit ([pull request 19](https://github.com/qimono-repos/fundamento/pull/19)) and
-P19 Python with uv ([pull request 20](https://github.com/qimono-repos/fundamento/pull/20)).
+[P17 one change, one commit](https://github.com/qimono-repos/fundamento/pull/17).
 
 | # | Policy | One line |
 |---|---|---|
@@ -28,6 +26,8 @@ P19 Python with uv ([pull request 20](https://github.com/qimono-repos/fundamento
 | P12 | [Wiki first](policies/P12-wiki-first.md) | every repository has a `wiki/`; `docs/` is renamed |
 | P13 | [Project management](policies/P13-project-management.md) | work is tracked in Linear, never in a file |
 | P14 | [MCP out of the box](policies/P14-mcp-out-of-the-box.md) | every group monorepo ships one MCP server and CLI named after it, in a Lisp, answering `summarize_this_project` |
+| P18 | [Draw the circuit](policies/P18-draw-the-circuit.md) | a function that builds a circuit shows it in ASCII in its documentation comment |
+| P19 | [Python with uv](policies/P19-python-with-uv.md) | uv runs Python, with locked versions, on laptops and in CI |
 
 ## Onboarding
 
@@ -79,6 +79,7 @@ What we say and mean:
 - [Harvest now, decrypt later](concepts/harvest-now-decrypt-later.md): why post-quantum matters before Q-day.
 - [Security framework, not layer](concepts/security-framework-not-layer.md): designed in, not bolted on.
 - [Quantum-benchmarked](concepts/quantum-benchmarked.md): the claim we can defend.
+- [Rust documentation that runs](concepts/rust-docs-that-run.md): examples are tests, and what a good comment holds.
 - [Lean](concepts/lean.md): proofs that a machine checks, and what they do not tell you.
 - [The X-system](concepts/x-system.md): Esperanto letters in ASCII.
 
