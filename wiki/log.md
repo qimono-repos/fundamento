@@ -113,3 +113,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-28] add | The local model as a scout
 
 - New page `concepts/local-model-as-scout.md`. Lesson: AGENTS.md is a poor map and a good rule book; a 2B model that reads for a big one cut its cost to a third in one study, but only with a short instruction file.
+
+## [2026-12-28] add | The new SEO
+
+- New page `strategy/seo-for-llms.md`. Lesson: our best ranked page is the description of a pull request; nobody holds Qiskit on a watch.

@@ -391,6 +391,7 @@ Still open:
 
 ## Related
 
+- [The new SEO](seo-for-llms.md): how an agent comes to choose us.
 - [David vs Goliath](david-vs-goliath.md): where we win against giants; this page is how we get picked.
 - [Mission](../culture/mission.md) and [Vision](../culture/vision.md): "the most appealing place for capable agents and people to build together" is the tipping point, written as a goal.
 - [Model Context Protocol (MCP)](../concepts/mcp.md): the door agents walk through.
