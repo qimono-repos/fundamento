@@ -23,6 +23,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 | P12 | [Wiki first](policies/P12-wiki-first.md) | every repository has a `wiki/`; `docs/` is renamed |
 | P13 | [Project management](policies/P13-project-management.md) | work is tracked in Linear, never in a file |
 | P14 | [MCP out of the box](policies/P14-mcp-out-of-the-box.md) | every group monorepo ships one MCP server and CLI named after it, in a Lisp, answering `summarize_this_project` |
+- [P17 One change, one commit, one why](policies/P17-one-change-one-commit.md): squash each pull request into one commit with a real message. Proposed.
 
 ## Onboarding
 
