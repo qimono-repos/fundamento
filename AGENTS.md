@@ -23,7 +23,7 @@ It is an [LLM wiki](wiki/concepts/llm-wiki.md) of
    P4 (always commit, always push), P5 (naming), P6 (writing), P7 (domains),
    P8 (anti-web), P9 (machine roles), P10 (troubleshooting),
    P11 (agent files), P12 (wiki first), P13 (project management),
-   P14 (MCP out of the box). All are in [wiki/index.md](wiki/index.md).
+   P14 (MCP out of the box), P16 (everything is a demo). All are in [wiki/index.md](wiki/index.md).
 2. Never commit secrets. Never add a classical fallback.
 3. Commit author for Claude: `Claude_at_Qimono <claude@qimono.vip>`.
 4. Teach by default: explain what you did and why. The only pause is TS.
