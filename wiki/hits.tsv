@@ -35,3 +35,7 @@ date	who	page	source	question
 2026-12-27	claude	wiki/onboarding/arena-roster.md	web	an Indian model for the arena (Sarvam)
 2026-12-27	claude	wiki/policies/P1-language.md	wiki	where Lean fits in the language rules
 2026-12-27	claude	wiki/concepts/lean.md	web	Riemann, lattice and factoring proofs in Lean, autumn 2026
+2026-12-28	claude	wiki/strategy/tipping-point.md	wiki	where the growth strategy and its open questions stand
+2026-12-28	claude	wiki/policies/P14-mcp-out-of-the-box.md	wiki	what a group's command is called (U rule)
+2026-12-28	claude	wiki/policies/P3-fail-fast.md	wiki	can the installer host accept classical TLS
+2026-12-28	claude	wiki/strategy/batteries-included.md	web	how ollama pull works, LFS quotas, stock curl and post-quantum TLS

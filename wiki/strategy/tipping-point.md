@@ -290,7 +290,8 @@ must pass the Q-day game's own honesty. (Not investment advice.)
 
 **Batteries included.** Albert's idea: ship a small local model (about 4 GB of
 RAM at most) in every initiative, so a clone works with an agent out of the box.
-Proposal P15 in [QIM-57](https://linear.app/qimono-workspace/issue/QIM-57).
+Proposal P15 in [QIM-57](https://linear.app/qimono-workspace/issue/QIM-57); how it
+reaches a machine: [batteries included](batteries-included.md).
 
 ## Who could co-own the first FeMoco arena round (2026-12-26)
 

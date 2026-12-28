@@ -84,3 +84,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 - 2026-12-27: JUGXEJO created, the arena's private court, inside the Kad-VANTEJO initiative (Linear P-QIM-16). Lesson: a member belongs in its monorepo unless its privacy differs; privacy is per repository, never per folder.
 - 2026-12-27: the arena roster now records which research mode each contestant used. Kimi's closest one is called Academic Data.
 - 2026-12-27: the arena roster records model version and effort too. Qwen: Qwen4-Max, Deep Research, Advanced.
+
+## [2026-12-28] add | Batteries included
+
+- New page `strategy/batteries-included.md`: two doors (use it, build it), why not Git LFS, how `ollama pull` works, the `<group>u pull` design, and the 2027 package wishlist (QIM-72, QIM-73). Lesson: a post-quantum-only server also locks out strangers with a stock Mac or Windows; a public installer needs integrity, not secrecy.
