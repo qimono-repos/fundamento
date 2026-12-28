@@ -53,3 +53,5 @@ date	who	page	source	question
 2026-12-28	claude	wiki/concepts/skills-that-guide-people.md	web	how skills change small local models, Wear OS wireless debugging
 2026-12-28	claude	wiki/strategy/fauna-and-flora.md	wiki	the case for troubleshooting pages
 2026-12-28	claude	wiki/strategy/batteries-included.md	wiki	the decision to always ship a model
+2026-12-28	claude	wiki/concepts/local-model-as-scout.md	web	AGENTS.md, delegation to small models, MCP cost
+2026-12-28	claude	wiki/policies/P14-mcp-out-of-the-box.md	wiki	what every repository ships

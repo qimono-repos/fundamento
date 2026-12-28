@@ -59,6 +59,7 @@ How we work:
 - [LLM wiki](concepts/llm-wiki.md): our alternative to RAG, and where it stops working.
 - [Writing for agents](concepts/writing-for-agents.md): complete, not long; what the studies say.
 - [Skills that guide people](concepts/skills-that-guide-people.md): written for the agent, so that it can guide a person's hands; the watch case.
+- [The local model as a scout](concepts/local-model-as-scout.md): AGENTS.md, MCP and a small model, who does what, and what studies measured.
 - [Zettelkasten](concepts/zettelkasten.md): one idea per page, linked.
 - [Memex](concepts/memex.md): the 1945 idea behind both.
 - [Teaching mode](concepts/teaching-mode.md): the default of every agent.

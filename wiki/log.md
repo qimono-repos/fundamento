@@ -109,3 +109,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-28] decide | A local model, always
 
 - Albert: every Qimono (TM) project ships with a local model. Noted in `strategy/batteries-included.md` and `concepts/skills-that-guide-people.md`. Lesson: offline, a small model needs the wiki on disk next to it.
+
+## [2026-12-28] add | The local model as a scout
+
+- New page `concepts/local-model-as-scout.md`. Lesson: AGENTS.md is a poor map and a good rule book; a 2B model that reads for a big one cut its cost to a third in one study, but only with a short instruction file.
