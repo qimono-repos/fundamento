@@ -13,47 +13,47 @@ Wiki answers: 29. Web searches: 14. The wiki answered 67% of the logged question
 
 | # | Page | Score | Links (PageRank) | Hits | Linked from |
 |---|---|---|---|---|---|
-| 1 | [strategy/tipping-point.md](strategy/tipping-point.md) | 0.86 | 0.037 | 3 | 12 |
-| 2 | [policies/P13-project-management.md](policies/P13-project-management.md) | 0.81 | 0.032 | 3 | 11 |
-| 3 | [policies/P3-fail-fast.md](policies/P3-fail-fast.md) | 0.67 | 0.052 | 1 | 11 |
-| 4 | [strategy/david-vs-goliath.md](strategy/david-vs-goliath.md) | 0.65 | 0.033 | 2 | 8 |
-| 5 | [policies/P11-agent-files.md](policies/P11-agent-files.md) | 0.56 | 0.040 | 1 | 10 |
+| 1 | [strategy/tipping-point.md](strategy/tipping-point.md) | 0.86 | 0.037 | 3 | 13 |
+| 2 | [policies/P13-project-management.md](policies/P13-project-management.md) | 0.80 | 0.031 | 3 | 11 |
+| 3 | [policies/P3-fail-fast.md](policies/P3-fail-fast.md) | 0.67 | 0.052 | 1 | 12 |
+| 4 | [strategy/david-vs-goliath.md](strategy/david-vs-goliath.md) | 0.64 | 0.032 | 2 | 8 |
+| 5 | [policies/P11-agent-files.md](policies/P11-agent-files.md) | 0.55 | 0.040 | 1 | 10 |
 | 6 | [policies/P2-q-day-game.md](policies/P2-q-day-game.md) | 0.54 | 0.039 | 1 | 8 |
 | 7 | [culture/mission.md](culture/mission.md) | 0.51 | 0.019 | 2 | 6 |
 | 8 | [culture/vision.md](culture/vision.md) | 0.50 | 0.018 | 2 | 6 |
-| 9 | [policies/P1-language.md](policies/P1-language.md) | 0.50 | 0.018 | 2 | 8 |
+| 9 | [policies/P1-language.md](policies/P1-language.md) | 0.50 | 0.017 | 2 | 8 |
 | 10 | [concepts/wiki-rank.md](concepts/wiki-rank.md) | 0.48 | 0.015 | 2 | 4 |
 | 11 | [concepts/llm-wiki.md](concepts/llm-wiki.md) | 0.47 | 0.032 | 1 | 9 |
-| 12 | [policies/P14-mcp-out-of-the-box.md](policies/P14-mcp-out-of-the-box.md) | 0.41 | 0.008 | 2 | 3 |
-| 13 | [concepts/zettelkasten.md](concepts/zettelkasten.md) | 0.40 | 0.042 | 0 | 10 |
-| 14 | [concepts/single-source-of-truth.md](concepts/single-source-of-truth.md) | 0.39 | 0.041 | 0 | 6 |
+| 12 | [policies/P14-mcp-out-of-the-box.md](policies/P14-mcp-out-of-the-box.md) | 0.42 | 0.009 | 2 | 4 |
+| 13 | [concepts/zettelkasten.md](concepts/zettelkasten.md) | 0.40 | 0.041 | 0 | 10 |
+| 14 | [concepts/single-source-of-truth.md](concepts/single-source-of-truth.md) | 0.39 | 0.040 | 0 | 6 |
 | 15 | [concepts/agents-first.md](concepts/agents-first.md) | 0.35 | 0.019 | 1 | 6 |
-| 16 | [policies/P10-troubleshooting.md](policies/P10-troubleshooting.md) | 0.33 | 0.034 | 0 | 8 |
+| 16 | [policies/P10-troubleshooting.md](policies/P10-troubleshooting.md) | 0.32 | 0.034 | 0 | 8 |
 | 17 | [concepts/mcp.md](concepts/mcp.md) | 0.32 | 0.016 | 1 | 5 |
-| 18 | [policies/P4-always-commit-push.md](policies/P4-always-commit-push.md) | 0.30 | 0.031 | 0 | 7 |
-| 19 | [policies/P5-naming.md](policies/P5-naming.md) | 0.30 | 0.014 | 1 | 6 |
+| 18 | [policies/P5-naming.md](policies/P5-naming.md) | 0.30 | 0.014 | 1 | 6 |
+| 19 | [policies/P4-always-commit-push.md](policies/P4-always-commit-push.md) | 0.30 | 0.031 | 0 | 7 |
 | 20 | [concepts/quantum-benchmarked.md](concepts/quantum-benchmarked.md) | 0.29 | 0.013 | 1 | 4 |
-| 21 | [policies/P12-wiki-first.md](policies/P12-wiki-first.md) | 0.26 | 0.027 | 0 | 7 |
+| 21 | [policies/P12-wiki-first.md](policies/P12-wiki-first.md) | 0.27 | 0.028 | 0 | 8 |
 | 22 | [concepts/harvest-now-decrypt-later.md](concepts/harvest-now-decrypt-later.md) | 0.25 | 0.026 | 0 | 5 |
 | 23 | [policies/P6-writing-teamwork.md](policies/P6-writing-teamwork.md) | 0.25 | 0.026 | 0 | 5 |
 | 24 | [onboarding/kimi-playbook.md](onboarding/kimi-playbook.md) | 0.24 | 0.008 | 1 | 4 |
-| 25 | [concepts/security-framework-not-layer.md](concepts/security-framework-not-layer.md) | 0.22 | 0.023 | 0 | 3 |
-| 26 | [strategy/batteries-included.md](strategy/batteries-included.md) | 0.22 | 0.006 | 1 | 1 |
-| 27 | [knowledge-transfer/create-a-repository.md](knowledge-transfer/create-a-repository.md) | 0.22 | 0.005 | 1 | 2 |
-| 28 | [concepts/memex.md](concepts/memex.md) | 0.19 | 0.020 | 0 | 4 |
+| 25 | [strategy/batteries-included.md](strategy/batteries-included.md) | 0.23 | 0.006 | 1 | 2 |
+| 26 | [concepts/security-framework-not-layer.md](concepts/security-framework-not-layer.md) | 0.22 | 0.023 | 0 | 3 |
+| 27 | [knowledge-transfer/create-a-repository.md](knowledge-transfer/create-a-repository.md) | 0.21 | 0.005 | 1 | 2 |
+| 28 | [concepts/memex.md](concepts/memex.md) | 0.19 | 0.019 | 0 | 4 |
 | 29 | [knowledge-transfer/repository-rollout.md](knowledge-transfer/repository-rollout.md) | 0.19 | 0.019 | 0 | 3 |
 | 30 | [culture/lore.md](culture/lore.md) | 0.18 | 0.019 | 0 | 5 |
 | 31 | [index.md](index.md) | 0.18 | 0.019 | 0 | 9 |
-| 32 | [concepts/gtd-at-qimono.md](concepts/gtd-at-qimono.md) | 0.18 | 0.019 | 0 | 5 |
+| 32 | [concepts/gtd-at-qimono.md](concepts/gtd-at-qimono.md) | 0.18 | 0.018 | 0 | 5 |
 | 33 | [knowledge-transfer/where-things-live.md](knowledge-transfer/where-things-live.md) | 0.17 | 0.018 | 0 | 6 |
 | 34 | [onboarding/role-key-holder.md](onboarding/role-key-holder.md) | 0.15 | 0.016 | 0 | 2 |
-| 35 | [templates/handoff.md](templates/handoff.md) | 0.15 | 0.016 | 0 | 7 |
+| 35 | [templates/handoff.md](templates/handoff.md) | 0.15 | 0.015 | 0 | 7 |
 | 36 | [concepts/teaching-mode.md](concepts/teaching-mode.md) | 0.14 | 0.014 | 0 | 3 |
 | 37 | [knowledge-transfer/knowledge-transfer.md](knowledge-transfer/knowledge-transfer.md) | 0.13 | 0.014 | 0 | 6 |
 | 38 | [onboarding/day-1-and-week-1.md](onboarding/day-1-and-week-1.md) | 0.11 | 0.012 | 0 | 4 |
 | 39 | [templates/note.md](templates/note.md) | 0.11 | 0.012 | 0 | 3 |
-| 40 | [concepts/x-system.md](concepts/x-system.md) | 0.11 | 0.012 | 0 | 2 |
-| 41 | [policies/P9-machine-roles.md](policies/P9-machine-roles.md) | 0.11 | 0.011 | 0 | 2 |
+| 40 | [concepts/x-system.md](concepts/x-system.md) | 0.11 | 0.011 | 0 | 2 |
+| 41 | [policies/P9-machine-roles.md](policies/P9-machine-roles.md) | 0.10 | 0.011 | 0 | 2 |
 | 42 | [policies/P8-non-web-first.md](policies/P8-non-web-first.md) | 0.09 | 0.010 | 0 | 4 |
 | 43 | [templates/ts-report.md](templates/ts-report.md) | 0.09 | 0.009 | 0 | 2 |
 | 44 | [concepts/lean.md](concepts/lean.md) | 0.09 | 0.009 | 0 | 3 |
@@ -61,14 +61,15 @@ Wiki answers: 29. Web searches: 14. The wiki answered 67% of the logged question
 | 46 | [knowledge-transfer/find-the-branch.md](knowledge-transfer/find-the-branch.md) | 0.08 | 0.008 | 0 | 6 |
 | 47 | [onboarding/arena-roster.md](onboarding/arena-roster.md) | 0.08 | 0.008 | 0 | 3 |
 | 48 | [templates/expert-prompt.md](templates/expert-prompt.md) | 0.08 | 0.008 | 0 | 4 |
-| 49 | [onboarding/qwen-chemistry-expert.md](onboarding/qwen-chemistry-expert.md) | 0.07 | 0.008 | 0 | 3 |
+| 49 | [onboarding/qwen-chemistry-expert.md](onboarding/qwen-chemistry-expert.md) | 0.07 | 0.007 | 0 | 3 |
 | 50 | [onboarding/kimi-chemistry-expert.md](onboarding/kimi-chemistry-expert.md) | 0.07 | 0.007 | 0 | 3 |
 | 51 | [policies/P7-domains.md](policies/P7-domains.md) | 0.07 | 0.007 | 0 | 2 |
 | 52 | [onboarding/onboarding-Qimono-llm.md](onboarding/onboarding-Qimono-llm.md) | 0.07 | 0.007 | 0 | 3 |
-| 53 | [knowledge-transfer/open-the-vault.md](knowledge-transfer/open-the-vault.md) | 0.06 | 0.006 | 0 | 3 |
+| 53 | [knowledge-transfer/open-the-vault.md](knowledge-transfer/open-the-vault.md) | 0.05 | 0.006 | 0 | 3 |
 | 54 | [log.md](log.md) | 0.05 | 0.005 | 0 | 2 |
 | 55 | [onboarding/mistral-contestant.md](onboarding/mistral-contestant.md) | 0.05 | 0.005 | 0 | 1 |
-| 56 | [README.md](README.md) | 0.03 | 0.003 | 0 | 1 |
+| 56 | [policies/P15-batteries-included.md](policies/P15-batteries-included.md) | 0.04 | 0.004 | 0 | 1 |
+| 57 | [README.md](README.md) | 0.03 | 0.003 | 0 | 1 |
 
 ## Flagged by readers
 
