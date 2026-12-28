@@ -57,6 +57,7 @@ How we work:
 
 - [Agents first](concepts/agents-first.md): projects an agent with no memory can understand and improve.
 - [LLM wiki](concepts/llm-wiki.md): our alternative to RAG, and where it stops working.
+- [Writing for agents](concepts/writing-for-agents.md): complete, not long; what the studies say.
 - [Zettelkasten](concepts/zettelkasten.md): one idea per page, linked.
 - [Memex](concepts/memex.md): the 1945 idea behind both.
 - [Teaching mode](concepts/teaching-mode.md): the default of every agent.
@@ -78,11 +79,12 @@ What we say and mean:
 - [David with vs Goliath?](strategy/david-vs-goliath.md): our strengths against the giants, the IoT open call, three candidate clients. Brainstorm, not policy.
 - [The tipping point](strategy/tipping-point.md): how Qimono (TM) gets chosen by people and agents; Linux, iPhone and ChatGPT lessons, viral loops, one spearhead. Brainstorm, not policy.
 - [The checking paradox](strategy/checking-paradox.md): answers get cheap, checking gets scarce; Watt, Lean's Engine Reporter and UL, and our bet. Brainstorm, not policy.
+- [Experience is scarce](strategy/experience-is-scarce.md): the same bug gets solved again and again and nobody keeps the answer; leading AIs, and fix records. Brainstorm, not policy.
 - [Batteries included](strategy/batteries-included.md): one line to a working project, with its local model; why not Git LFS, what `ollama pull` does. Brainstorm, not policy.
 
 ## Templates
 
-- [Note](templates/note.md), [Handoff](templates/handoff.md), [TS report](templates/ts-report.md)
+- [Note](templates/note.md), [Handoff](templates/handoff.md), [TS report](templates/ts-report.md), [Fix record](templates/fix-record.md)
 
 ## Skills
 

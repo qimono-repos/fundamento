@@ -25,6 +25,7 @@ Gruning decides.
 ## Related
 
 - [LLM wiki](llm-wiki.md)
+- [Writing for agents](writing-for-agents.md): complete, not long.
 - [Teaching mode](teaching-mode.md): what agents owe the people they work with.
 - [Model Context Protocol (MCP)](mcp.md): how products put agents first.
 

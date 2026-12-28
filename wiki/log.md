@@ -93,3 +93,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-28] add | The checking paradox
 
 - New page `strategy/checking-paradox.md`, and Albert's answers in the tipping point. Lesson: the arena, FIDI, Lean and quantum-benchmarked are one product seen from four sides: checking.
+
+## [2026-12-28] add | Experience is scarce
+
+- New pages `strategy/experience-is-scarce.md`, `concepts/writing-for-agents.md`, `templates/fix-record.md`. Lesson: we fixed the Qiskit 2.6 import error on release day and buried it in a table cell; a repair nobody can find is a repair everybody repeats.

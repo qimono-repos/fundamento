@@ -45,3 +45,6 @@ date	who	page	source	question
 2026-12-28	claude	wiki/onboarding/arena-roster.md	wiki	Claude's role in the arena
 2026-12-28	claude	wiki/policies/P2-q-day-game.md	wiki	ML-KEM or ML-DSA for signing
 2026-12-28	claude	wiki/strategy/checking-paradox.md	web	Jevons, Lean's Engine Reporter, UL, GPT-2 staged release
+2026-12-28	claude	wiki/strategy/checking-paradox.md	wiki	what the new paradox builds on
+2026-12-28	claude	wiki/concepts/writing-for-agents.md	web	how models read documentation
+2026-12-28	claude	wiki/strategy/experience-is-scarce.md	web	how agents choose tools, Stack Overflow for Agents, Qiskit 2.6 static TLS

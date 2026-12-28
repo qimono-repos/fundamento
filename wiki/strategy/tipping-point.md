@@ -362,7 +362,8 @@ Albert's answers, 2026-12-28:
 
 - **Pond:** large language models, through the contest. Execution is the problem, not the choice.
 - **Wow:** the TV, remote and watch demo ([QIM-62](https://linear.app/qimono-workspace/issue/QIM-62)).
-- **Paradox to profit from:** [the checking paradox](checking-paradox.md).
+- **Paradox to profit from:** [the checking paradox](checking-paradox.md) and
+  [experience is scarce](experience-is-scarce.md).
 
 Still open:
 
