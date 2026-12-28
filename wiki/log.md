@@ -105,3 +105,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-28] add | Skills that guide people
 
 - New page `concepts/skills-that-guide-people.md`, and a correction in `fauna-and-flora.md`: good official documentation is no reason to stay out. Lesson: put the diagnosis in a program and the conversation in the model.
+
+## [2026-12-28] decide | A local model, always
+
+- Albert: every Qimono (TM) project ships with a local model. Noted in `strategy/batteries-included.md` and `concepts/skills-that-guide-people.md`. Lesson: offline, a small model needs the wiki on disk next to it.

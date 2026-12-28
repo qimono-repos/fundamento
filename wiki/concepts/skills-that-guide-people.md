@@ -45,7 +45,8 @@ a real session: three pairing codes were spent on a network that could never wor
 ## Small models and zero tokens
 
 The diagnosis is a program, so it costs no tokens, and it already prints the sentence
-for the person. **With no model at all it still works.** A small local model adds
+for the person. It even works before the model starts. **We still ship
+the model, always** (Albert, 2026-12-28: it is a Qimono (TM) characteristic). It adds
 the conversation: the person's language, and matching their words to a menu.
 
 A warning from [about 6,000 test runs](https://skills-hub.ai/blog/agent-skills-small-local-models-arena-findings-2026)
@@ -53,6 +54,15 @@ A warning from [about 6,000 test runs](https://skills-hub.ai/blog/agent-skills-s
 not know helped a lot, and a code review skill took Gemma 4 12B from 62.5% to 4.2%
 correct, because the model copied the skill's report layout. So for small models:
 **facts and a program, no report templates**, and always measure with and without.
+
+### When the internet is gone
+
+A developer without internet is stuck: no chat, no search, no documentation. That is
+when the local model earns its place, and also when a small model is weakest, because
+it cannot look anything up. So the offline kit has three parts, all on disk from the
+first install: **the program finds the cause, the wiki holds the facts, the model
+talks.** Pairing a watch is a good first case: it needs a local network, not the
+internet.
 
 ## Why this and not more documentation
 
