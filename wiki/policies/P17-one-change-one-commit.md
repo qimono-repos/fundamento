@@ -16,7 +16,7 @@ whose message says why.** History is not a trophy. It is worth what its messages
 ## The commit message
 
 ```text
-Watch skill: find why a watch does not connect
+feat(skills): find why a watch does not connect
 
 Why: three pairing codes were spent on a network that could never work.
 What: a program that names the cause, and rules for guiding the person.
@@ -26,11 +26,32 @@ Refs: QIM-79
 Co-authored-by: Claude_at_Qimono <claude@qimono.vip>
 ```
 
-Four short lines. Whoever wrote the pull request writes them, and GitHub should be set
+The title follows [Conventional Commits](https://www.conventionalcommits.org): `feat`, `fix`,
+`docs`, `test`, `refactor` or `chore`, with the member in brackets.
+
+Whoever wrote the pull request writes them, and GitHub should be set
 to use the pull request's title and description for a squash.
 
 **Keep the `Co-authored-by` lines.** After a squash they are what remains of who
 worked on it.
+
+## What must survive
+
+A squash keeps only the text it is given. It does **not** summarise by itself: by default
+GitHub lists the titles of the commits. So the description of the pull request rescues what
+would be lost:
+
+- **Linear:** copy the decision or the finding, not only its number. A reader outside
+  the team may not be able to open the issue.
+- **The wiki:** links to the pages that explain the change.
+- **Pictures:** for anything with a screen, a photo or a screenshot on the real device. It goes
+  in the pull request, not in the repository, unless it is an asset of the product.
+  Git keeps only a link to it, so the text must also say what the picture shows.
+
+Leave out secrets, sealed arena data, addresses and serial numbers: the description is public.
+
+It is also a page that agents find: a search for a ClojureDart watch app returned the
+description of FIDI #15 first ([The new SEO](../strategy/seo-for-llms.md)).
 
 ## Exceptions
 
@@ -55,8 +76,8 @@ Pages that go straight to `trunk` (wiki) follow the same message rule, shorter.
   three to five points for two models with the best split, about nothing for some
   newer ones, no significance reported. So: one purpose per commit, not many commits.
 
-What we do **not** claim: that Git history gets a project discovered by AI. We found
-no evidence for that.
+What we do **not** claim: that commits in Git get a project discovered by AI. We found
+no evidence for that. The text of a pull request is another matter, see above.
 
 ## Related
 
