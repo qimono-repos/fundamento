@@ -95,6 +95,13 @@ Albert decides by merging.
 - **Joining a whole repository into a monorepo:** a merge commit, so its history survives.
 - **`archive/...` branches:** old work kept on purpose. Do not build on them or delete them.
 
+## Branch cleanup Mondays
+
+GitHub deletes a branch when its pull request is merged. Some still stay behind: branches with
+no pull request, or older than that setting. On Mondays, look at `/branches` in each active
+repository and give every one of them an ending: merge it, delete it, or rename it to
+`archive/...`. The first one was Monday 2026-12-28: 21 merged branches, gone.
+
 ## For an AI teammate
 
 - Before you write, look at the open pull requests. If one touches your files, build on it.
