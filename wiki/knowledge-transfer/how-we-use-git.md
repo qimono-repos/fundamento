@@ -81,7 +81,7 @@ says that the branch is not merged. Check that the pull request is, and then use
    keeping a branch open for weeks.
 6. **Push always** ([P4](../policies/P4-always-commit-push.md)). Never ask whether to.
 7. **Never rewrite `trunk`:** no force push. To undo something, `git revert`.
-8. **The branch dies with the merge.** GitHub deletes it. "Restore branch" in the pull request
+8. **The branch dies with the merge.** GitHub deletes it, so nobody ever cleans up by hand. "Restore branch" in the pull request
    brings it back.
 
 ## What goes straight to `trunk`
@@ -94,13 +94,6 @@ Albert decides by merging.
 
 - **Joining a whole repository into a monorepo:** a merge commit, so its history survives.
 - **`archive/...` branches:** old work kept on purpose. Do not build on them or delete them.
-
-## Branch cleanup Mondays
-
-GitHub deletes a branch when its pull request is merged. Some still stay behind: branches with
-no pull request, or older than that setting. On Mondays, look at `/branches` in each active
-repository and give every one of them an ending: merge it, delete it, or rename it to
-`archive/...`. The first one was Monday 2026-12-28: 21 merged branches, gone.
 
 ## For an AI teammate
 
