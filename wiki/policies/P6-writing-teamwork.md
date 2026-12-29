@@ -14,6 +14,11 @@ Adopted 2026-12-09 (Paramaribo, UTC-3).
 
 - Write "Qimono (TM)" in prose.
 - Plain, direct sentences. No em dashes or double dashes in new prose.
+- **Say what a thing is, and stop.** "Design sketch", "toy model", "runs on the
+  simulator". Leave out "A, not B" when nobody claimed B: it answers an accusation that
+  was never made, and it puts B in the reader's head. A real limit is a plain fact
+  ("runs on Linux; Windows is next"). Legal wording gets its own legal work. The general rule is do not
+  write prose in this form "a, not b" when nobody ask b.
 - Dates and times in Paramaribo time (UTC-3).
 - Do not name people other than Albert Gruning in repositories, issues or
   drafts; use a role or `[NAME]`.
