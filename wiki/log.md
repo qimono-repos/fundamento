@@ -144,3 +144,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 
 - "Automatically delete head branches" is on in the 18 repositories with activity in the last six months. Archived ones are read-only.
 - Albert: FUNDAMENTO policies are startup policies. Lesson: a decision made here covers every repository, so do not ask which ones.
+
+## [2026-12-28] add | How we use git
+
+- Asked for by Albert Gruning: [the protocol](knowledge-transfer/how-we-use-git.md) and [the idea](concepts/trunk-based-development.md), compared with Git flow and GitHub flow. Linked from both onboarding pages.
