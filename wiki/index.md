@@ -26,6 +26,7 @@ Waiting for Albert to merge: [P16 everything is a demo](https://github.com/qimon
 | P12 | [Wiki first](policies/P12-wiki-first.md) | every repository has a `wiki/`; `docs/` is renamed |
 | P13 | [Project management](policies/P13-project-management.md) | work is tracked in Linear, never in a file |
 | P14 | [MCP out of the box](policies/P14-mcp-out-of-the-box.md) | every group monorepo ships one MCP server and CLI named after it, in a Lisp, answering `summarize_this_project` |
+| P15 | [Batteries included](policies/P15-batteries-included.md) | proposed: every new group monorepo ships a pinned, offline local model, at most 4 GB of RAM |
 | P18 | [Draw the circuit](policies/P18-draw-the-circuit.md) | a function that builds a circuit shows it in ASCII in its documentation comment |
 | P19 | [Python with uv](policies/P19-python-with-uv.md) | uv runs Python, with locked versions, on laptops and in CI |
 
