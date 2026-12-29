@@ -45,3 +45,24 @@ date	who	page	source	question
 2026-12-28	claude	wiki/onboarding/arena-roster.md	wiki	Claude's role in the arena
 2026-12-28	claude	wiki/policies/P2-q-day-game.md	wiki	ML-KEM or ML-DSA for signing
 2026-12-28	claude	wiki/strategy/checking-paradox.md	web	Jevons, Lean's Engine Reporter, UL, GPT-2 staged release
+2026-12-28	claude	wiki/strategy/checking-paradox.md	wiki	what the new paradox builds on
+2026-12-28	claude	wiki/concepts/writing-for-agents.md	web	how models read documentation
+2026-12-28	claude	wiki/strategy/experience-is-scarce.md	web	how agents choose tools, Stack Overflow for Agents, Qiskit 2.6 static TLS
+2026-12-28	claude	wiki/strategy/fauna-and-flora.md	web	Flutter 3.50, Dart 3.13, JDK 27 breaking changes, ClojureDart compiler source
+2026-12-28	claude	wiki/strategy/experience-is-scarce.md	wiki	what the break lab builds on
+2026-12-28	claude	wiki/concepts/skills-that-guide-people.md	web	how skills change small local models, Wear OS wireless debugging
+2026-12-28	claude	wiki/strategy/fauna-and-flora.md	wiki	the case for troubleshooting pages
+2026-12-28	claude	wiki/strategy/batteries-included.md	wiki	the decision to always ship a model
+2026-12-28	claude	wiki/concepts/local-model-as-scout.md	web	AGENTS.md, delegation to small models, MCP cost
+2026-12-28	claude	wiki/policies/P14-mcp-out-of-the-box.md	wiki	what every repository ships
+2026-12-28	claude	wiki/strategy/seo-for-llms.md	web	how agents choose tools, llms.txt evidence, our own position
+2026-12-28	claude	wiki/strategy/tipping-point.md	wiki	how agents choose us
+2026-12-28	claude	wiki/concepts/pictures-outside-the-repo.md	web	Canva export addresses, Zenodo limits, Pinterest
+2026-12-28	claude	wiki/concepts/zettelkasten.md	wiki	how to split a README into linked notes
+2026-12-28	claude	wiki/policies/P1-language.md	wiki	where Python is allowed, for P19
+2026-12-28	claude	wiki/policies/P3-fail-fast.md	wiki	a lock that fails, for P19
+2026-12-28	claude	wiki/policies/P1-language.md	wiki	when Rust is allowed, for the dotfiles utilities
+2026-12-28	claude	wiki/policies/P18-draw-the-circuit.md	wiki	the text fence in Rust
+2026-12-28	claude	wiki/knowledge-transfer/create-a-repository.md	wiki	where a setting for new repositories belongs
+2026-12-28	claude	wiki/policies/P4-always-commit-push.md	wiki	the git protocol page
+2026-12-28	claude	wiki/knowledge-transfer/find-the-branch.md	wiki	what was already written about trunk

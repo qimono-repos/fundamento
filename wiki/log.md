@@ -94,3 +94,4 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 
 - New page `strategy/checking-paradox.md`, and Albert's answers in the tipping point. Lesson: the arena, FIDI, Lean and quantum-benchmarked are one product seen from four sides: checking.
 - 2026-12-28: P16 proposed, Everything is a demo.
+- Same day: P15 proposed (`policies/P15-batteries-included.md`). Lesson: write the pass marks before measuring, or the favourite wins.

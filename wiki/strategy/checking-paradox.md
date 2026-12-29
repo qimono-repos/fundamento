@@ -93,6 +93,7 @@ nobody measured. One sentence covers them all: **Qimono (TM) checks.**
 
 ## Related
 
+- [Experience is scarce](experience-is-scarce.md): the next step, how to lead AIs and what to collect.
 - [The tipping point](tipping-point.md): the wider question this page answers a part of.
 - [Quantum-benchmarked](../concepts/quantum-benchmarked.md): the habit of claiming only what we measured.
 - [Lean](../concepts/lean.md): proofs a machine checks.

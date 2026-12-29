@@ -7,6 +7,9 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 
 ## Policies
 
+Waiting for Albert to merge: [P16 everything is a demo](https://github.com/qimono-repos/fundamento/pull/16),
+[P17 one change, one commit](https://github.com/qimono-repos/fundamento/pull/17).
+
 | # | Policy | One line |
 |---|---|---|
 | P1 | [Language](policies/P1-language.md) | a direction, not a barrier: Lisp by default, Clojure first; other languages with a written reason |
@@ -23,7 +26,9 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 | P12 | [Wiki first](policies/P12-wiki-first.md) | every repository has a `wiki/`; `docs/` is renamed |
 | P13 | [Project management](policies/P13-project-management.md) | work is tracked in Linear, never in a file |
 | P14 | [MCP out of the box](policies/P14-mcp-out-of-the-box.md) | every group monorepo ships one MCP server and CLI named after it, in a Lisp, answering `summarize_this_project` |
-| P16 | [Everything is a demo](policies/P16-everything-is-a-demo.md) | proposed: every piece of work can be shown in 30 seconds, and the demo is true |
+| P15 | [Batteries included](policies/P15-batteries-included.md) | proposed: every new group monorepo ships a pinned, offline local model, at most 4 GB of RAM |
+| P18 | [Draw the circuit](policies/P18-draw-the-circuit.md) | a function that builds a circuit shows it in ASCII in its documentation comment |
+| P19 | [Python with uv](policies/P19-python-with-uv.md) | uv runs Python, with locked versions, on laptops and in CI |
 
 ## Onboarding
 
@@ -40,6 +45,7 @@ need. Rules for writing are in [AGENTS.md](../AGENTS.md); what changed is in the
 
 - [Knowledge transfer (KT)](knowledge-transfer/knowledge-transfer.md): how something one person knows becomes something we all know.
 - [Where things live](knowledge-transfer/where-things-live.md): which repository knows what.
+- [How we use git](knowledge-transfer/how-we-use-git.md): the protocol, with diagrams. Read it before your first commit.
 - [Find the right branch](knowledge-transfer/find-the-branch.md): `trunk` is the default everywhere, no exceptions.
 - [Create a repository](knowledge-transfer/create-a-repository.md): one script, born on `trunk`, checked on GitHub.
 - [Model hours](knowledge-transfer/model-hours.md): when to call which model; Chinese models work best from 13:00 to 21:00 Paramaribo time.
@@ -58,6 +64,10 @@ How we work:
 
 - [Agents first](concepts/agents-first.md): projects an agent with no memory can understand and improve.
 - [LLM wiki](concepts/llm-wiki.md): our alternative to RAG, and where it stops working.
+- [Writing for agents](concepts/writing-for-agents.md): complete, not long; what the studies say.
+- [Skills that guide people](concepts/skills-that-guide-people.md): written for the agent, so that it can guide a person's hands; the watch case.
+- [The local model as a scout](concepts/local-model-as-scout.md): AGENTS.md, MCP and a small model, who does what, and what studies measured.
+- [Pictures outside the repository](concepts/pictures-outside-the-repo.md): where a photo or sketch lives, is explained and gets discovered; first test on GitHub and WordPress.
 - [Zettelkasten](concepts/zettelkasten.md): one idea per page, linked.
 - [Memex](concepts/memex.md): the 1945 idea behind both.
 - [Teaching mode](concepts/teaching-mode.md): the default of every agent.
@@ -71,6 +81,8 @@ What we say and mean:
 - [Harvest now, decrypt later](concepts/harvest-now-decrypt-later.md): why post-quantum matters before Q-day.
 - [Security framework, not layer](concepts/security-framework-not-layer.md): designed in, not bolted on.
 - [Quantum-benchmarked](concepts/quantum-benchmarked.md): the claim we can defend.
+- [Trunk-based development](concepts/trunk-based-development.md): how we work, next to Git flow and GitHub flow.
+- [Rust documentation that runs](concepts/rust-docs-that-run.md): examples are tests, and what a good comment holds.
 - [Lean](concepts/lean.md): proofs that a machine checks, and what they do not tell you.
 - [The X-system](concepts/x-system.md): Esperanto letters in ASCII.
 
@@ -79,11 +91,14 @@ What we say and mean:
 - [David with vs Goliath?](strategy/david-vs-goliath.md): our strengths against the giants, the IoT open call, three candidate clients. Brainstorm, not policy.
 - [The tipping point](strategy/tipping-point.md): how Qimono (TM) gets chosen by people and agents; Linux, iPhone and ChatGPT lessons, viral loops, one spearhead. Brainstorm, not policy.
 - [The checking paradox](strategy/checking-paradox.md): answers get cheap, checking gets scarce; Watt, Lean's Engine Reporter and UL, and our bet. Brainstorm, not policy.
+- [Experience is scarce](strategy/experience-is-scarce.md): the same bug gets solved again and again and nobody keeps the answer; leading AIs, and fix records. Brainstorm, not policy.
+- [Fauna and flora](strategy/fauna-and-flora.md): break it on purpose, on real machines; first Qiskit run, and where Flutter, ClojureDart and the JVM stand. Brainstorm, not policy.
+- [The new SEO](strategy/seo-for-llms.md): how an agent comes to find and choose us; three doors, where we stand, and an empty chair. Brainstorm, not policy.
 - [Batteries included](strategy/batteries-included.md): one line to a working project, with its local model; why not Git LFS, what `ollama pull` does. Brainstorm, not policy.
 
 ## Templates
 
-- [Note](templates/note.md), [Handoff](templates/handoff.md), [TS report](templates/ts-report.md)
+- [Note](templates/note.md), [Handoff](templates/handoff.md), [TS report](templates/ts-report.md), [Fix record](templates/fix-record.md)
 
 ## Skills
 

@@ -56,6 +56,7 @@ git config --global init.defaultBranch trunk
 
 ## Related
 
+- [How we use git](how-we-use-git.md): what to do once you are on `trunk`.
 - [Where things live](where-things-live.md): which repository to open in the first place.
 - [Onboarding brief for any LLM](../onboarding/onboarding-Qimono-llm.md): carries the short version of this rule.
 - [Always commit, always push](../policies/P4-always-commit-push.md): what to do once you are on the right branch.

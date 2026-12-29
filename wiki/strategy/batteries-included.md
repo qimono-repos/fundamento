@@ -12,6 +12,11 @@ How a Qimono (TM) project reaches someone's machine with everything working,
 its small local model included. Brainstorm, not a policy: Albert decides what
 becomes P15 ([QIM-57](https://linear.app/qimono-workspace/issue/QIM-57)).
 
+> **Decided by Albert, 2026-12-28:** Qimono (TM) always ships with a local model. It is a
+> characteristic of the startup, not an option to test away. The reason is real life: when
+> the internet fails, a developer is stuck. What is still open is which model, how it
+> travels and how good it must be (QIM-57). Its first job: [the scout](../concepts/local-model-as-scout.md).
+
 ## The goal
 
 Albert, 2026-12-28: whoever gets the project should have all of it working as
@@ -155,6 +160,7 @@ file). `.deb` goes first, because PROXORA already has one.
 
 ## Related
 
+- [P15. Batteries included](../policies/P15-batteries-included.md): the proposed policy that came out of this page.
 - [The tipping point](tipping-point.md): a one-line install is how "time to first wow" gets short.
 - [P3. Fail fast](../policies/P3-fail-fast.md): the rule the trap above runs into.
 - [P14. MCP out of the box](../policies/P14-mcp-out-of-the-box.md): the `u` command that gains `pull`.
