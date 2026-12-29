@@ -89,4 +89,9 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 
 - New page `strategy/batteries-included.md`: two doors (use it, build it), why not Git LFS, how `ollama pull` works, the `<group>u pull` design, and the 2027 package wishlist (QIM-72, QIM-73). Lesson: a post-quantum-only server also locks out strangers with a stock Mac or Windows; a public installer needs integrity, not secrecy.
 - Same day: the page now explains why published model sizes disagree (same label, different converter, different bytes) and adds two one-liner rules learned from fixing `fleet/install`. Lesson: a name is a promise, a hash is a fact.
+
+## [2026-12-28] add | The checking paradox
+
+- New page `strategy/checking-paradox.md`, and Albert's answers in the tipping point. Lesson: the arena, FIDI, Lean and quantum-benchmarked are one product seen from four sides: checking.
+- 2026-12-28: P16 proposed, Everything is a demo.
 - Same day: P15 proposed (`policies/P15-batteries-included.md`). Lesson: write the pass marks before measuring, or the favourite wins.
