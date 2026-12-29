@@ -97,6 +97,13 @@ Albert decides by merging.
 
 ## For an AI teammate
 
+- **Never hand over a pull request that you have not just checked.** It must merge without
+  conflicts and its checks must be green, today. If it does not, fix it first and then send the
+  link. The older it is, the less you can trust it: every merge can break the ones still open.
+  `gh pr list --json number,title,url,mergeable,updatedAt` shows it in one line. `UNKNOWN` means
+  that GitHub is still working it out: ask again. After each merge, check the rest again.
+- "No common history" is not a conflict that anybody can resolve: the branch is older than the
+  repository's new history. Replay the change on a new branch from `trunk`.
 - Before you write, look at the open pull requests. If one touches your files, build on it.
 - Two agents in one repository means two branches and two folders: use `git worktree`.
 - Commit as [your own author](../../AGENTS.md), and say in the pull request what you checked and
