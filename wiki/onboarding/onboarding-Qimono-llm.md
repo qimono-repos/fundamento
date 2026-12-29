@@ -23,6 +23,8 @@ Welcome to the team. Treat this as the foundational context for all work on Qimo
 
 Details: [find the right branch](../knowledge-transfer/find-the-branch.md).
 
+How we work with it, in one line: a short branch from `trunk`, a pull request with one purpose, one squashed commit back on `trunk`, and the branch is deleted. Wiki pages go straight to `trunk`. The whole protocol: [how we use git](https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/knowledge-transfer/how-we-use-git.md).
+
 ## 1. Project name and core concept
 
 **Qimono (TM)**: a startup building quantum-ready, agent-first software, plus a quantum-computing lab that learns and works in public. It is a family of products under one set of rules, not a single app.

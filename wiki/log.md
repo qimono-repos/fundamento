@@ -93,23 +93,5 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-28] add | The checking paradox
 
 - New page `strategy/checking-paradox.md`, and Albert's answers in the tipping point. Lesson: the arena, FIDI, Lean and quantum-benchmarked are one product seen from four sides: checking.
-
-## [2026-12-28] add | Experience is scarce
-
-- New pages `strategy/experience-is-scarce.md`, `concepts/writing-for-agents.md`, `templates/fix-record.md`. Lesson: we fixed the Qiskit 2.6 import error on release day and buried it in a table cell; a repair nobody can find is a repair everybody repeats.
-
-## [2026-12-28] add | Fauna and flora
-
-- New page `strategy/fauna-and-flora.md`: a break lab next to the reproducible one. Lesson: our first fix record was out of date on the day we wrote it, because upstream had fixed the bug; retest before you publish.
-
-## [2026-12-28] add | Skills that guide people
-
-- New page `concepts/skills-that-guide-people.md`, and a correction in `fauna-and-flora.md`: good official documentation is no reason to stay out. Lesson: put the diagnosis in a program and the conversation in the model.
-
-## [2026-12-28] decide | A local model, always
-
-- Albert: every Qimono (TM) project ships with a local model. Noted in `strategy/batteries-included.md` and `concepts/skills-that-guide-people.md`. Lesson: offline, a small model needs the wiki on disk next to it.
-
-## [2026-12-28] add | The local model as a scout
-
-- New page `concepts/local-model-as-scout.md`. Lesson: AGENTS.md is a poor map and a good rule book; a 2B model that reads for a big one cut its cost to a third in one study, but only with a short instruction file.
+- 2026-12-28: P16 proposed, Everything is a demo.
+- Same day: P15 proposed (`policies/P15-batteries-included.md`). Lesson: write the pass marks before measuring, or the favourite wins.

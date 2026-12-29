@@ -160,6 +160,7 @@ file). `.deb` goes first, because PROXORA already has one.
 
 ## Related
 
+- [P15. Batteries included](../policies/P15-batteries-included.md): the proposed policy that came out of this page.
 - [The tipping point](tipping-point.md): a one-line install is how "time to first wow" gets short.
 - [P3. Fail fast](../policies/P3-fail-fast.md): the rule the trap above runs into.
 - [P14. MCP out of the box](../policies/P14-mcp-out-of-the-box.md): the `u` command that gains `pull`.

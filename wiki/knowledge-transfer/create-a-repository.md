@@ -3,7 +3,7 @@ title: "Create a repository"
 type: kt
 status: living
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # Create a repository
@@ -25,7 +25,8 @@ updated: 2026-12-26
    gh api repos/qimono-repos/my-project --jq .default_branch
    ```
 
-4. **Register it** in [where things live](where-things-live.md), and give it a project in Linear ([P13](../policies/P13-project-management.md)).
+4. **Merged branches go away.** The script turns on "Automatically delete head branches". Since 2026-12-28 it is on in every active repository of the startup. A deleted branch can be restored from its pull request.
+5. **Register it** in [where things live](where-things-live.md), and give it a project in Linear ([P13](../policies/P13-project-management.md)).
 
 ## If you cannot run the script
 

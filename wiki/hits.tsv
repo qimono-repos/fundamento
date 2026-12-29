@@ -55,3 +55,14 @@ date	who	page	source	question
 2026-12-28	claude	wiki/strategy/batteries-included.md	wiki	the decision to always ship a model
 2026-12-28	claude	wiki/concepts/local-model-as-scout.md	web	AGENTS.md, delegation to small models, MCP cost
 2026-12-28	claude	wiki/policies/P14-mcp-out-of-the-box.md	wiki	what every repository ships
+2026-12-28	claude	wiki/strategy/seo-for-llms.md	web	how agents choose tools, llms.txt evidence, our own position
+2026-12-28	claude	wiki/strategy/tipping-point.md	wiki	how agents choose us
+2026-12-28	claude	wiki/concepts/pictures-outside-the-repo.md	web	Canva export addresses, Zenodo limits, Pinterest
+2026-12-28	claude	wiki/concepts/zettelkasten.md	wiki	how to split a README into linked notes
+2026-12-28	claude	wiki/policies/P1-language.md	wiki	where Python is allowed, for P19
+2026-12-28	claude	wiki/policies/P3-fail-fast.md	wiki	a lock that fails, for P19
+2026-12-28	claude	wiki/policies/P1-language.md	wiki	when Rust is allowed, for the dotfiles utilities
+2026-12-28	claude	wiki/policies/P18-draw-the-circuit.md	wiki	the text fence in Rust
+2026-12-28	claude	wiki/knowledge-transfer/create-a-repository.md	wiki	where a setting for new repositories belongs
+2026-12-28	claude	wiki/policies/P4-always-commit-push.md	wiki	the git protocol page
+2026-12-28	claude	wiki/knowledge-transfer/find-the-branch.md	wiki	what was already written about trunk

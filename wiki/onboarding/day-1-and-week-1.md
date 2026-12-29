@@ -3,7 +3,7 @@ title: "Day 1 and week 1"
 type: onboarding
 status: living
 created: 2026-12-09
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 # Onboarding
@@ -18,6 +18,7 @@ updated: 2026-12-21
       (`qimono-repos/dotfiles`, `fleet/SSH-POST-QUANTUM.md`).
 - [ ] Get access to [Linear](https://linear.app/qimono-workspace) and read how we use it ([P13](../policies/P13-project-management.md)).
 - [ ] Learn the one word that changes how agents behave: [TS](../policies/P10-troubleshooting.md).
+- [ ] Read [how we use git](../knowledge-transfer/how-we-use-git.md) before your first commit.
 - [ ] Clone with Git 2.29 or newer (this repository uses SHA-256 object IDs).
 
 ## Week 1
