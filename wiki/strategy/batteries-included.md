@@ -12,6 +12,11 @@ How a Qimono (TM) project reaches someone's machine with everything working,
 its small local model included. Brainstorm, not a policy: Albert decides what
 becomes P15 ([QIM-57](https://linear.app/qimono-workspace/issue/QIM-57)).
 
+> **Decided by Albert, 2026-12-28:** Qimono (TM) always ships with a local model. It is a
+> characteristic of the startup, not an option to test away. The reason is real life: when
+> the internet fails, a developer is stuck. What is still open is which model, how it
+> travels and how good it must be (QIM-57). Its first job: [the scout](../concepts/local-model-as-scout.md).
+
 ## The goal
 
 Albert, 2026-12-28: whoever gets the project should have all of it working as

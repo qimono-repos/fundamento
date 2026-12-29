@@ -3,7 +3,7 @@ title: "Zettelkasten"
 type: concept
 status: living
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-28
 ---
 
 # Zettelkasten
@@ -25,6 +25,12 @@ to the sociologist Niklas Luhmann, who worked with his for decades.
 Luhmann numbered his slips and did all the linking by hand. We use readable file
 names, and agents do the linking and the upkeep, which is the
 [LLM wiki](llm-wiki.md) half of the system.
+
+An explanation starts here, in the wiki. A README inside a code folder tends to collect
+several ideas in one page that nothing links to. Example: the README of FIDI's Iron Pair
+became four linked notes in
+[pull request 47](https://github.com/qimono-repos/fidi/pull/47): what you see on the
+watch, looking sideways, one qubit for each iron, and Python scripts with uv.
 
 Policies are the exception to "one idea per page": a policy stays whole, because
 people must be able to read a rule in one place.
