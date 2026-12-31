@@ -25,6 +25,7 @@ issue that starts with "Decide:" ([P13](../policies/P13-project-management.md)).
 ## Related
 
 - [P11. Agent files](../policies/P11-agent-files.md)
+- [A URL is an API](a-url-is-an-api.md): what happens when an address has nine copies.
 - [Zettelkasten](zettelkasten.md)
 
 ## Was this useful?

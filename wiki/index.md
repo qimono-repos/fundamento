@@ -47,6 +47,7 @@ Waiting for Albert to merge: [P16 everything is a demo](https://github.com/qimon
 - [Knowledge transfer (KT)](knowledge-transfer/knowledge-transfer.md): how something one person knows becomes something we all know.
 - [Where things live](knowledge-transfer/where-things-live.md): which repository knows what.
 - [How we use git](knowledge-transfer/how-we-use-git.md): the protocol, with diagrams. Read it before your first commit.
+- [THE-PORKETO: the front door](knowledge-transfer/the-porketo-door.md): one fixed address that says where the current handoff is.
 - [Find the right branch](knowledge-transfer/find-the-branch.md): `trunk` is the default everywhere, no exceptions.
 - [Create a repository](knowledge-transfer/create-a-repository.md): one script, born on `trunk`, checked on GitHub.
 - [Model hours](knowledge-transfer/model-hours.md): when to call which model; Chinese models work best from 13:00 to 21:00 Paramaribo time.
@@ -73,6 +74,7 @@ How we work:
 - [Memex](concepts/memex.md): the 1945 idea behind both.
 - [Teaching mode](concepts/teaching-mode.md): the default of every agent.
 - [Single source of truth](concepts/single-source-of-truth.md): each fact in one place, links everywhere else.
+- [A URL is an API](concepts/a-url-is-an-api.md): warn the readers before you move, and give them one front door.
 - [Model Context Protocol (MCP)](concepts/mcp.md): what it is, why one server per initiative, why Lisp.
 - [Wiki rank](concepts/wiki-rank.md): PageRank plus usage hits; the report is [rank.md](rank.md).
 - [GTD at Qimono (TM)](concepts/gtd-at-qimono.md): Getting Things Done as concentric circles, run from LANCXU.
