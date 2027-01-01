@@ -59,7 +59,7 @@ The lesson: **the repository carries the recipe, not the cake.** A few lines
 with a hash live in Git; gigabytes live somewhere built for them. Pinning a
 model by tag alone is not enough, because a tag can move and a hash cannot.
 
-## The design: `<group>u pull`
+## The design: `<root>u pull`
 
 Each group already has a command under the U rule
 ([P14](../policies/P14-mcp-out-of-the-box.md)), so it gets one more verb:

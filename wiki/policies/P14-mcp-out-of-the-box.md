@@ -3,7 +3,7 @@ title: "P14. MCP out of the box"
 type: policy
 status: adopted
 created: 2026-12-23
-updated: 2026-12-27
+updated: 2027-01-01
 ---
 
 # P14. MCP out of the box
@@ -11,15 +11,31 @@ updated: 2026-12-27
 Adopted 2026-12-23 (Paramaribo, UTC-3).
 
 **Every group monorepo ships one MCP server and one command-line tool, both
-named by appending `u` to the group's project-name root. Every MCP server
+named with the Esperanto root of the group's name and the ending `-u`. Every MCP server
 answers `summarize_this_project` as its mandatory first topic.** A new
 repository starts with that minimum on day one, the same way it starts with
 `AGENTS.md` (P11) and `wiki/` (P12).
 
-This is the **U rule**: `<PROJECT-NAME-ROOT>u` is the shared CLI command and
-MCP server identity. The MCP topic is addressed through that identity, for
+This is the **U rule**: `<root>u` is the shared CLI command and MCP server
+identity. **The `-u` replaces the ending of the name; it is never added after
+it.** The MCP topic is addressed through that identity, for
 example `/mcp__semu__summarize_this_project`. The `u` is part of the
 interface name, not part of the repository's canonical name.
+
+### Why `-u`: the Esperanto behind it
+
+An Esperanto word is a root plus an ending, and the ending says what the word
+does. The same root takes one ending at a time:
+
+| Ending | Makes | Example |
+|---|---|---|
+| `-o` | a noun, the thing | *borso*, an exchange |
+| `-i` | the infinitive, "to ..." | *fidi*, to trust |
+| `-u` | the command form, "do it!" | *borsu!*, *fidu!* |
+
+So the repository is the thing (`borso`), and its server and command are the
+order to act (`borsu`). `borsou` is not an Esperanto word: it keeps the noun
+ending and puts a second one behind it.
 
 One MCP per group, not per old repository: the group is the unit people and
 agents ask about (P13: group = Linear initiative = one monorepo). A member that
@@ -27,24 +43,21 @@ already has its own MCP server keeps it; the group server sits on top.
 
 ## The minimum
 
-1. **CLI and server name = project-name root + `u`.** Take the canonical
-   group/monorepo name from the naming game (P5), preserve its lowercase ASCII
-   spelling (including documented X-system spelling), and append one `u`.
-   Examples: `fidi` → `fidu`, `kadvantejo` → `kadvantejou`, `borso` →
-   `borsou`, `marko` → `markou`, `trovu` → `trovu`, `lancxu` → `lancxu`,
-   and `fundamento` → `fundamentou`. If the root already ends in `u`, keep
-   that final `u` rather than adding another. The repository itself keeps
-   its canonical project name; the U-suffixed form is the shared interface
-   identity people type. Do not append a second `u` when the root already ends
-   in `u`.
+1. **CLI and server name = root + `-u`.** Take the canonical group/monorepo
+   name from the naming game (P5), keep its lowercase ASCII spelling (including
+   documented X-system spelling), remove the ending (`-o`, `-i` or `-a`) and
+   write `-u` in its place. Examples: `fidi` → `fidu`, `kadvantejo` →
+   `kadvanteju`, `borso` → `borsu`, `marko` → `marku`, and `fundamento` →
+   `fundamentu`. A name that already ends in `-u` stays as it is: `trovu`,
+   `lancxu`. The repository keeps its canonical name; the `-u` form is the
+   shared interface identity people type.
 2. **One mandatory first prompt, `summarize_this_project`,** with no
    arguments. Clients show MCP prompts as slash commands, so in Claude Code it
-   is `/mcp__<project-root>u__summarize_this_project`, for example
-   `/mcp__kadvantejou__summarize_this_project`. If the project root already
-   ends in `u`, do not duplicate it: `/mcp__trovu__summarize_this_project`.
+   is `/mcp__<root>u__summarize_this_project`, for example
+   `/mcp__kadvanteju__summarize_this_project` or
+   `/mcp__trovu__summarize_this_project`.
 3. **The same topic in the how-to tool,** for clients that only call tools:
-   `<project-root>u_howto` answers `summarize_this_project` with the same
-   text, applying the same no-duplicate-`u` rule.
+   `<root>u_howto` answers `summarize_this_project` with the same text.
 4. **The answer is one page:**
    - what the group is, and what its name means;
    - its members, and which of them have their own MCP server;
@@ -95,12 +108,12 @@ One server per monorepo, so one Linear issue per group:
 | Monorepo | U-rule server and CLI | Status |
 |---|---|---|
 | `fidi` | `fidu` | implemented under legacy name; migrate identity/configuration |
-| `kadvantejo` (QU, PROXORA, TORCXO, ELSTARU, course repos) | `kadvantejou` | to do; PROXORA's own server stays |
-| `borso` (THE-PORKETO, QimonoPortfolio, porketo76) | `borsou` | to do |
-| `marko` (STILo, RAKONTU) | `markou` | to do |
-| `trovu` (GUWABY) | `trovu` | to do; root already ends in `u` |
-| `lancxu` | `lancxu` | to do (tiny; root already ends in `u`) |
-| `fundamento` | `fundamentou` | to do (tiny) |
+| `kadvantejo` (QU, PROXORA, TORCXO, ELSTARU, course repos) | `kadvanteju` | to do; PROXORA's own server stays |
+| `borso` (THE-PORKETO, QimonoPortfolio, porketo76) | `borsu` | in progress: [handoff](https://github.com/qimono-repos/the-porketo/blob/trunk/borsu/HANDOFF.md) |
+| `marko` (STILo, RAKONTU) | `marku` | to do |
+| `trovu` (GUWABY) | `trovu` | to do; the name already ends in `-u` |
+| `lancxu` | `lancxu` | to do (tiny; the name already ends in `-u`) |
+| `fundamento` | `fundamentu` | to do (tiny) |
 
 Each "to do" becomes a Linear issue in that group's initiative (P13).
 

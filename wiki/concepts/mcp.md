@@ -11,8 +11,7 @@ updated: 2026-12-27
 The Model Context Protocol is an open standard that lets an AI application talk
 to outside programs in one common way. At Qimono (TM) it is the primary
 interface of every initiative: each group monorepo ships one MCP server whose
-identity follows the U rule, appending `u` to the project-name root (unless it
-already ends in `u`) ([P14](../policies/P14-mcp-out-of-the-box.md)). The same
+identity follows the U rule: the Esperanto ending of the name becomes `-u` ([P14](../policies/P14-mcp-out-of-the-box.md)). The same
 identity names the project's CLI.
 
 ## Intuition first
@@ -53,11 +52,11 @@ An initiative is a group: one Linear initiative and one monorepo
 about ("what is Kad-VANTEJO doing?"), so it gets the server.
 
 - **One door per initiative.** An agent learns one interface name,
-  `kadvantejou`, and asks `summarize_this_project` to see the whole group,
+  `kadvanteju`, and asks `summarize_this_project` to see the whole group,
   including members that have their own servers, such as `proxora`.
 - **The name earns its keep.** The naming game ([P5](../policies/P5-naming.md))
   gives each group an Esperanto-born repository name. The CLI and MCP share its
-  U-suffixed interface identity, so the name is something people type, not
+  interface identity in `-u`, so the name is something people type, not
   decoration. For example, the `fidi` repository exposes `fidu` as its
   interface identity.
 - **Fewer servers to keep honest.** Seven servers (five groups, LANCXU,
