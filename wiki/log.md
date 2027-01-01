@@ -99,3 +99,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2026-12-31] add | A URL is an API
 
 - New pages `concepts/a-url-is-an-api.md` and `knowledge-transfer/the-porketo-door.md`, after Albert caught a plan that renamed a repository before warning its nine readers. Lesson: order a migration by who depends on the old address, and give readers one address that never changes.
+
+## [2027-01-01] update | The front door uses normal GitHub links
+
+- `knowledge-transfer/the-porketo-door.md`: every link now opens the normal GitHub page, and the trade message page is listed. Lesson: the cleanest address for a machine is not always the one machines can open; some language models refuse raw files but read the web page.

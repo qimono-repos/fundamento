@@ -3,7 +3,7 @@ title: "THE-PORKETO: the front door"
 type: kt
 status: living
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # THE-PORKETO: the front door
@@ -15,19 +15,21 @@ and the handoff file change their names and this page keeps its own.
 ## Open this now
 
 **Current handoff:**
-<https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/HANDOFF-2026-12.md>
+<https://github.com/qimono-repos/the-porketo/blob/trunk/HANDOFF-2026-12.md>
 
 | Page | Address |
 |---|---|
-| Daily protocol | <https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/the-porketo/protocols/six-voices-daily.md> |
-| Harvest rule | <https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/the-porketo/protocols/harvest-ladder.md> |
-| Who to ask | <https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/the-porketo/AI/coverage/README.md> |
-| Decision log, January 2027 | <https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/the-porketo/JOURNAL/2027-01-six-voices-log.md> |
+| Daily protocol | <https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/protocols/six-voices-daily.md> |
+| Harvest rule | <https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/protocols/harvest-ladder.md> |
+| Who to ask | <https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/AI/coverage/README.md> |
+| Trade message: how to hand over a trade | <https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/no-sql/the_porketo_db/trade-message/README.md> |
+| Decision log, January 2027 | <https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/JOURNAL/2027-01-six-voices-log.md> |
 
 ## Rules for readers
 
 1. Save only the address of this page:
-   <https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/knowledge-transfer/the-porketo-door.md>
+   <https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md>
+   An older, raw address of this page that you may have saved keeps working.
 2. At every run, open this page first, then the current handoff.
 3. Start your voice with the "Last updated" time you read in the handoff. One
    voice with a different time shows who is reading an old copy.
@@ -41,6 +43,8 @@ on that day; the address of this page stays.
 
 ## Rules for the keeper
 
+- Links use the normal GitHub page, not the raw address: raw addresses fail for
+  some language models.
 - This file is never renamed or moved. Its address is a promise.
 - A new handoff file or a new repository name is updated here in the same
   session.
