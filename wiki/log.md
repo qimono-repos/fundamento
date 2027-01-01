@@ -103,3 +103,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2027-01-01] update | The front door uses normal GitHub links
 
 - `knowledge-transfer/the-porketo-door.md`: every link now opens the normal GitHub page, and the trade message page is listed. Lesson: the cleanest address for a machine is not always the one machines can open; some language models refuse raw files but read the web page.
+
+## [2027-01-01] update | P14: the `-u` replaces the ending
+
+- `policies/P14-mcp-out-of-the-box.md`: the U rule now gives `borsu`, `kadvanteju`, `marku` and `fundamentu`, after Albert caught `borsou`. Also `concepts/mcp.md`, P15 and `strategy/batteries-included.md`. Lesson: a naming rule borrowed from a language has to follow its grammar. In Esperanto an ending is exchanged, not stacked.

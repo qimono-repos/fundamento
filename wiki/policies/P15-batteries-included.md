@@ -26,7 +26,7 @@ about 4 GB of RAM at most. The rest is a proposal. Reasons and sources are in
    LFS.
 2. **A pin is a SHA-256.** A tag is not a pin, and neither is a file name: two
    files called `Q4_K_M` of the same model can differ in size and content.
-3. **`<group>u pull` fetches it** (the U rule, [P14](P14-mcp-out-of-the-box.md)).
+3. **`<root>u pull` fetches it** (the U rule, [P14](P14-mcp-out-of-the-box.md)).
    It checks size and hash before the file gets its final name. On a mismatch
    it deletes the download and stops ([P3](P3-fail-fast.md)).
 4. **One pin per initiative, one copy per machine,** in `~/.qimono/models/`,
