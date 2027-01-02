@@ -107,3 +107,4 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2027-01-02] add | Off-topic podcast
 
 - New folder `off-topic-podcast/` with the guide script for day 2 of the Omarchy video journal. Lesson: captions are text that search and language models read, so a misheard brand name is a bug to fix after every upload.
+- Same day: the folder moved from `wiki/` to the root of the repository, after Albert's review. Lesson: a script is production material; what the show teaches can become a wiki note.

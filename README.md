@@ -61,6 +61,7 @@ wiki/        the knowledge: start at wiki/index.md
 raw/         immutable sources the wiki is written from
 skills/      skills for AI teammates
 assets/      images
+off-topic-podcast/  scripts for the YouTube video journal
 ```
 
 The repository uses **SHA-256 Git object IDs** (chosen at creation, it cannot

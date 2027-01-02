@@ -70,21 +70,10 @@ failures and the making of the videos themselves.
 
 ## Related
 
-- [Fauna and flora](../strategy/fauna-and-flora.md): break it on purpose, on real machines;
+- [Fauna and flora](../wiki/strategy/fauna-and-flora.md): break it on purpose, on real machines;
   this series does it on camera.
-- [Experience is scarce](../strategy/experience-is-scarce.md): an error shown on video can
+- [Experience is scarce](../wiki/strategy/experience-is-scarce.md): an error shown on video can
   become a fix record the same day.
-- [P9. Machine roles](../policies/P9-machine-roles.md): which machine is which, before
+- [P9. Machine roles](../wiki/policies/P9-machine-roles.md): which machine is which, before
   installing anything on it.
-- [Writing for agents](../concepts/writing-for-agents.md): why clean captions matter.
-
-## Was this useful?
-
-- [ ] Useful
-- [ ] Outdated
-- [ ] Incomplete
-- [ ] Other:
-
-In Obsidian, tick a box (and write after "Other:") and commit; the next
-[wiki rank](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/concepts/wiki-rank.md)
-run counts it and clears the boxes. On GitHub, [send feedback](https://github.com/qimono-repos/lancxu/issues/new?title=Wiki%20feedback).
+- [Writing for agents](../wiki/concepts/writing-for-agents.md): why clean captions matter.

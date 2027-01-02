@@ -88,8 +88,6 @@ installers matter.
 
 ## Related
 
-- [Day 2: Snapdragon day](../off-topic-podcast/day-2-snapdragon.md): the same idea on video, one
-  machine of the office at a time.
 - [Skills that guide people](../concepts/skills-that-guide-people.md): when the machine needs a hand.
 - [Experience is scarce](experience-is-scarce.md): why a kept repair has value.
 - [The checking paradox](checking-paradox.md): a real run is a check.
