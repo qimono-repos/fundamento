@@ -99,6 +99,10 @@ What we say and mean:
 - [The new SEO](strategy/seo-for-llms.md): how an agent comes to find and choose us; three doors, where we stand, and an empty chair. Brainstorm, not policy.
 - [Batteries included](strategy/batteries-included.md): one line to a working project, with its local model; why not Git LFS, what `ollama pull` does. Brainstorm, not policy.
 
+## Off-topic podcast
+
+- [Day 2: Snapdragon day](off-topic-podcast/day-2-snapdragon.md): five-minute guide script for the second Omarchy video, and what day 1 taught us.
+
 ## Templates
 
 - [Note](templates/note.md), [Handoff](templates/handoff.md), [TS report](templates/ts-report.md), [Fix record](templates/fix-record.md)

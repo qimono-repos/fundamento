@@ -103,3 +103,7 @@ Asked for by Albert Gruning: no web apps; landing pages only when dead easy, on 
 ## [2027-01-01] update | The front door uses normal GitHub links
 
 - `knowledge-transfer/the-porketo-door.md`: every link now opens the normal GitHub page, and the trade message page is listed. Lesson: the cleanest address for a machine is not always the one machines can open; some language models refuse raw files but read the web page.
+
+## [2027-01-02] add | Off-topic podcast
+
+- New folder `off-topic-podcast/` with the guide script for day 2 of the Omarchy video journal. Lesson: captions are text that search and language models read, so a misheard brand name is a bug to fix after every upload.
