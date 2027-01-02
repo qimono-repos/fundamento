@@ -15,43 +15,49 @@ failures and the making of the videos themselves.
 
 ## Script
 
-**0:00 Hook**
+Every topic is a question someone is asking you. Read it in silence, look at the camera and
+answer. The small line under each question is only a reminder.
 
-- "Yesterday AMD, today Snapdragon. Will it boot?"
-- Show the laptop and the USB stick.
+**0:00 Opening**
+
+1. What are you going to try today, and why could it go wrong?
+   - Yesterday AMD, today Snapdragon. Show the laptop and the USB stick.
 
 **0:20 Who we are**
 
-- "I'm Albert Running, and this is Qimono, a startup for humans and AI."
-- "We build quantum-ready software, and we do it in public."
+2. Who are you, and what is Qimono?
+   - Albert Running. A startup for humans and AI, building quantum-ready software in public.
 
-**1:00 What we are building** (one sentence each)
+**1:00 What we are building**
 
-- FIDI: checks whether software is ready for quantum computers.
-- ZUMI: alerts on your watch. Show it on your wrist.
+3. What are you building right now, and who is it for?
+   - FIDI: is this software ready for quantum computers? ZUMI: alerts on your wrist, show it.
 
 **1:40 My first day with Omarchy**
 
-- Why I am here: many machines, one workspace I can reproduce.
-- One thing I loved: [FILL IN]
-- One thing that slowed me down: [FILL IN]
-- Would I keep it on the AMD laptop? One honest sentence.
+4. Why did you decide to move all your machines to Omarchy?
+   - Many machines, one workspace I can reproduce.
+5. How was your first day using it? What did you love, and what slowed you down?
+   - One concrete thing for each.
 
 **2:40 Today's experiment**
 
-- Show the ISO and name the exact laptop model.
-- Say the prediction out loud: what works, what breaks.
-- Show the boot, or the error. Both are good content.
+6. What is different about installing it on a Snapdragon laptop?
+   - ARM processor, its own ISO. Name the exact model.
+7. What do you think will work, and what do you think will break?
+   - Say the prediction before the boot.
+8. What is happening on the screen right now?
+   - Show the boot, or the error. Both are good content.
 
 **4:00 This channel is the journal**
 
-- Code, installs, failures and the videos themselves.
-- "Yesterday I had no script. Today I have a timeline."
+9. Why are you recording all of this, even the failures?
+   - Code, installs, mistakes and the videos themselves. Yesterday no script, today a timeline.
 
 **4:30 Close**
 
-- The result in one sentence.
-- "Next: the MacBook Neo. Which machine should I try after that?"
+10. What did you learn today, and what comes next?
+    - The result in one sentence, then the MacBook Neo. Ask: "Which machine should I try after that?"
 
 ## What day 1 taught us
 
