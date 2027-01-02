@@ -36,15 +36,15 @@ Wiki answers: 45. Web searches: 23. The wiki answered 66% of the logged question
 | 21 | [policies/P5-naming.md](policies/P5-naming.md) | 0.28 | 0.014 | 1 | 7 |
 | 22 | [concepts/mcp.md](concepts/mcp.md) | 0.28 | 0.014 | 1 | 6 |
 | 23 | [policies/P12-wiki-first.md](policies/P12-wiki-first.md) | 0.28 | 0.025 | 0 | 8 |
-| 24 | [concepts/quantum-benchmarked.md](concepts/quantum-benchmarked.md) | 0.26 | 0.012 | 1 | 6 |
+| 24 | [concepts/quantum-benchmarked.md](concepts/quantum-benchmarked.md) | 0.25 | 0.012 | 1 | 6 |
 | 25 | [strategy/experience-is-scarce.md](strategy/experience-is-scarce.md) | 0.25 | 0.011 | 1 | 7 |
 | 26 | [concepts/harvest-now-decrypt-later.md](concepts/harvest-now-decrypt-later.md) | 0.24 | 0.022 | 0 | 5 |
 | 27 | [knowledge-transfer/find-the-branch.md](knowledge-transfer/find-the-branch.md) | 0.24 | 0.010 | 1 | 8 |
 | 28 | [concepts/security-framework-not-layer.md](concepts/security-framework-not-layer.md) | 0.22 | 0.019 | 0 | 3 |
 | 29 | [onboarding/arena-roster.md](onboarding/arena-roster.md) | 0.21 | 0.007 | 1 | 4 |
 | 30 | [concepts/memex.md](concepts/memex.md) | 0.20 | 0.018 | 0 | 5 |
-| 31 | [strategy/checking-paradox.md](strategy/checking-paradox.md) | 0.20 | 0.007 | 1 | 3 |
-| 32 | [strategy/fauna-and-flora.md](strategy/fauna-and-flora.md) | 0.20 | 0.006 | 1 | 4 |
+| 31 | [strategy/fauna-and-flora.md](strategy/fauna-and-flora.md) | 0.20 | 0.007 | 1 | 4 |
+| 32 | [strategy/checking-paradox.md](strategy/checking-paradox.md) | 0.20 | 0.006 | 1 | 3 |
 | 33 | [knowledge-transfer/where-things-live.md](knowledge-transfer/where-things-live.md) | 0.20 | 0.018 | 0 | 7 |
 | 34 | [culture/lore.md](culture/lore.md) | 0.20 | 0.018 | 0 | 5 |
 | 35 | [onboarding/kimi-playbook.md](onboarding/kimi-playbook.md) | 0.19 | 0.006 | 1 | 4 |
@@ -65,7 +65,7 @@ Wiki answers: 45. Web searches: 23. The wiki answered 66% of the logged question
 | 50 | [onboarding/day-1-and-week-1.md](onboarding/day-1-and-week-1.md) | 0.10 | 0.009 | 0 | 4 |
 | 51 | [concepts/lean.md](concepts/lean.md) | 0.10 | 0.009 | 0 | 4 |
 | 52 | [policies/P8-non-web-first.md](policies/P8-non-web-first.md) | 0.09 | 0.008 | 0 | 5 |
-| 53 | [templates/fix-record.md](templates/fix-record.md) | 0.09 | 0.008 | 0 | 4 |
+| 53 | [templates/fix-record.md](templates/fix-record.md) | 0.08 | 0.007 | 0 | 4 |
 | 54 | [knowledge-transfer/the-porketo-door.md](knowledge-transfer/the-porketo-door.md) | 0.08 | 0.007 | 0 | 2 |
 | 55 | [knowledge-transfer/model-hours.md](knowledge-transfer/model-hours.md) | 0.07 | 0.006 | 0 | 4 |
 | 56 | [strategy/seo-for-llms.md](strategy/seo-for-llms.md) | 0.07 | 0.006 | 0 | 3 |
@@ -82,9 +82,9 @@ Wiki answers: 45. Web searches: 23. The wiki answered 66% of the logged question
 | 67 | [onboarding/mistral-contestant.md](onboarding/mistral-contestant.md) | 0.04 | 0.004 | 0 | 1 |
 | 68 | [concepts/trunk-based-development.md](concepts/trunk-based-development.md) | 0.04 | 0.004 | 0 | 1 |
 | 69 | [policies/P15-batteries-included.md](policies/P15-batteries-included.md) | 0.04 | 0.004 | 0 | 1 |
-| 70 | [concepts/pictures-outside-the-repo.md](concepts/pictures-outside-the-repo.md) | 0.04 | 0.003 | 0 | 1 |
-| 71 | [concepts/rust-docs-that-run.md](concepts/rust-docs-that-run.md) | 0.03 | 0.003 | 0 | 0 |
-| 72 | [off-topic-podcast/day-2-snapdragon.md](off-topic-podcast/day-2-snapdragon.md) | 0.03 | 0.003 | 0 | 0 |
+| 70 | [off-topic-podcast/day-2-snapdragon.md](off-topic-podcast/day-2-snapdragon.md) | 0.04 | 0.003 | 0 | 1 |
+| 71 | [concepts/pictures-outside-the-repo.md](concepts/pictures-outside-the-repo.md) | 0.04 | 0.003 | 0 | 1 |
+| 72 | [concepts/rust-docs-that-run.md](concepts/rust-docs-that-run.md) | 0.03 | 0.003 | 0 | 0 |
 | 73 | [policies/P17-one-change-one-commit.md](policies/P17-one-change-one-commit.md) | 0.03 | 0.003 | 0 | 0 |
 | 74 | [policies/P19-python-with-uv.md](policies/P19-python-with-uv.md) | 0.03 | 0.003 | 0 | 0 |
 | 75 | [README.md](README.md) | 0.03 | 0.002 | 0 | 1 |
@@ -101,7 +101,6 @@ None.
 Pages that no page links to, apart from the index. Link them from a related page.
 
 - [concepts/rust-docs-that-run.md](concepts/rust-docs-that-run.md)
-- [off-topic-podcast/day-2-snapdragon.md](off-topic-podcast/day-2-snapdragon.md)
 - [policies/P16-everything-is-a-demo.md](policies/P16-everything-is-a-demo.md)
 - [policies/P17-one-change-one-commit.md](policies/P17-one-change-one-commit.md)
 - [policies/P19-python-with-uv.md](policies/P19-python-with-uv.md)
